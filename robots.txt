@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kebhic.github.io/l3-ea_add/sitemap.xml

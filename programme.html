@@ -6,6 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Chaque séance, son support, sa durée, ce qu’il faut préparer.">
 
 <title>Programme du semestre – ADD · L3 EA</title>
 <style>
@@ -30,17 +31,20 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./environnement.html" rel="next">
+<link href="./index.html" rel="prev">
+<link href="./images/monogramme-petit.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-2f5df379a58b258e96c21c0638c20c03.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b53751a350365c71b6c909e95f209ed1.css" rel="prefetch" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-ee3aced82f69e8e5c4a6250741a582e3.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-db2e406b70678e4ba227541809617533.css" rel="prefetch" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-98bc5e15ca00986a511e66da801f1277.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-72089dd9cb6fff495bec2b96d46ad5de.min.css" rel="prefetch" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-5cf976bde664afd4344fc05d082c0dfc.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-45d77e7d4bc2c58ddd33050165d8d298.min.css" rel="prefetch" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -68,20 +72,41 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Recherche"
   }
 }</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<meta name="theme-color" content="#FBF8F1">
+<meta name="author" content="Hicham Kebieche">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="images/icone-192.png">
 
 
 <link rel="stylesheet" href="styles.css">
+<meta property="og:title" content="Programme du semestre – ADD · L3 EA">
+<meta property="og:description" content="Chaque séance, son support, sa durée, ce qu’il faut préparer.">
+<meta property="og:image" content="https://kebhic.github.io/l3-ea_add/images/partage.png">
+<meta property="og:site_name" content="ADD · L3 EA">
+<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1200">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:title" content="Programme du semestre – ADD · L3 EA">
+<meta name="twitter:description" content="Chaque séance, son support, sa durée, ce qu’il faut préparer.">
+<meta name="twitter:image" content="https://kebhic.github.io/l3-ea_add/images/partage.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image-height" content="630">
+<meta name="twitter:image-width" content="1200">
 </head>
 
-<body class="nav-fixed">
+<body class="nav-sidebar docked nav-fixed">
 
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top">
+  <header id="quarto-header" class="headroom fixed-top quarto-banner">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./images/monogramme.svg" alt="Monogramme de Hicham Kebieche" class="navbar-logo">
+    </a>
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">ADD · L3 EA</span>
+    <span class="navbar-title">Analyse des données · L3 EA</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Recherche"></div>
@@ -89,38 +114,26 @@ ul.task-list li input[type="checkbox"] {
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
-    <a class="nav-link" href="./index.html"> 
-<span class="menu-text">Accueil</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link active" href="./programme.html" aria-current="page"> 
+    <a class="nav-link active" href="./programme.html" aria-current="page"> <i class="bi bi-calendar3" role="img">
+</i> 
 <span class="menu-text">Programme</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./environnement.html"> 
-<span class="menu-text">Environnement</span></a>
+    <a class="nav-link" href="./analyse_donnees.html"> <i class="bi bi-diagram-3" role="img">
+</i> 
+<span class="menu-text">Le cours</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./langages.html"> 
-<span class="menu-text">Langages</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./mathematiques.html"> 
-<span class="menu-text">Maths</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./analyse_donnees.html"> 
-<span class="menu-text">Cours</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./cas.html"> 
-<span class="menu-text">Cas ONS</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./pdf/03_analyse_donnees/manuel/_book/manuel_add.pdf"> 
+    <a class="nav-link" href="./pdf/03_analyse_donnees/manuel/_book/manuel_add.pdf"> <i class="bi bi-book" role="img">
+</i> 
 <span class="menu-text">Manuel</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./enseignant.html"> <i class="bi bi-person-badge" role="img">
+</i> 
+<span class="menu-text">L’enseignant</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -129,34 +142,140 @@ ul.task-list li input[type="checkbox"] {
 </div>
       </div> <!-- /container-fluid -->
     </nav>
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Basculer la barre latérale" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./programme.html">Programme du semestre</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Basculer la barre latérale" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<header id="title-block-header" class="quarto-title-block default page-columns page-full">
+  <div class="quarto-title-banner page-columns page-full">
+    <div class="quarto-title column-body">
+      <h1 class="title">Programme du semestre</h1>
+            <p class="subtitle lead">quinze semaines · un cours et un TD ou un TP par semaine</p>
+                  <div>
+        <div class="description">
+          Chaque séance, son support, sa durée, ce qu’il faut préparer.
+        </div>
+      </div>
+                </div>
+  </div>
+    
+  
+  <div class="quarto-title-meta">
+
+      
+    
+      
+    </div>
+    
+  
+  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Accueil</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./programme.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Programme du semestre</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Les blocs</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Basculer la section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./environnement.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1 · Environnement</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./langages.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2 · Langages</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./mathematiques.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3 · Mathématiques</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./analyse_donnees.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4 · Le cours</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cas.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5 · Cas de l’ONS</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Ressources</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Basculer la section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pdf/03_analyse_donnees/manuel/_book/manuel_add.pdf" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Manuel (PDF)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cas.html#kit" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Kit de l’étudiant</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./enseignant.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">L’enseignant</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
         
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
-
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">Programme du semestre</h1>
-</div>
+<main class="content quarto-banner-title-block" id="quarto-document-content">
 
 
 
-<div class="quarto-title-meta">
-
-    
-  
-    
-  </div>
-  
-
-
-</header>
 
 
 <!-- Page écrite par outils/site.py à partir de PROGRAMME_SEMESTRE.md. -->
@@ -200,6 +319,59 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="les-quinze-semaines" class="level2">
 <h2 class="anchored" data-anchor-id="les-quinze-semaines">Les quinze semaines</h2>
+<div class="carte-semestre" role="table" aria-label="Le semestre en quinze semaines">
+<div class="cs-ligne cs-tete" role="row"><span class="cs-nom" role="columnheader"></span>
+<span class="cs-num" role="columnheader">1</span>
+<span class="cs-num" role="columnheader">2</span>
+<span class="cs-num" role="columnheader">3</span>
+<span class="cs-num" role="columnheader">4</span>
+<span class="cs-num" role="columnheader">5</span>
+<span class="cs-num" role="columnheader">6</span>
+<span class="cs-num" role="columnheader">7</span>
+<span class="cs-num" role="columnheader">8</span>
+<span class="cs-num" role="columnheader">9</span>
+<span class="cs-num" role="columnheader">10</span>
+<span class="cs-num" role="columnheader">11</span>
+<span class="cs-num" role="columnheader">12</span>
+<span class="cs-num" role="columnheader">13</span>
+<span class="cs-num" role="columnheader">14</span>
+<span class="cs-num" role="columnheader">15</span>
+</div>
+<div class="cs-ligne" role="row"><span class="cs-nom" role="rowheader">cours</span>
+<a class="cs-case ch0" role="cell" href="programme.html#les-quinze-semaines" title="Semaine 1 : C1 Introduction : un tableau, un nuage, cinq méthodes">C1</a>
+<a class="cs-case ch1" role="cell" href="programme.html#les-quinze-semaines" title="Semaine 2 : C2 Chapitre 1 (1re partie) : le tableau, les poids, le centre de gravité, les covariances, l'inertie">C2</a>
+<a class="cs-case ch1" role="cell" href="programme.html#les-quinze-semaines" title="Semaine 3 : C3 Chapitre 1 (2e partie) : réduire, corrélations, distances, Huygens, projeter sur un axe">C3</a>
+<a class="cs-case ch2" role="cell" href="programme.html#les-quinze-semaines" title="Semaine 4 : C4 Chapitre 2 (1re partie) : l'ACP, de l'idée de Pearson aux valeurs propres">C4</a>
+<a class="cs-case ch2" role="cell" href="programme.html#les-quinze-semaines" title="Semaine 5 : C5 Chapitre 2 (2e partie) : composantes, qualité, contributions, cercle des corrélations, éléments supplémentaires">C5</a>
+<a class="cs-case ch3" role="cell" href="programme.html#les-quinze-semaines" title="Semaine 6 : C6 Chapitre 3 (1re partie) : profils, indépendance, khi-deux, distance du khi-deux, valeurs propres">C6</a>
+<a class="cs-case ch3" role="cell" href="programme.html#les-quinze-semaines" title="Semaine 7 : C7 Chapitre 3 (2e partie) : axes, formule de transition, plan factoriel, aides, éléments supplémentaires">C7</a>
+<a class="cs-case ch4" role="cell" href="programme.html#les-quinze-semaines" title="Semaine 8 : C8 Chapitre 4 (1re partie) : tableau disjonctif, tableau de Burt, l'ACM comme AFC, valeurs propres">C8</a>
+<a class="cs-case ch4" role="cell" href="programme.html#les-quinze-semaines" title="Semaine 9 : C9 Chapitre 4 (2e partie) : coordonnées, relation barycentrique, aides, modalités rares, variables supplémentaires">C9</a>
+<a class="cs-case ch5" role="cell" href="programme.html#les-quinze-semaines" title="Semaine 10 : C10 Chapitre 5 (1re partie) : ressemblance, Huygens, Ward, dendrogramme, nombre de classes">C10</a>
+<a class="cs-case ch5" role="cell" href="programme.html#les-quinze-semaines" title="Semaine 11 : C11 Chapitre 5 (2e partie) : autres stratégies, silhouette, k-means, consolidation, classer sur les axes">C11</a>
+<a class="cs-case ch6" role="cell" href="programme.html#les-quinze-semaines" title="Semaine 12 : C12 Chapitre 6 (1re partie) : W et B, le critère, les facteurs, le plan discriminant">C12</a>
+<a class="cs-case ch6" role="cell" href="programme.html#les-quinze-semaines" title="Semaine 13 : C13 Chapitre 6 (2e partie) : Fisher, score et seuil, Mahalanobis, coûts, validation croisée">C13</a>
+<a class="cs-case ch7" role="cell" href="programme.html#les-quinze-semaines" title="Semaine 14 : C14 Synthèse : choisir une méthode, enchaîner ACP, classification et AFD">C14</a>
+<a class="cs-case ch7" role="cell" href="programme.html#les-quinze-semaines" title="Semaine 15 : Révision : les exercices à la main des six séries">Rév.</a>
+</div>
+<div class="cs-ligne" role="row"><span class="cs-nom" role="rowheader">TD · TP</span>
+<a class="cs-case ch0" role="cell" href="programme.html#les-quinze-semaines" title="Semaine 1 : Installation vérifiée ; un projet RStudio, un script, un fichier CSV">TP</a>
+<a class="cs-case ch1" role="cell" href="programme.html#les-quinze-semaines" title="Semaine 2 : Série 1, exercice 1.1 (à la main)">TD</a>
+<a class="cs-case ch1" role="cell" href="programme.html#les-quinze-semaines" title="Semaine 3 : Série 1 : exercice 1.3 sur machine (l'exercice 1.2 à la maison)">TP</a>
+<a class="cs-case ch2" role="cell" href="programme.html#les-quinze-semaines" title="Semaine 4 : Série 2, exercice 2.1 (à la main)">TD</a>
+<a class="cs-case ch2" role="cell" href="programme.html#les-quinze-semaines" title="Semaine 5 : Série 2, exercice 2.2 (à la main)">TD</a>
+<a class="cs-case ch2" role="cell" href="programme.html#les-quinze-semaines" title="Semaine 6 : TP ACP : série 2, exercice 2.3 ; cas de l'ONS (cas 1 et 2)">TP</a>
+<a class="cs-case ch3" role="cell" href="programme.html#les-quinze-semaines" title="Semaine 7 : Série 3, exercice 3.1 (à la main) ; l'exercice 3.2 à la maison">TD</a>
+<a class="cs-case ch3" role="cell" href="programme.html#les-quinze-semaines" title="Semaine 8 : TP AFC : série 3, exercice 3.3 ; cas de l'ONS (cas 1 et 2)">TP</a>
+<a class="cs-case ch4" role="cell" href="programme.html#les-quinze-semaines" title="Semaine 9 : Série 4, exercice 4.1 (à la main) ; l'exercice 4.2 à la maison">TD</a>
+<a class="cs-case ch4" role="cell" href="programme.html#les-quinze-semaines" title="Semaine 10 : TP ACM : série 4, exercice 4.3 ; cas de l'ONS">TP</a>
+<a class="cs-case ch5" role="cell" href="programme.html#les-quinze-semaines" title="Semaine 11 : Série 5, exercice 5.1 (à la main) ; l'exercice 5.2 à la maison">TD</a>
+<a class="cs-case ch5" role="cell" href="programme.html#les-quinze-semaines" title="Semaine 12 : TP classification : série 5, exercice 5.3 ; cas de l'ONS">TP</a>
+<a class="cs-case ch6" role="cell" href="programme.html#les-quinze-semaines" title="Semaine 13 : Série 6, exercice 6.1 (à la main) ; l'exercice 6.2 à la maison">TD</a>
+<a class="cs-case ch6" role="cell" href="programme.html#les-quinze-semaines" title="Semaine 14 : TP AFD : série 6, exercice 6.3 ; cas de l'ONS">TP</a>
+<a class="cs-case ch7" role="cell" href="programme.html#les-quinze-semaines" title="Semaine 15 : Rattrapage, questions">Rat.</a>
+</div>
+</div><ul class="legende-cs"><li class="ch0">introduction, installation</li><li class="ch1">ch. 1 · outils</li><li class="ch2">ch. 2 · ACP</li><li class="ch3">ch. 3 · AFC</li><li class="ch4">ch. 4 · ACM</li><li class="ch5">ch. 5 · classification</li><li class="ch6">ch. 6 · AFD</li><li class="ch7">synthèse, révision</li></ul>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 6%">
@@ -256,7 +428,7 @@ ul.task-list li input[type="checkbox"] {
 <td style="text-align: center;">3</td>
 <td style="text-align: center;">Cours</td>
 <td style="text-align: left;"><strong>C3</strong> Chapitre 1 (2e partie) : réduire, corrélations, distances, Huygens, projeter sur un axe</td>
-<td style="text-align: left;"><code>beamer_chapitre_1</code>, diapositives 14 à 23</td>
+<td style="text-align: left;"><a href="pdf/03_analyse_donnees/beamer/beamer_chapitre_1_clair.pdf"><code>beamer_chapitre_1</code></a>, diapositives 14 à 23</td>
 <td style="text-align: center;">1 h 30</td>
 <td style="text-align: left;">Manuel, chapitre 1</td>
 </tr>
@@ -288,7 +460,7 @@ ul.task-list li input[type="checkbox"] {
 <td style="text-align: center;">5</td>
 <td style="text-align: center;">Cours</td>
 <td style="text-align: left;"><strong>C5</strong> Chapitre 2 (2e partie) : composantes, qualité, contributions, cercle des corrélations, éléments supplémentaires</td>
-<td style="text-align: left;"><code>beamer_chapitre_2</code>, diapositives 14 à 23</td>
+<td style="text-align: left;"><a href="pdf/03_analyse_donnees/beamer/beamer_chapitre_2_clair.pdf"><code>beamer_chapitre_2</code></a>, diapositives 14 à 23</td>
 <td style="text-align: center;">1 h 30</td>
 <td style="text-align: left;">—</td>
 </tr>
@@ -320,7 +492,7 @@ ul.task-list li input[type="checkbox"] {
 <td style="text-align: center;">7</td>
 <td style="text-align: center;">Cours</td>
 <td style="text-align: left;"><strong>C7</strong> Chapitre 3 (2e partie) : axes, formule de transition, plan factoriel, aides, éléments supplémentaires</td>
-<td style="text-align: left;"><code>beamer_chapitre_3</code>, diapositives 14 à 25</td>
+<td style="text-align: left;"><a href="pdf/03_analyse_donnees/beamer/beamer_chapitre_3_clair.pdf"><code>beamer_chapitre_3</code></a>, diapositives 14 à 25</td>
 <td style="text-align: center;">1 h 30</td>
 <td style="text-align: left;">—</td>
 </tr>
@@ -352,7 +524,7 @@ ul.task-list li input[type="checkbox"] {
 <td style="text-align: center;">9</td>
 <td style="text-align: center;">Cours</td>
 <td style="text-align: left;"><strong>C9</strong> Chapitre 4 (2e partie) : coordonnées, relation barycentrique, aides, modalités rares, variables supplémentaires</td>
-<td style="text-align: left;"><code>beamer_chapitre_4</code>, diapositives 14 à 25</td>
+<td style="text-align: left;"><a href="pdf/03_analyse_donnees/beamer/beamer_chapitre_4_clair.pdf"><code>beamer_chapitre_4</code></a>, diapositives 14 à 25</td>
 <td style="text-align: center;">1 h 30</td>
 <td style="text-align: left;">—</td>
 </tr>
@@ -384,7 +556,7 @@ ul.task-list li input[type="checkbox"] {
 <td style="text-align: center;">11</td>
 <td style="text-align: center;">Cours</td>
 <td style="text-align: left;"><strong>C11</strong> Chapitre 5 (2e partie) : autres stratégies, silhouette, k-means, consolidation, classer sur les axes</td>
-<td style="text-align: left;"><code>beamer_chapitre_5</code>, diapositives 14 à 25</td>
+<td style="text-align: left;"><a href="pdf/03_analyse_donnees/beamer/beamer_chapitre_5_clair.pdf"><code>beamer_chapitre_5</code></a>, diapositives 14 à 25</td>
 <td style="text-align: center;">1 h 30</td>
 <td style="text-align: left;">—</td>
 </tr>
@@ -416,7 +588,7 @@ ul.task-list li input[type="checkbox"] {
 <td style="text-align: center;">13</td>
 <td style="text-align: center;">Cours</td>
 <td style="text-align: left;"><strong>C13</strong> Chapitre 6 (2e partie) : Fisher, score et seuil, Mahalanobis, coûts, validation croisée</td>
-<td style="text-align: left;"><code>beamer_chapitre_6</code>, diapositives 14 à 27</td>
+<td style="text-align: left;"><a href="pdf/03_analyse_donnees/beamer/beamer_chapitre_6_clair.pdf"><code>beamer_chapitre_6</code></a>, diapositives 14 à 27</td>
 <td style="text-align: center;">1 h 30</td>
 <td style="text-align: left;">—</td>
 </tr>
@@ -432,7 +604,7 @@ ul.task-list li input[type="checkbox"] {
 <td style="text-align: center;">14</td>
 <td style="text-align: center;">Cours</td>
 <td style="text-align: left;"><strong>C14</strong> Synthèse : choisir une méthode, enchaîner ACP, classification et AFD</td>
-<td style="text-align: left;"><code>beamer_introduction</code>, diapositives 6 et 7 ; manuel, conclusion ; <a href="pdf/01_langages/r/add/r_add.pdf"><code>r_add.pdf</code></a>, chapitre 9 (une étude complète des 48 wilayas)</td>
+<td style="text-align: left;"><a href="pdf/03_analyse_donnees/beamer/beamer_introduction_clair.pdf"><code>beamer_introduction</code></a>, diapositives 6 et 7 ; manuel, conclusion ; <a href="pdf/01_langages/r/add/r_add.pdf"><code>r_add.pdf</code></a>, chapitre 9 (une étude complète des 48 wilayas)</td>
 <td style="text-align: center;">1 h 30</td>
 <td style="text-align: left;">Les six fiches « À retenir » des Beamer</td>
 </tr>
@@ -518,7 +690,7 @@ ul.task-list li input[type="checkbox"] {
 
 
 
-</main> <!-- /main -->
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Retour au sommet</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
   const toggleBodyColorMode = (bsSheetEl) => {
@@ -753,7 +925,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
   }
     var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
     var mailtoRegex = new RegExp(/^mailto:/);
-      var filterRegex = new RegExp('/' + window.location.host + '/');
+      var filterRegex = new RegExp("https:\/\/kebhic\.github\.io\/l3-ea_add\/");
     var isInternal = (href) => {
         return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
     }
@@ -767,6 +939,11 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
         if (link.dataset.originalHref !== undefined) {
           link.href = link.dataset.originalHref;
         }
+          // target, if specified
+          link.setAttribute("target", "_blank");
+          if (link.getAttribute("rel") === null) {
+            link.setAttribute("rel", "noopener");
+          }
       }
     }
   function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
@@ -1080,22 +1257,43 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
   }
 });
 </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./index.html" class="pagination-link" aria-label="Accueil">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Accueil</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./environnement.html" class="pagination-link" aria-label="1 · Environnement">
+        <span class="nav-page-text">1 · Environnement</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
 </div> <!-- /content -->
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-      &nbsp;
-    </div>   
+<p>Analyse des données · L3 Économie des affaires<br>Année universitaire 2026-2027</p>
+</div>   
     <div class="nav-footer-center">
-<p>Hicham Kebieche — Université Abderrahmane Mira de Béjaïa, FSECSG — Année universitaire 2026-2027</p>
-</div>
-    <div class="nav-footer-right">
       &nbsp;
     </div>
+    <div class="nav-footer-right">
+<p>Hicham Kebieche · Université Abderrahmane Mira de Béjaïa, FSECSG</p>
+</div>
   </div>
 </footer>
+<script>
+// La barre du haut marque la page où l'on est (Quarto y marque l'entrée qui porte la colonne de gauche).
+document.querySelectorAll(".navbar .nav-link").forEach(function (a) {
+  a.classList.remove("active"); a.removeAttribute("aria-current");
+  var ici = location.pathname.replace(/index\.html$/, "");
+  if (a.pathname.replace(/index\.html$/, "") === ici) { a.classList.add("ici"); a.setAttribute("aria-current", "page"); }
+});
+</script>
 
 
 
 
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

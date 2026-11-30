@@ -6,8 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Chaque chapitre : son Beamer de cours, sa série corrigée, sa fiche de TD, son cas de l’ONS.">
 
-<title>Analyse des données – ADD · L3 EA</title>
+<title>Le cours – ADD · L3 EA</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -30,17 +31,20 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./cas.html" rel="next">
+<link href="./mathematiques.html" rel="prev">
+<link href="./images/monogramme-petit.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-2f5df379a58b258e96c21c0638c20c03.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b53751a350365c71b6c909e95f209ed1.css" rel="prefetch" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-ee3aced82f69e8e5c4a6250741a582e3.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-db2e406b70678e4ba227541809617533.css" rel="prefetch" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-98bc5e15ca00986a511e66da801f1277.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-72089dd9cb6fff495bec2b96d46ad5de.min.css" rel="prefetch" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-5cf976bde664afd4344fc05d082c0dfc.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-45d77e7d4bc2c58ddd33050165d8d298.min.css" rel="prefetch" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -68,20 +72,41 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Recherche"
   }
 }</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<meta name="theme-color" content="#FBF8F1">
+<meta name="author" content="Hicham Kebieche">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="images/icone-192.png">
 
 
 <link rel="stylesheet" href="styles.css">
+<meta property="og:title" content="Le cours – ADD · L3 EA">
+<meta property="og:description" content="Chaque chapitre : son Beamer de cours, sa série corrigée, sa fiche de TD, son cas de l’ONS.">
+<meta property="og:image" content="https://kebhic.github.io/l3-ea_add/images/partage.png">
+<meta property="og:site_name" content="ADD · L3 EA">
+<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1200">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:title" content="Le cours – ADD · L3 EA">
+<meta name="twitter:description" content="Chaque chapitre : son Beamer de cours, sa série corrigée, sa fiche de TD, son cas de l’ONS.">
+<meta name="twitter:image" content="https://kebhic.github.io/l3-ea_add/images/partage.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image-height" content="630">
+<meta name="twitter:image-width" content="1200">
 </head>
 
-<body class="nav-fixed">
+<body class="nav-sidebar docked nav-fixed">
 
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top">
+  <header id="quarto-header" class="headroom fixed-top quarto-banner">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./images/monogramme.svg" alt="Monogramme de Hicham Kebieche" class="navbar-logo">
+    </a>
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">ADD · L3 EA</span>
+    <span class="navbar-title">Analyse des données · L3 EA</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Recherche"></div>
@@ -89,38 +114,26 @@ ul.task-list li input[type="checkbox"] {
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
-    <a class="nav-link" href="./index.html"> 
-<span class="menu-text">Accueil</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./programme.html"> 
+    <a class="nav-link active" href="./programme.html" aria-current="page"> <i class="bi bi-calendar3" role="img">
+</i> 
 <span class="menu-text">Programme</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./environnement.html"> 
-<span class="menu-text">Environnement</span></a>
+    <a class="nav-link" href="./analyse_donnees.html"> <i class="bi bi-diagram-3" role="img">
+</i> 
+<span class="menu-text">Le cours</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./langages.html"> 
-<span class="menu-text">Langages</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./mathematiques.html"> 
-<span class="menu-text">Maths</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link active" href="./analyse_donnees.html" aria-current="page"> 
-<span class="menu-text">Cours</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./cas.html"> 
-<span class="menu-text">Cas ONS</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./pdf/03_analyse_donnees/manuel/_book/manuel_add.pdf"> 
+    <a class="nav-link" href="./pdf/03_analyse_donnees/manuel/_book/manuel_add.pdf"> <i class="bi bi-book" role="img">
+</i> 
 <span class="menu-text">Manuel</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./enseignant.html"> <i class="bi bi-person-badge" role="img">
+</i> 
+<span class="menu-text">L’enseignant</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -129,145 +142,353 @@ ul.task-list li input[type="checkbox"] {
 </div>
       </div> <!-- /container-fluid -->
     </nav>
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Basculer la barre latérale" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./environnement.html">Les blocs</a></li><li class="breadcrumb-item"><a href="./analyse_donnees.html">4 · Le cours</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Basculer la barre latérale" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<header id="title-block-header" class="quarto-title-block default page-columns page-full">
+  <div class="quarto-title-banner page-columns page-full">
+    <div class="quarto-title column-body"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./environnement.html">Les blocs</a></li><li class="breadcrumb-item"><a href="./analyse_donnees.html">4 · Le cours</a></li></ol></nav>
+      <h1 class="title">Le cours</h1>
+            <p class="subtitle lead">bloc 4 · le manuel et les six chapitres</p>
+                  <div>
+        <div class="description">
+          Chaque chapitre : son Beamer de cours, sa série corrigée, sa fiche de TD, son cas de l’ONS.
+        </div>
+      </div>
+                </div>
+  </div>
+    
+  
+  <div class="quarto-title-meta">
+
+      
+    
+      
+    </div>
+    
+  
+  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Accueil</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./programme.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Programme du semestre</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Les blocs</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Basculer la section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./environnement.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1 · Environnement</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./langages.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2 · Langages</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./mathematiques.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3 · Mathématiques</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./analyse_donnees.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">4 · Le cours</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cas.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5 · Cas de l’ONS</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Ressources</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Basculer la section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pdf/03_analyse_donnees/manuel/_book/manuel_add.pdf" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Manuel (PDF)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cas.html#kit" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Kit de l’étudiant</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./enseignant.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">L’enseignant</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">Sur cette page</h2>
    
   <ul>
-  <li><a href="#le-manuel" id="toc-le-manuel" class="nav-link active" data-scroll-target="#le-manuel">Le manuel</a></li>
-  <li><a href="#les-beamer-de-cours" id="toc-les-beamer-de-cours" class="nav-link" data-scroll-target="#les-beamer-de-cours">Les Beamer de cours</a></li>
-  <li><a href="#les-séries-corrigées-et-les-fiches-de-td" id="toc-les-séries-corrigées-et-les-fiches-de-td" class="nav-link" data-scroll-target="#les-séries-corrigées-et-les-fiches-de-td">Les séries corrigées et les fiches de TD</a></li>
+  <li><a href="#le-manuel-et-lintroduction" id="toc-le-manuel-et-lintroduction" class="nav-link active" data-scroll-target="#le-manuel-et-lintroduction">Le manuel et l’introduction</a></li>
+  <li><a href="#chapitre-1" id="toc-chapitre-1" class="nav-link" data-scroll-target="#chapitre-1">Chapitre 1 · Les outils : données, matrices, distances, inertie</a></li>
+  <li><a href="#chapitre-2" id="toc-chapitre-2" class="nav-link" data-scroll-target="#chapitre-2">Chapitre 2 · L’analyse en composantes principales</a></li>
+  <li><a href="#chapitre-3" id="toc-chapitre-3" class="nav-link" data-scroll-target="#chapitre-3">Chapitre 3 · L’analyse factorielle des correspondances</a></li>
+  <li><a href="#chapitre-4" id="toc-chapitre-4" class="nav-link" data-scroll-target="#chapitre-4">Chapitre 4 · L’analyse des correspondances multiples</a></li>
+  <li><a href="#chapitre-5" id="toc-chapitre-5" class="nav-link" data-scroll-target="#chapitre-5">Chapitre 5 · Les méthodes de classification</a></li>
+  <li><a href="#chapitre-6" id="toc-chapitre-6" class="nav-link" data-scroll-target="#chapitre-6">Chapitre 6 · L’analyse factorielle discriminante</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
-
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">Analyse des données</h1>
-</div>
+<main class="content quarto-banner-title-block" id="quarto-document-content">
 
 
 
-<div class="quarto-title-meta">
-
-    
-  
-    
-  </div>
-  
-
-
-</header>
 
 
 <!-- Page écrite par outils/site.py : ne pas la modifier. -->
 <p>Le manuel <em>Analyse des données</em> : une introduction générale, six chapitres, une conclusion et quatre annexes. Chaque chapitre a son Beamer de cours, sa série corrigée et sa fiche de TD à compléter, aux mêmes numéros d’exercices : deux exercices à la main, un TP sur machine. Les notations sont celles de Saporta ; les exemples ont trois variables ou plus.</p>
-<section id="le-manuel" class="level2">
-<h2 class="anchored" data-anchor-id="le-manuel">Le manuel</h2>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th style="text-align: left;">Support</th>
-<th style="text-align: left;">Fichiers</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;"><strong>Manuel « Analyse des données »</strong><br>493 pages : six chapitres, conclusion, annexes A (glossaire), B (mathématiques), C (R) et D (AFDM et AFM) ; en PDF.</td>
-<td style="text-align: left;"><a href="pdf/03_analyse_donnees/manuel/_book/manuel_add.pdf">PDF</a></td>
-</tr>
-</tbody>
-</table>
+<section id="le-manuel-et-lintroduction" class="level2">
+<h2 class="anchored" data-anchor-id="le-manuel-et-lintroduction">Le manuel et l’introduction</h2>
+<div class="catalogue">
+<div class="entete" aria-hidden="true"><span>Support</span><span>Genre</span><span>Formats</span></div>
+<div class="ligne">
+<p><span class="support-titre">Manuel « Analyse des données »</span><span class="support-desc">493 pages : six chapitres, conclusion, annexes A (glossaire), B (mathématiques), C (R) et D (AFDM et AFM).</span></p>
+<p><span class="genre">manuel</span></p>
+<div class="formats"><a class="puce" href="pdf/03_analyse_donnees/manuel/_book/manuel_add.pdf"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>PDF</a></div>
+</div>
+<div class="ligne">
+<p><span class="support-titre">Introduction : un tableau, un nuage, cinq méthodes</span><span class="support-desc">Séance C1.</span></p>
+<p><span class="genre">Beamer</span></p>
+<div class="formats"><a class="puce" href="pdf/03_analyse_donnees/beamer/beamer_introduction_clair.pdf"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a class="puce" href="pdf/03_analyse_donnees/beamer/beamer_introduction_sombre.pdf"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a></div>
+</div>
+</div>
 </section>
-<section id="les-beamer-de-cours" class="level2">
-<h2 class="anchored" data-anchor-id="les-beamer-de-cours">Les Beamer de cours</h2>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th style="text-align: left;">Support</th>
-<th style="text-align: left;">Fichiers</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;"><strong>Introduction</strong><br>Séance C1.</td>
-<td style="text-align: left;"><a href="pdf/03_analyse_donnees/beamer/beamer_introduction_clair.pdf">clair</a> · <a href="pdf/03_analyse_donnees/beamer/beamer_introduction_sombre.pdf">sombre</a></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Chapitre 1 — Les outils : données, matrices, distances, inertie</strong><br>Séances C2 et C3.</td>
-<td style="text-align: left;"><a href="pdf/03_analyse_donnees/beamer/beamer_chapitre_1_clair.pdf">clair</a> · <a href="pdf/03_analyse_donnees/beamer/beamer_chapitre_1_sombre.pdf">sombre</a> · <a href="animations/add_ch1/beamer_chapitre_1_prototype.html">aperçu animé</a></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>Chapitre 2 — L’analyse en composantes principales (ACP)</strong><br>Séances C4 et C5.</td>
-<td style="text-align: left;"><a href="pdf/03_analyse_donnees/beamer/beamer_chapitre_2_clair.pdf">clair</a> · <a href="pdf/03_analyse_donnees/beamer/beamer_chapitre_2_sombre.pdf">sombre</a> · <a href="animations/add_ch2/beamer_chapitre_2_prototype.html">aperçu animé</a></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Chapitre 3 — L’analyse factorielle des correspondances (AFC)</strong><br>Séances C6 et C7.</td>
-<td style="text-align: left;"><a href="pdf/03_analyse_donnees/beamer/beamer_chapitre_3_clair.pdf">clair</a> · <a href="pdf/03_analyse_donnees/beamer/beamer_chapitre_3_sombre.pdf">sombre</a> · <a href="animations/add_ch3/beamer_chapitre_3_prototype.html">aperçu animé</a></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>Chapitre 4 — L’analyse des correspondances multiples (ACM)</strong><br>Séances C8 et C9.</td>
-<td style="text-align: left;"><a href="pdf/03_analyse_donnees/beamer/beamer_chapitre_4_clair.pdf">clair</a> · <a href="pdf/03_analyse_donnees/beamer/beamer_chapitre_4_sombre.pdf">sombre</a> · <a href="animations/add_ch4/beamer_chapitre_4_prototype.html">aperçu animé</a></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Chapitre 5 — Les méthodes de classification</strong><br>Séances C10 et C11.</td>
-<td style="text-align: left;"><a href="pdf/03_analyse_donnees/beamer/beamer_chapitre_5_clair.pdf">clair</a> · <a href="pdf/03_analyse_donnees/beamer/beamer_chapitre_5_sombre.pdf">sombre</a> · <a href="animations/add_ch5/beamer_chapitre_5_prototype.html">aperçu animé</a></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>Chapitre 6 — L’analyse factorielle discriminante (AFD)</strong><br>Séances C12 et C13.</td>
-<td style="text-align: left;"><a href="pdf/03_analyse_donnees/beamer/beamer_chapitre_6_clair.pdf">clair</a> · <a href="pdf/03_analyse_donnees/beamer/beamer_chapitre_6_sombre.pdf">sombre</a> · <a href="animations/add_ch6/beamer_chapitre_6_prototype.html">aperçu animé</a></td>
-</tr>
-</tbody>
-</table>
+<section id="chapitre-1" class="level2">
+<h2 class="anchored" data-anchor-id="chapitre-1">Chapitre 1 · Les outils : données, matrices, distances, inertie</h2>
+<p class="titre-chap ch1"><svg class="glyphe" viewbox="0 0 40 40" width="44" height="44" role="img" aria-label="chapitre 1, Outils"><title>chapitre 1, Outils</title><path d="M9 7 H6 V33 H9 M31 7 H34 V33 H31" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="13" cy="12" r="1.9" fill="currentColor"></circle><circle cx="20" cy="12" r="1.9" fill="currentColor"></circle><circle cx="27" cy="12" r="1.9" fill="currentColor"></circle><circle cx="13" cy="20" r="1.9" fill="currentColor"></circle><circle cx="20" cy="20" r="1.9" fill="currentColor"></circle><circle cx="27" cy="20" r="1.9" fill="currentColor"></circle><circle cx="13" cy="28" r="1.9" fill="currentColor"></circle><circle cx="20" cy="28" r="1.9" fill="currentColor"></circle><circle cx="27" cy="28" r="1.9" fill="currentColor"></circle></svg><span><em>Comment écrire un tableau de données, mesurer des distances et une dispersion ?</em> Le tableau, ses poids, son centre de gravité, les covariances, l'inertie, les projections.</span></p>
+<div class="catalogue">
+<div class="entete" aria-hidden="true"><span>Support</span><span>Genre</span><span>Formats</span></div>
+<div class="ligne ch1">
+<p><span class="support-titre">Beamer du chapitre 1</span><span class="support-desc">Séances C2, C3.</span></p>
+<p><span class="genre">Beamer</span></p>
+<div class="formats"><a class="puce" href="pdf/03_analyse_donnees/beamer/beamer_chapitre_1_clair.pdf"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a class="puce" href="pdf/03_analyse_donnees/beamer/beamer_chapitre_1_sombre.pdf"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a class="puce puce-anime" href="animations/add_ch1/beamer_chapitre_1_prototype.html"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>aperçu animé</a></div>
+</div>
+<div class="ligne ch1">
+<p><span class="support-titre">Série 1 et fiche de TD 1</span><span class="support-desc">Exercices 1.1 et 1.2 à la main, 1.3 sur machine ; corrigés dans la série.</span></p>
+<p><span class="genre">série · fiche</span></p>
+<div class="formats"><a class="puce" href="pdf/03_analyse_donnees/series/serie_1.pdf"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>série corrigée</a> <a class="puce" href="pdf/03_analyse_donnees/td/td_chapitre_1.pdf"><i class="bi bi-pencil-square" aria-hidden="true"></i>fiche</a></div>
+</div>
+<div class="ligne ch1">
+<p><span class="support-titre">En R et en Python</span><span class="support-desc">Chapitre 3 des polycopiés « pour l'analyse des données ».</span></p>
+<p><span class="genre">polycopié</span></p>
+<div class="formats"><a class="puce" href="pdf/01_langages/r/add/r_add.pdf"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>R</a> <a class="puce" href="pdf/01_langages/python/add/python_add.pdf"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>Python</a></div>
+</div>
+<div class="ligne ch1">
+<p><span class="support-titre">Algèbre linéaire pour l'analyse des données</span><span class="support-desc">Le supplément de calcul du chapitre.</span></p>
+<p><span class="genre">livret</span></p>
+<div class="formats"><a class="puce" href="pdf/02_mathematiques/algebre_lineaire/algebre_lineaire.pdf"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>livret</a></div>
+</div>
+</div>
 </section>
-<section id="les-séries-corrigées-et-les-fiches-de-td" class="level2">
-<h2 class="anchored" data-anchor-id="les-séries-corrigées-et-les-fiches-de-td">Les séries corrigées et les fiches de TD</h2>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th style="text-align: left;">Support</th>
-<th style="text-align: left;">Fichiers</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;"><strong>Série 1 — Les outils : données, matrices, distances, inertie</strong><br>Exercices 1.1 et 1.2 à la main, 1.3 sur machine.</td>
-<td style="text-align: left;"><a href="pdf/03_analyse_donnees/series/serie_1.pdf">série corrigée</a> · <a href="pdf/03_analyse_donnees/td/td_chapitre_1.pdf">fiche</a></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Série 2 — L’analyse en composantes principales (ACP)</strong><br>Exercices 2.1 et 2.2 à la main, 2.3 sur machine.</td>
-<td style="text-align: left;"><a href="pdf/03_analyse_donnees/series/serie_2.pdf">série corrigée</a> · <a href="pdf/03_analyse_donnees/td/td_chapitre_2.pdf">fiche</a></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>Série 3 — L’analyse factorielle des correspondances (AFC)</strong><br>Exercices 3.1 et 3.2 à la main, 3.3 sur machine.</td>
-<td style="text-align: left;"><a href="pdf/03_analyse_donnees/series/serie_3.pdf">série corrigée</a> · <a href="pdf/03_analyse_donnees/td/td_chapitre_3.pdf">fiche</a></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Série 4 — L’analyse des correspondances multiples (ACM)</strong><br>Exercices 4.1 et 4.2 à la main, 4.3 sur machine.</td>
-<td style="text-align: left;"><a href="pdf/03_analyse_donnees/series/serie_4.pdf">série corrigée</a> · <a href="pdf/03_analyse_donnees/td/td_chapitre_4.pdf">fiche</a></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>Série 5 — Les méthodes de classification</strong><br>Exercices 5.1 et 5.2 à la main, 5.3 sur machine.</td>
-<td style="text-align: left;"><a href="pdf/03_analyse_donnees/series/serie_5.pdf">série corrigée</a> · <a href="pdf/03_analyse_donnees/td/td_chapitre_5.pdf">fiche</a></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Série 6 — L’analyse factorielle discriminante (AFD)</strong><br>Exercices 6.1 et 6.2 à la main, 6.3 sur machine.</td>
-<td style="text-align: left;"><a href="pdf/03_analyse_donnees/series/serie_6.pdf">série corrigée</a> · <a href="pdf/03_analyse_donnees/td/td_chapitre_6.pdf">fiche</a></td>
-</tr>
-</tbody>
-</table>
+<section id="chapitre-2" class="level2">
+<h2 class="anchored" data-anchor-id="chapitre-2">Chapitre 2 · L’analyse en composantes principales</h2>
+<p class="titre-chap ch2"><svg class="glyphe" viewbox="0 0 40 40" width="44" height="44" role="img" aria-label="chapitre 2, ACP"><title>chapitre 2, ACP</title><circle cx="10.0" cy="27.0" r="1.8" fill="currentColor" opacity=".75"></circle><circle cx="14.0" cy="22.0" r="1.8" fill="currentColor" opacity=".75"></circle><circle cx="17.0" cy="25.0" r="1.8" fill="currentColor" opacity=".75"></circle><circle cx="20.0" cy="19.0" r="1.8" fill="currentColor" opacity=".75"></circle><circle cx="23.0" cy="21.0" r="1.8" fill="currentColor" opacity=".75"></circle><circle cx="26.0" cy="15.0" r="1.8" fill="currentColor" opacity=".75"></circle><circle cx="29.0" cy="13.0" r="1.8" fill="currentColor" opacity=".75"></circle><circle cx="13.0" cy="30.0" r="1.8" fill="currentColor" opacity=".75"></circle><circle cx="31.0" cy="17.0" r="1.8" fill="currentColor" opacity=".75"></circle><circle cx="24.0" cy="26.0" r="1.8" fill="currentColor" opacity=".75"></circle><path d="M6 31 L34 11" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"></path><path d="M16 12 L24 29" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2.5 2"></path></svg><span><em>Quels grands axes résument des variables chiffrées ?</em> Valeurs et vecteurs propres, plan des individus, cercle des corrélations, aides à la lecture.</span></p>
+<div class="catalogue">
+<div class="entete" aria-hidden="true"><span>Support</span><span>Genre</span><span>Formats</span></div>
+<div class="ligne ch2">
+<p><span class="support-titre">Beamer du chapitre 2</span><span class="support-desc">Séances C4, C5.</span></p>
+<p><span class="genre">Beamer</span></p>
+<div class="formats"><a class="puce" href="pdf/03_analyse_donnees/beamer/beamer_chapitre_2_clair.pdf"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a class="puce" href="pdf/03_analyse_donnees/beamer/beamer_chapitre_2_sombre.pdf"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a class="puce puce-anime" href="animations/add_ch2/beamer_chapitre_2_prototype.html"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>aperçu animé</a></div>
+</div>
+<div class="ligne ch2">
+<p><span class="support-titre">Série 2 et fiche de TD 2</span><span class="support-desc">Exercices 2.1 et 2.2 à la main, 2.3 sur machine ; corrigés dans la série.</span></p>
+<p><span class="genre">série · fiche</span></p>
+<div class="formats"><a class="puce" href="pdf/03_analyse_donnees/series/serie_2.pdf"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>série corrigée</a> <a class="puce" href="pdf/03_analyse_donnees/td/td_chapitre_2.pdf"><i class="bi bi-pencil-square" aria-hidden="true"></i>fiche</a></div>
+</div>
+<div class="ligne ch2">
+<p><span class="support-titre">L'ACP appliquée aux wilayas d'Algérie</span><span class="support-desc">Six indicateurs d'équipement (2017), treize indicateurs du recensement (2008), vingt-huit indicateurs (2012).</span></p>
+<p><span class="genre">cas de l'ONS</span></p>
+<div class="formats"><a class="puce" href="pdf/04_cas_algerie/beamer_cas_acp_clair.pdf"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a class="puce" href="pdf/04_cas_algerie/beamer_cas_acp_sombre.pdf"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a></div>
+</div>
+<div class="ligne ch2">
+<p><span class="support-titre">En R et en Python</span><span class="support-desc">Chapitre 4 des polycopiés « pour l'analyse des données ».</span></p>
+<p><span class="genre">polycopié</span></p>
+<div class="formats"><a class="puce" href="pdf/01_langages/r/add/r_add.pdf"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>R</a> <a class="puce" href="pdf/01_langages/python/add/python_add.pdf"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>Python</a></div>
+</div>
+<div class="ligne ch2">
+<p><span class="support-titre">Livret de l'annexe B</span><span class="support-desc">Le supplément de calcul du chapitre.</span></p>
+<p><span class="genre">livret</span></p>
+<div class="formats"><a class="puce" href="pdf/02_mathematiques/annexe_b/annexe_b.pdf"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>livret</a></div>
+</div>
+<div class="ligne ch2">
+<p><span class="support-titre">Valeurs propres, diagonalisation et SVD</span><span class="support-desc">Le supplément de calcul du chapitre.</span></p>
+<p><span class="genre">livret</span></p>
+<div class="formats"><a class="puce" href="pdf/02_mathematiques/eigen_diag/eigen_diag.pdf"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>livret</a></div>
+</div>
+</div>
+</section>
+<section id="chapitre-3" class="level2">
+<h2 class="anchored" data-anchor-id="chapitre-3">Chapitre 3 · L’analyse factorielle des correspondances</h2>
+<p class="titre-chap ch3"><svg class="glyphe" viewbox="0 0 40 40" width="44" height="44" role="img" aria-label="chapitre 3, AFC"><title>chapitre 3, AFC</title><rect x="8.0" y="8.0" width="7.0" height="7.0" rx="1" fill="currentColor" opacity="0.91"></rect><rect x="18.8" y="9.8" width="3.5" height="3.5" rx="1" fill="currentColor" opacity="0.63"></rect><rect x="27.8" y="9.8" width="3.5" height="3.5" rx="1" fill="currentColor" opacity="0.63"></rect><rect x="10.2" y="19.2" width="2.5" height="2.5" rx="1" fill="currentColor" opacity="0.55"></rect><rect x="17.5" y="17.5" width="6.0" height="6.0" rx="1" fill="currentColor" opacity="0.83"></rect><rect x="28.8" y="19.8" width="1.5" height="1.5" rx="1" fill="currentColor" opacity="0.47"></rect><rect x="10.8" y="28.8" width="1.5" height="1.5" rx="1" fill="currentColor" opacity="0.47"></rect><rect x="19.2" y="28.2" width="2.5" height="2.5" rx="1" fill="currentColor" opacity="0.55"></rect><rect x="26.0" y="26.0" width="7.0" height="7.0" rx="1" fill="currentColor" opacity="0.91"></rect></svg><span><em>Quels liens entre les modalités de deux variables ?</em> Profils, khi-deux, distance du khi-deux, formule de transition, plan factoriel.</span></p>
+<div class="catalogue">
+<div class="entete" aria-hidden="true"><span>Support</span><span>Genre</span><span>Formats</span></div>
+<div class="ligne ch3">
+<p><span class="support-titre">Beamer du chapitre 3</span><span class="support-desc">Séances C6, C7.</span></p>
+<p><span class="genre">Beamer</span></p>
+<div class="formats"><a class="puce" href="pdf/03_analyse_donnees/beamer/beamer_chapitre_3_clair.pdf"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a class="puce" href="pdf/03_analyse_donnees/beamer/beamer_chapitre_3_sombre.pdf"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a class="puce puce-anime" href="animations/add_ch3/beamer_chapitre_3_prototype.html"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>aperçu animé</a></div>
+</div>
+<div class="ligne ch3">
+<p><span class="support-titre">Série 3 et fiche de TD 3</span><span class="support-desc">Exercices 3.1 et 3.2 à la main, 3.3 sur machine ; corrigés dans la série.</span></p>
+<p><span class="genre">série · fiche</span></p>
+<div class="formats"><a class="puce" href="pdf/03_analyse_donnees/series/serie_3.pdf"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>série corrigée</a> <a class="puce" href="pdf/03_analyse_donnees/td/td_chapitre_3.pdf"><i class="bi bi-pencil-square" aria-hidden="true"></i>fiche</a></div>
+</div>
+<div class="ligne ch3">
+<p><span class="support-titre">L'AFC appliquée aux données de l'ONS</span><span class="support-desc">Les communes changent de classe (1998-2008) ; situation des habitants ; niveau d'instruction ; hôtellerie 2010 et 2016.</span></p>
+<p><span class="genre">cas de l'ONS</span></p>
+<div class="formats"><a class="puce" href="pdf/04_cas_algerie/beamer_cas_afc_clair.pdf"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a class="puce" href="pdf/04_cas_algerie/beamer_cas_afc_sombre.pdf"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a></div>
+</div>
+<div class="ligne ch3">
+<p><span class="support-titre">En R et en Python</span><span class="support-desc">Chapitre 5 des polycopiés « pour l'analyse des données ».</span></p>
+<p><span class="genre">polycopié</span></p>
+<div class="formats"><a class="puce" href="pdf/01_langages/r/add/r_add.pdf"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>R</a> <a class="puce" href="pdf/01_langages/python/add/python_add.pdf"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>Python</a></div>
+</div>
+<div class="ligne ch3">
+<p><span class="support-titre">Tableaux de contingence, khi-deux et AFC</span><span class="support-desc">Le supplément de calcul du chapitre.</span></p>
+<p><span class="genre">livret</span></p>
+<div class="formats"><a class="puce" href="pdf/02_mathematiques/afc_calculs/afc_calculs.pdf"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>livret</a></div>
+</div>
+</div>
+</section>
+<section id="chapitre-4" class="level2">
+<h2 class="anchored" data-anchor-id="chapitre-4">Chapitre 4 · L’analyse des correspondances multiples</h2>
+<p class="titre-chap ch4"><svg class="glyphe" viewbox="0 0 40 40" width="44" height="44" role="img" aria-label="chapitre 4, ACM"><title>chapitre 4, ACM</title><rect x="7" y="9" width="6" height="6" rx="1" fill="currentColor" stroke="currentColor" stroke-width="1.2"></rect><rect x="14" y="9" width="6" height="6" rx="1" fill="none" stroke="currentColor" stroke-width="1.2"></rect><rect x="21" y="9" width="6" height="6" rx="1" fill="currentColor" stroke="currentColor" stroke-width="1.2"></rect><rect x="28" y="9" width="6" height="6" rx="1" fill="none" stroke="currentColor" stroke-width="1.2"></rect><rect x="7" y="17" width="6" height="6" rx="1" fill="none" stroke="currentColor" stroke-width="1.2"></rect><rect x="14" y="17" width="6" height="6" rx="1" fill="currentColor" stroke="currentColor" stroke-width="1.2"></rect><rect x="21" y="17" width="6" height="6" rx="1" fill="currentColor" stroke="currentColor" stroke-width="1.2"></rect><rect x="28" y="17" width="6" height="6" rx="1" fill="none" stroke="currentColor" stroke-width="1.2"></rect><rect x="7" y="25" width="6" height="6" rx="1" fill="currentColor" stroke="currentColor" stroke-width="1.2"></rect><rect x="14" y="25" width="6" height="6" rx="1" fill="none" stroke="currentColor" stroke-width="1.2"></rect><rect x="21" y="25" width="6" height="6" rx="1" fill="none" stroke="currentColor" stroke-width="1.2"></rect><rect x="28" y="25" width="6" height="6" rx="1" fill="currentColor" stroke="currentColor" stroke-width="1.2"></rect></svg><span><em>Quels profils dans un questionnaire ?</em> Tableau disjonctif, tableau de Burt, relation barycentrique, modalités rares.</span></p>
+<div class="catalogue">
+<div class="entete" aria-hidden="true"><span>Support</span><span>Genre</span><span>Formats</span></div>
+<div class="ligne ch4">
+<p><span class="support-titre">Beamer du chapitre 4</span><span class="support-desc">Séances C8, C9.</span></p>
+<p><span class="genre">Beamer</span></p>
+<div class="formats"><a class="puce" href="pdf/03_analyse_donnees/beamer/beamer_chapitre_4_clair.pdf"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a class="puce" href="pdf/03_analyse_donnees/beamer/beamer_chapitre_4_sombre.pdf"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a class="puce puce-anime" href="animations/add_ch4/beamer_chapitre_4_prototype.html"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>aperçu animé</a></div>
+</div>
+<div class="ligne ch4">
+<p><span class="support-titre">Série 4 et fiche de TD 4</span><span class="support-desc">Exercices 4.1 et 4.2 à la main, 4.3 sur machine ; corrigés dans la série.</span></p>
+<p><span class="genre">série · fiche</span></p>
+<div class="formats"><a class="puce" href="pdf/03_analyse_donnees/series/serie_4.pdf"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>série corrigée</a> <a class="puce" href="pdf/03_analyse_donnees/td/td_chapitre_4.pdf"><i class="bi bi-pencil-square" aria-hidden="true"></i>fiche</a></div>
+</div>
+<div class="ligne ch4">
+<p><span class="support-titre">L'ACM appliquée aux données de l'ONS</span><span class="support-desc">Les 1 541 communes de 1998 à 2008 ; les wilayas en classes.</span></p>
+<p><span class="genre">cas de l'ONS</span></p>
+<div class="formats"><a class="puce" href="pdf/04_cas_algerie/beamer_cas_acm_clair.pdf"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a class="puce" href="pdf/04_cas_algerie/beamer_cas_acm_sombre.pdf"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a></div>
+</div>
+<div class="ligne ch4">
+<p><span class="support-titre">En R et en Python</span><span class="support-desc">Chapitre 6 des polycopiés « pour l'analyse des données ».</span></p>
+<p><span class="genre">polycopié</span></p>
+<div class="formats"><a class="puce" href="pdf/01_langages/r/add/r_add.pdf"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>R</a> <a class="puce" href="pdf/01_langages/python/add/python_add.pdf"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>Python</a></div>
+</div>
+</div>
+</section>
+<section id="chapitre-5" class="level2">
+<h2 class="anchored" data-anchor-id="chapitre-5">Chapitre 5 · Les méthodes de classification</h2>
+<p class="titre-chap ch5"><svg class="glyphe" viewbox="0 0 40 40" width="44" height="44" role="img" aria-label="chapitre 5, Classification"><title>chapitre 5, Classification</title><path d="M8 33 V27 H13 V33 M10.5 27 V20 H19 V33 M24 33 V24 H31 V33 M14.8 20 V10 H27.5 V24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"></path><path d="M5 16 H35" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2 2"></path></svg><span><em>Comment former des groupes homogènes ?</em> Distances, critère de Ward, dendrogramme, k-means, consolidation, description des classes.</span></p>
+<div class="catalogue">
+<div class="entete" aria-hidden="true"><span>Support</span><span>Genre</span><span>Formats</span></div>
+<div class="ligne ch5">
+<p><span class="support-titre">Beamer du chapitre 5</span><span class="support-desc">Séances C10, C11.</span></p>
+<p><span class="genre">Beamer</span></p>
+<div class="formats"><a class="puce" href="pdf/03_analyse_donnees/beamer/beamer_chapitre_5_clair.pdf"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a class="puce" href="pdf/03_analyse_donnees/beamer/beamer_chapitre_5_sombre.pdf"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a class="puce puce-anime" href="animations/add_ch5/beamer_chapitre_5_prototype.html"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>aperçu animé</a></div>
+</div>
+<div class="ligne ch5">
+<p><span class="support-titre">Série 5 et fiche de TD 5</span><span class="support-desc">Exercices 5.1 et 5.2 à la main, 5.3 sur machine ; corrigés dans la série.</span></p>
+<p><span class="genre">série · fiche</span></p>
+<div class="formats"><a class="puce" href="pdf/03_analyse_donnees/series/serie_5.pdf"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>série corrigée</a> <a class="puce" href="pdf/03_analyse_donnees/td/td_chapitre_5.pdf"><i class="bi bi-pencil-square" aria-hidden="true"></i>fiche</a></div>
+</div>
+<div class="ligne ch5">
+<p><span class="support-titre">La classification appliquée aux données de l'ONS</span><span class="support-desc">Une typologie des 48 wilayas ; l'hébergement touristique ; les communes, la statistique contre l'administration.</span></p>
+<p><span class="genre">cas de l'ONS</span></p>
+<div class="formats"><a class="puce" href="pdf/04_cas_algerie/beamer_cas_classif_clair.pdf"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a class="puce" href="pdf/04_cas_algerie/beamer_cas_classif_sombre.pdf"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a></div>
+</div>
+<div class="ligne ch5">
+<p><span class="support-titre">En R et en Python</span><span class="support-desc">Chapitre 7 des polycopiés « pour l'analyse des données ».</span></p>
+<p><span class="genre">polycopié</span></p>
+<div class="formats"><a class="puce" href="pdf/01_langages/r/add/r_add.pdf"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>R</a> <a class="puce" href="pdf/01_langages/python/add/python_add.pdf"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>Python</a></div>
+</div>
+</div>
+</section>
+<section id="chapitre-6" class="level2">
+<h2 class="anchored" data-anchor-id="chapitre-6">Chapitre 6 · L’analyse factorielle discriminante</h2>
+<p class="titre-chap ch6"><svg class="glyphe" viewbox="0 0 40 40" width="44" height="44" role="img" aria-label="chapitre 6, AFD"><title>chapitre 6, AFD</title><circle cx="9" cy="12" r="2.2" fill="currentColor"></circle><circle cx="13" cy="9" r="2.2" fill="currentColor"></circle><circle cx="12" cy="16" r="2.2" fill="currentColor"></circle><circle cx="16" cy="13" r="2.2" fill="currentColor"></circle><rect x="23.0" y="25.0" width="4" height="4" fill="none" stroke="currentColor" stroke-width="1.4"></rect><rect x="27.0" y="21.0" width="4" height="4" fill="none" stroke="currentColor" stroke-width="1.4"></rect><rect x="28.0" y="28.0" width="4" height="4" fill="none" stroke="currentColor" stroke-width="1.4"></rect><rect x="22.0" y="30.0" width="4" height="4" fill="none" stroke="currentColor" stroke-width="1.4"></rect><path d="M6 33 L34 7" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3 2"></path><path d="M8 9 L32 33" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"></path></svg><span><em>Comment séparer et prédire des groupes connus ?</em> Covariances intra et inter, facteurs discriminants, Fisher, Mahalanobis, validation croisée.</span></p>
+<div class="catalogue">
+<div class="entete" aria-hidden="true"><span>Support</span><span>Genre</span><span>Formats</span></div>
+<div class="ligne ch6">
+<p><span class="support-titre">Beamer du chapitre 6</span><span class="support-desc">Séances C12, C13.</span></p>
+<p><span class="genre">Beamer</span></p>
+<div class="formats"><a class="puce" href="pdf/03_analyse_donnees/beamer/beamer_chapitre_6_clair.pdf"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a class="puce" href="pdf/03_analyse_donnees/beamer/beamer_chapitre_6_sombre.pdf"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a class="puce puce-anime" href="animations/add_ch6/beamer_chapitre_6_prototype.html"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>aperçu animé</a></div>
+</div>
+<div class="ligne ch6">
+<p><span class="support-titre">Série 6 et fiche de TD 6</span><span class="support-desc">Exercices 6.1 et 6.2 à la main, 6.3 sur machine ; corrigés dans la série.</span></p>
+<p><span class="genre">série · fiche</span></p>
+<div class="formats"><a class="puce" href="pdf/03_analyse_donnees/series/serie_6.pdf"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>série corrigée</a> <a class="puce" href="pdf/03_analyse_donnees/td/td_chapitre_6.pdf"><i class="bi bi-pencil-square" aria-hidden="true"></i>fiche</a></div>
+</div>
+<div class="ligne ch6">
+<p><span class="support-titre">L'AFD appliquée aux données de l'ONS</span><span class="support-desc">Les trois zones des wilayas ; les neuf EPT et le sur-apprentissage ; la classe des communes et le piège de la circularité.</span></p>
+<p><span class="genre">cas de l'ONS</span></p>
+<div class="formats"><a class="puce" href="pdf/04_cas_algerie/beamer_cas_afd_clair.pdf"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a class="puce" href="pdf/04_cas_algerie/beamer_cas_afd_sombre.pdf"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a></div>
+</div>
+<div class="ligne ch6">
+<p><span class="support-titre">En R et en Python</span><span class="support-desc">Chapitre 8 des polycopiés « pour l'analyse des données ».</span></p>
+<p><span class="genre">polycopié</span></p>
+<div class="formats"><a class="puce" href="pdf/01_langages/r/add/r_add.pdf"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>R</a> <a class="puce" href="pdf/01_langages/python/add/python_add.pdf"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>Python</a></div>
+</div>
+</div>
 
 
 </section>
 
-</main> <!-- /main -->
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Retour au sommet</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
   const toggleBodyColorMode = (bsSheetEl) => {
@@ -502,7 +723,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
   }
     var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
     var mailtoRegex = new RegExp(/^mailto:/);
-      var filterRegex = new RegExp('/' + window.location.host + '/');
+      var filterRegex = new RegExp("https:\/\/kebhic\.github\.io\/l3-ea_add\/");
     var isInternal = (href) => {
         return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
     }
@@ -516,6 +737,11 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
         if (link.dataset.originalHref !== undefined) {
           link.href = link.dataset.originalHref;
         }
+          // target, if specified
+          link.setAttribute("target", "_blank");
+          if (link.getAttribute("rel") === null) {
+            link.setAttribute("rel", "noopener");
+          }
       }
     }
   function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
@@ -829,22 +1055,43 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
   }
 });
 </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./mathematiques.html" class="pagination-link" aria-label="3 · Mathématiques">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">3 · Mathématiques</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./cas.html" class="pagination-link" aria-label="5 · Cas de l'ONS">
+        <span class="nav-page-text">5 · Cas de l’ONS</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
 </div> <!-- /content -->
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-      &nbsp;
-    </div>   
+<p>Analyse des données · L3 Économie des affaires<br>Année universitaire 2026-2027</p>
+</div>   
     <div class="nav-footer-center">
-<p>Hicham Kebieche — Université Abderrahmane Mira de Béjaïa, FSECSG — Année universitaire 2026-2027</p>
-</div>
-    <div class="nav-footer-right">
       &nbsp;
     </div>
+    <div class="nav-footer-right">
+<p>Hicham Kebieche · Université Abderrahmane Mira de Béjaïa, FSECSG</p>
+</div>
   </div>
 </footer>
+<script>
+// La barre du haut marque la page où l'on est (Quarto y marque l'entrée qui porte la colonne de gauche).
+document.querySelectorAll(".navbar .nav-link").forEach(function (a) {
+  a.classList.remove("active"); a.removeAttribute("aria-current");
+  var ici = location.pathname.replace(/index\.html$/, "");
+  if (a.pathname.replace(/index\.html$/, "") === ici) { a.classList.add("ici"); a.setAttribute("aria-current", "page"); }
+});
+</script>
 
 
 
 
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

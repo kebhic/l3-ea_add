@@ -4,42 +4,72 @@
     "href": "environnement.html",
     "title": "Environnement",
     "section": "",
-    "text": "Le guide RStudio prépare R, le logiciel de tout le semestre : installation, projets et scripts, Python dans RStudio, puis Markdown et Quarto (un rapport PDF, une présentation Beamer). Pour qui veut aussi travailler en Python, deux autres guides mènent au même résultat : Visual Studio Code avec un environnement .venv, ou Spyder avec conda. Chaque guide existe en manuel détaillé et en Beamer."
+    "text": "Le guide RStudio prépare R, le logiciel de tout le semestre : installation, projets et scripts, Python dans RStudio, puis Markdown et Quarto (un rapport PDF, une présentation Beamer). Pour qui veut aussi travailler en Python, deux autres guides mènent au même résultat. Chaque guide existe en manuel détaillé et en Beamer.",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "1 · Environnement"
+    ]
   },
   {
     "objectID": "environnement.html#les-guides",
     "href": "environnement.html#les-guides",
     "title": "Environnement",
     "section": "Les guides",
-    "text": "Les guides\n\n\n\nSupport\nFichiers\n\n\n\n\nPréparer l’environnement R avec RStudioInstaller R et RStudio, projets et scripts, Python dans RStudio, puis Markdown et Quarto : un rapport PDF et une présentation Beamer.\nmanuel · clair · sombre · projet modèle (.zip)\n\n\nPréparer Visual Studio Code pour PythonInstallation, environnement virtuel, première utilisation.\nmanuel · clair · sombre\n\n\nPréparer l’environnement Python avec SpyderMiniforge, l’environnement conda du cours, Spyder.\nmanuel · clair · sombre"
+    "text": "Les guides\n\nSupportGenreFormats\n\nPréparer l'environnement R avec RStudioInstaller R et RStudio, projets et scripts, Python dans RStudio, puis Markdown et Quarto. Les étapes 1 à 40 avant la première séance.\nguide\nmanuel clair sombre projet modèle (.zip)\n\n\nPréparer Visual Studio Code pour PythonInstallation, environnement virtuel, première utilisation.\nguide\nmanuel clair sombre\n\n\nPréparer l'environnement Python avec SpyderMiniforge, l'environnement conda du cours, Spyder.\nguide\nmanuel clair sombre",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "1 · Environnement"
+    ]
   },
   {
     "objectID": "langages.html",
     "href": "langages.html",
     "title": "Langages",
     "section": "",
-    "text": "R partout, Python en appui. Les deux polycopiés « pour l’analyse des données » refont les six méthodes du module, à la main puis avec les packages de référence, avec les mêmes données et les mêmes nombres que le manuel. Les cours de R et de Python « à partir de zéro », en huit chapitres miroirs, servent à la remise à niveau, en autonomie."
+    "text": "Les deux polycopiés « pour l’analyse des données » refont les six méthodes du module, à la main puis avec les packages de référence, avec les mêmes données et les mêmes nombres que le manuel. Les cours « à partir de zéro », en huit chapitres miroirs, servent à la remise à niveau, en autonomie.",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "2 · Langages"
+    ]
   },
   {
     "objectID": "langages.html#pour-lanalyse-des-données",
     "href": "langages.html#pour-lanalyse-des-données",
     "title": "Langages",
     "section": "Pour l’analyse des données",
-    "text": "Pour l’analyse des données\n\n\n\nSupport\nFichiers\n\n\n\n\nR pour l’analyse des donnéesOnze chapitres : le projet, les données, le calcul matriciel, les six méthodes, une étude complète des 48 wilayas, un rapport Quarto ; quatorze exercices corrigés.\npolycopié\n\n\nPython pour l’analyse des donnéesLe même polycopié, en Python (numpy, pandas, scipy, scikit-learn).\npolycopié"
+    "text": "Pour l’analyse des données\n\nSupportGenreFormats\n\nR pour l'analyse des donnéesLe projet, les données, le calcul matriciel, les six méthodes, une étude complète des 48 wilayas, un rapport Quarto ; quatorze exercices corrigés.\npolycopié\npolycopié\n\n\nPython pour l'analyse des donnéesLe même polycopié, en Python : numpy, pandas, scipy, scikit-learn.\npolycopié\npolycopié",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "2 · Langages"
+    ]
   },
   {
     "objectID": "langages.html#r-à-partir-de-zéro",
     "href": "langages.html#r-à-partir-de-zéro",
     "title": "Langages",
     "section": "R à partir de zéro",
-    "text": "R à partir de zéro\n\n\n\nSupport\nFichiers\n\n\n\n\nPolycopié du cours de RLes huit chapitres, les exercices et leurs corrigés.\npolycopié\n\n\nChapitre 1 — Installer R et choisir un IDE\nclair · sombre\n\n\nChapitre 2 — Premiers pas : calculer, nommer, afficher\nclair · sombre\n\n\nChapitre 3 — Vecteurs, listes, boucles et fonctions\nclair · sombre\n\n\nChapitre 4 — Le calcul matriciel : vecteurs et matrices\nclair · sombre\n\n\nChapitre 5 — data.frame : tableaux et séries temporelles\nclair · sombre\n\n\nChapitre 6 — Les graphiques : tracer et enregistrer\nclair · sombre\n\n\nChapitre 7 — lm et arima : la régression et l’AR(1)\nclair · sombre\n\n\nChapitre 8 — Vers l’apprentissage automatique et le deep learning\nclair · sombre"
+    "text": "R à partir de zéro\n\nSupportGenreFormats\n\nPolycopié du cours de RLes huit chapitres, les exercices et leurs corrigés.\npolycopié\npolycopié\n\n\nChapitre 1 · Installer R et choisir un IDE\nBeamer\nclair sombre\n\n\nChapitre 2 · Premiers pas : calculer, nommer, afficher\nBeamer\nclair sombre\n\n\nChapitre 3 · Vecteurs, listes, boucles et fonctions\nBeamer\nclair sombre\n\n\nChapitre 4 · Le calcul matriciel : vecteurs et matrices\nBeamer\nclair sombre\n\n\nChapitre 5 · data.frame : tableaux et séries temporelles\nBeamer\nclair sombre\n\n\nChapitre 6 · Les graphiques : tracer et enregistrer\nBeamer\nclair sombre\n\n\nChapitre 7 · lm et arima : la régression et l'AR(1)\nBeamer\nclair sombre\n\n\nChapitre 8 · Vers l'apprentissage automatique et le deep learning\nBeamer\nclair sombre",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "2 · Langages"
+    ]
   },
   {
     "objectID": "langages.html#python-à-partir-de-zéro",
     "href": "langages.html#python-à-partir-de-zéro",
     "title": "Langages",
     "section": "Python à partir de zéro",
-    "text": "Python à partir de zéro\n\n\n\nSupport\nFichiers\n\n\n\n\nPython à partir de zéro : TP de 2 heuresInstallation, premiers pas, bibliothèques.\nclair · sombre\n\n\nPolycopié du cours de PythonLes huit chapitres, les exercices et leurs corrigés.\npolycopié\n\n\nChapitre 1 — Installer Python et choisir un IDE\nclair · sombre\n\n\nChapitre 2 — Premiers pas : calculer, nommer, afficher\nclair · sombre\n\n\nChapitre 3 — Listes, dictionnaires, boucles et fonctions\nclair · sombre\n\n\nChapitre 4 — NumPy : vecteurs et matrices\nclair · sombre\n\n\nChapitre 5 — pandas : tableaux et séries temporelles\nclair · sombre\n\n\nChapitre 6 — matplotlib : tracer et enregistrer\nclair · sombre\n\n\nChapitre 7 — statsmodels : la régression et l’AR(1)\nclair · sombre\n\n\nChapitre 8 — Vers le deep learning : scikit-learn et PyTorch\nclair · sombre"
+    "text": "Python à partir de zéro\n\nSupportGenreFormats\n\nPython à partir de zéro : TP de 2 heuresInstallation, premiers pas, bibliothèques.\nBeamer\nclair sombre\n\n\nPolycopié du cours de PythonLes huit chapitres, les exercices et leurs corrigés.\npolycopié\npolycopié\n\n\nChapitre 1 · Installer Python et choisir un IDE\nBeamer\nclair sombre\n\n\nChapitre 2 · Premiers pas : calculer, nommer, afficher\nBeamer\nclair sombre\n\n\nChapitre 3 · Listes, dictionnaires, boucles et fonctions\nBeamer\nclair sombre\n\n\nChapitre 4 · NumPy : vecteurs et matrices\nBeamer\nclair sombre\n\n\nChapitre 5 · pandas : tableaux et séries temporelles\nBeamer\nclair sombre\n\n\nChapitre 6 · matplotlib : tracer et enregistrer\nBeamer\nclair sombre\n\n\nChapitre 7 · statsmodels : la régression et l'AR(1)\nBeamer\nclair sombre\n\n\nChapitre 8 · Vers le deep learning : scikit-learn et PyTorch\nBeamer\nclair sombre",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "2 · Langages"
+    ]
   },
   {
     "objectID": "fiches/afc_instruction_wilaya_2008.html",
@@ -420,88 +450,305 @@
     "text": "8. Points d’attention\n\nLes variables ne sont pas indépendantes entre elles : taux d’alphabétisation et part sans instruction mesurent des aspects très proches. Une ACP ne corrige pas cette redondance, elle la révèle — et elle pèse sur l’inertie du premier axe.\nLa densité varie de 0.2 à 3 666 habitants par km². Une transformation logarithmique est défendable, mais elle change la signification de l’axe : si vous la retenez, dites-le.\nLes indicateurs d’équipement rapportés à la population utilisent la population du recensement 2008, la seule publiée par wilaya. En coupe transversale, cela ne pose pas de difficulté ; ce serait autre chose dans une comparaison entre années.\nAucune variable de revenu, de PIB ou de salaire n’existe au niveau de la wilaya en Algérie. Cette ACP décrit un niveau d’équipement et de conditions de vie, pas un niveau de vie monétaire : évitez le mot « richesse » dans vos interprétations.\n\n\nContrôles effectués à la construction du fichier : effectifs et taux recoupés avec les totaux publiés ; le taux d’urbanisation national recalculé en pondérant par la population de chaque wilaya redonne exactement le chiffre national publié (65.94 %)"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Analyse des données",
-    "section": "",
-    "text": "Ce site réunit tout l’enseignement du module : le manuel Analyse des données, ses Beamer de cours, ses séries corrigées et ses fiches de TD ; les cas réels de l’ONS ; les suppléments de mathématiques ; les polycopiés de R et de Python ; les guides d’installation.\n\n\nCommencer\n\nPréparer son ordinateur avec le guide RStudio (R 4.6 et RStudio).\nTélécharger le kit de l’étudiant : les données, les fonctions du cours, les fiches des cas.\nSuivre le programme du semestre : chaque séance, son support, sa durée.\nLire le manuel avant chaque cours.\n\n\n\nLes cinq blocs\n\nEnvironnement : guides RStudio, VS Code et Spyder\nLangages : R et Python pour l’analyse des données ; R et Python à partir de zéro\nMathématiques : algèbre linéaire, valeurs propres, calculs de l’AFC\nAnalyse des données : manuel, Beamer, séries corrigées, fiches de TD\nCas de l’ONS : un Beamer de TP par méthode, les fiches des données, le kit\n\n\n\nChaque Beamer existe en deux thèmes : clair pour une salle éclairée, sombre pour un écran dans une salle sombre. Les Beamer de cours et de cas existent aussi en présentation animée : elle s’ouvre dans le navigateur, sans rien installer, et avance étape par étape (flèche droite : étape suivante ; flèche gauche : étape précédente ; F : plein écran). Les notations, les données et les nombres sont les mêmes dans tous les supports."
+    "objectID": "index.html#le-semestre-en-chiffres",
+    "href": "index.html#le-semestre-en-chiffres",
+    "title": "ADD · L3 EA",
+    "section": "Le semestre en chiffres",
+    "text": "Le semestre en chiffres\n\n6chapitres, de l'outil à la prédiction\n15cours, un par semaine\n14séances de TD et de TP\n18exercices corrigés dans les six séries\n5cas réels de l'ONS\n493pages de manuel",
+    "crumbs": [
+      "Programme",
+      "Accueil"
+    ]
   },
   {
-    "objectID": "analyse_donnees.html",
-    "href": "analyse_donnees.html",
-    "title": "Analyse des données",
-    "section": "",
-    "text": "Le manuel Analyse des données : une introduction générale, six chapitres, une conclusion et quatre annexes. Chaque chapitre a son Beamer de cours, sa série corrigée et sa fiche de TD à compléter, aux mêmes numéros d’exercices : deux exercices à la main, un TP sur machine. Les notations sont celles de Saporta ; les exemples ont trois variables ou plus."
+    "objectID": "index.html#cinq-méthodes-une-seule-mécanique",
+    "href": "index.html#cinq-méthodes-une-seule-mécanique",
+    "title": "ADD · L3 EA",
+    "section": "Cinq méthodes, une seule mécanique",
+    "text": "Cinq méthodes, une seule mécanique\nToutes les méthodes partent d’un tableau et cherchent des axes. La nature des variables dit laquelle choisir ; les deux dernières travaillent ensuite sur les axes des trois premières. Un clic sur une méthode ouvre son chapitre.\n\n\nComment choisir une méthode ? Variables chiffrées : ACP ; deux variables qualitatives : AFC ; plus de deux : ACM ; puis des groupes à trouver : classification, ou des groupes connus : AFD.\n\nun tableau Xn individus × p variables\n\nLes variables sont-elleschiffrées ?\noui\nnon\nACPchapitre 2\ndeux variablesou plus ?\ndeux\nplus\nAFCchapitre 3\nACMchapitre 4\n\npuis, sur les axes :\nClassificationchapitre 5\nAFDchapitre 6\ngroupes à trouver,\nou à prédire\n\nchapitre 1 · la mécanique commune : un nuage de points, des distances, l'inertie, des axes",
+    "crumbs": [
+      "Programme",
+      "Accueil"
+    ]
   },
   {
-    "objectID": "analyse_donnees.html#le-manuel",
-    "href": "analyse_donnees.html#le-manuel",
-    "title": "Analyse des données",
-    "section": "Le manuel",
-    "text": "Le manuel\n\n\n\nSupport\nFichiers\n\n\n\n\nManuel « Analyse des données »493 pages : six chapitres, conclusion, annexes A (glossaire), B (mathématiques), C (R) et D (AFDM et AFM) ; en PDF.\nPDF"
+    "objectID": "index.html#les-six-chapitres",
+    "href": "index.html#les-six-chapitres",
+    "title": "ADD · L3 EA",
+    "section": "Les six chapitres",
+    "text": "Les six chapitres\n\nchapitre 1, Outilschapitre 1Les outils : données, matrices, distances, inertieComment écrire un tableau de données, mesurer des distances et une dispersion ?séances C2, C3clair sombre aperçu animé série fiche\nchapitre 2, ACPchapitre 2L'analyse en composantes principalesQuels grands axes résument des variables chiffrées ?séances C4, C5clair sombre aperçu animé série fiche cas\nchapitre 3, AFCchapitre 3L'analyse factorielle des correspondancesQuels liens entre les modalités de deux variables ?séances C6, C7clair sombre aperçu animé série fiche cas\nchapitre 4, ACMchapitre 4L'analyse des correspondances multiplesQuels profils dans un questionnaire ?séances C8, C9clair sombre aperçu animé série fiche cas\nchapitre 5, Classificationchapitre 5Les méthodes de classificationComment former des groupes homogènes ?séances C10, C11clair sombre aperçu animé série fiche cas\nchapitre 6, AFDchapitre 6L'analyse factorielle discriminanteComment séparer et prédire des groupes connus ?séances C12, C13clair sombre aperçu animé série fiche cas",
+    "crumbs": [
+      "Programme",
+      "Accueil"
+    ]
   },
   {
-    "objectID": "analyse_donnees.html#les-beamer-de-cours",
-    "href": "analyse_donnees.html#les-beamer-de-cours",
-    "title": "Analyse des données",
-    "section": "Les Beamer de cours",
-    "text": "Les Beamer de cours\n\n\n\nSupport\nFichiers\n\n\n\n\nIntroductionSéance C1.\nclair · sombre\n\n\nChapitre 1 — Les outils : données, matrices, distances, inertieSéances C2 et C3.\nclair · sombre · aperçu animé\n\n\nChapitre 2 — L’analyse en composantes principales (ACP)Séances C4 et C5.\nclair · sombre · aperçu animé\n\n\nChapitre 3 — L’analyse factorielle des correspondances (AFC)Séances C6 et C7.\nclair · sombre · aperçu animé\n\n\nChapitre 4 — L’analyse des correspondances multiples (ACM)Séances C8 et C9.\nclair · sombre · aperçu animé\n\n\nChapitre 5 — Les méthodes de classificationSéances C10 et C11.\nclair · sombre · aperçu animé\n\n\nChapitre 6 — L’analyse factorielle discriminante (AFD)Séances C12 et C13.\nclair · sombre · aperçu animé"
+    "objectID": "index.html#la-carte-du-semestre",
+    "href": "index.html#la-carte-du-semestre",
+    "title": "ADD · L3 EA",
+    "section": "La carte du semestre",
+    "text": "La carte du semestre\nQuinze semaines, deux créneaux par semaine : un cours, puis un TD (à la main) ou un TP (sur machine). Chaque case est une séance, à la couleur de son chapitre ; un clic ouvre le programme.\n\n\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n\ncours\nC1\nC2\nC3\nC4\nC5\nC6\nC7\nC8\nC9\nC10\nC11\nC12\nC13\nC14\nRév.\n\nTD · TP\nTP\nTD\nTP\nTD\nTD\nTP\nTD\nTP\nTD\nTP\nTD\nTP\nTD\nTP\nRat.\n\n\nintroduction, installationch. 1 · outilsch. 2 · ACPch. 3 · AFCch. 4 · ACMch. 5 · classificationch. 6 · AFDsynthèse, révision",
+    "crumbs": [
+      "Programme",
+      "Accueil"
+    ]
   },
   {
-    "objectID": "analyse_donnees.html#les-séries-corrigées-et-les-fiches-de-td",
-    "href": "analyse_donnees.html#les-séries-corrigées-et-les-fiches-de-td",
-    "title": "Analyse des données",
-    "section": "Les séries corrigées et les fiches de TD",
-    "text": "Les séries corrigées et les fiches de TD\n\n\n\nSupport\nFichiers\n\n\n\n\nSérie 1 — Les outils : données, matrices, distances, inertieExercices 1.1 et 1.2 à la main, 1.3 sur machine.\nsérie corrigée · fiche\n\n\nSérie 2 — L’analyse en composantes principales (ACP)Exercices 2.1 et 2.2 à la main, 2.3 sur machine.\nsérie corrigée · fiche\n\n\nSérie 3 — L’analyse factorielle des correspondances (AFC)Exercices 3.1 et 3.2 à la main, 3.3 sur machine.\nsérie corrigée · fiche\n\n\nSérie 4 — L’analyse des correspondances multiples (ACM)Exercices 4.1 et 4.2 à la main, 4.3 sur machine.\nsérie corrigée · fiche\n\n\nSérie 5 — Les méthodes de classificationExercices 5.1 et 5.2 à la main, 5.3 sur machine.\nsérie corrigée · fiche\n\n\nSérie 6 — L’analyse factorielle discriminante (AFD)Exercices 6.1 et 6.2 à la main, 6.3 sur machine.\nsérie corrigée · fiche"
+    "objectID": "index.html#commencer",
+    "href": "index.html#commencer",
+    "title": "ADD · L3 EA",
+    "section": "Commencer",
+    "text": "Commencer\n\n01Préparer son ordinateurR 4.6 et RStudio, avec le guide d'installation (étapes 1 à 40) ; Python en option.\n02Télécharger le kitLes données, les fonctions du cours et les fiches des cas : le kit de l'étudiant, pour créer son projet RStudio.\n03Suivre le programmeChaque semaine, la séance, son support et ce qu'il faut préparer : le programme du semestre.",
+    "crumbs": [
+      "Programme",
+      "Accueil"
+    ]
   },
   {
-    "objectID": "programme.html",
-    "href": "programme.html",
-    "title": "Programme du semestre",
-    "section": "",
-    "text": "Le parcours du semestre, semaine par semaine : le support à projeter, sa durée, ce qu’il faut préparer. Le module suit le manuel : une introduction, puis six chapitres. Chaque chapitre a son Beamer de cours, sa série corrigée, sa fiche de TD à compléter et son cas réel de l’ONS.\nHypothèse de calendrier, à adapter à celui de la faculté. Quinze semaines, deux créneaux de 1 h 30 par semaine : un cours et une séance de TD ou de TP. Les TD se font à la main, avec une calculatrice. Les TP se font en salle machine, avec R dans RStudio (Python en appui).\nLes Beamer existent en deux thèmes : on projette _clair.pdf (salle éclairée) ou _sombre.pdf. Les chemins partent du dossier add_l3ea_v06/. Les Beamer de cours et de cas ont aussi leur présentation animée, pilotée au clavier : 05_animations/&lt;projet&gt;/export/&lt;nom&gt;.html (à produire une fois, voir 05_animations/LISEZMOI.md). Les numéros de diapositives sont ceux du pied de page des Beamer.\n\n\n\n\n\n\n\n\n\n\nÀ faire\nSupport\nDurée\n\n\n\n\nInstaller R 4.6 et RStudio, créer son premier projet\nguide_rstudio.pdf, étapes 1 à 40\n1 h à 1 h 30\n\n\nFacultatif : installer Python et relier RStudio au Python du cours\nguide_rstudio.pdf, étapes 41 à 46 ; ou guide_vscode.pdf ; ou guide_spyder.pdf\n1 h\n\n\nRevoir les bases de R : calculer, nommer, vecteurs, matrices\nr_polycopie.pdf, chapitres 2 à 4\n2 h\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSem.\nCréneau\nSéance\nSupport\nDurée\nÀ préparer\n\n\n\n\n1\nCours\nC1 Introduction : un tableau, un nuage, cinq méthodes\nbeamer_introduction_clair.pdf\n1 h 30\nRien\n\n\n1\nTP\nInstallation vérifiée ; un projet RStudio, un script, un fichier CSV\nguide_rstudio_beamer_clair.pdf, étapes 29 à 40 ; r_add.pdf, chapitres 1 et 2\n1 h 30\nLe guide RStudio, chez soi\n\n\n2\nCours\nC2 Chapitre 1 (1re partie) : le tableau, les poids, le centre de gravité, les covariances, l’inertie\nbeamer_chapitre_1_clair.pdf, diapositives 2 à 13\n1 h 30\nManuel, introduction générale\n\n\n2\nTD\nSérie 1, exercice 1.1 (à la main)\nFiche td_chapitre_1.pdf ; corrigé : serie_1.pdf\n1 h 30\nalgebre_lineaire.pdf, vecteurs et matrices\n\n\n3\nCours\nC3 Chapitre 1 (2e partie) : réduire, corrélations, distances, Huygens, projeter sur un axe\nbeamer_chapitre_1, diapositives 14 à 23\n1 h 30\nManuel, chapitre 1\n\n\n3\nTP\nSérie 1 : exercice 1.3 sur machine (l’exercice 1.2 à la maison)\nFiche td_chapitre_1.pdf ; r_add.pdf, chapitre 3 (le calcul matriciel des données)\n1 h 30\nL’exercice 1.1\n\n\n4\nCours\nC4 Chapitre 2 (1re partie) : l’ACP, de l’idée de Pearson aux valeurs propres\nbeamer_chapitre_2_clair.pdf, diapositives 2 à 13\n1 h 30\nannexe_b.pdf (valeurs propres)\n\n\n4\nTD\nSérie 2, exercice 2.1 (à la main)\nFiche td_chapitre_2.pdf ; corrigé : serie_2.pdf\n1 h 30\nChapitre 2 du manuel, « Calculer les axes à la main »\n\n\n5\nCours\nC5 Chapitre 2 (2e partie) : composantes, qualité, contributions, cercle des corrélations, éléments supplémentaires\nbeamer_chapitre_2, diapositives 14 à 23\n1 h 30\n—\n\n\n5\nTD\nSérie 2, exercice 2.2 (à la main)\nFiche td_chapitre_2.pdf\n1 h 30\nL’exercice 2.1 ; au besoin, eigen_diag.pdf\n\n\n6\nCours\nC6 Chapitre 3 (1re partie) : profils, indépendance, khi-deux, distance du khi-deux, valeurs propres\nbeamer_chapitre_3_clair.pdf, diapositives 2 à 13\n1 h 30\n—\n\n\n6\nTP\nTP ACP : série 2, exercice 2.3 ; cas de l’ONS (cas 1 et 2)\nFiche td_chapitre_2.pdf ; beamer_cas_acp_clair.pdf ; r_add.pdf, chapitre 4\n1 h 30\nLe cas 3 du Beamer ACP, en travail personnel\n\n\n7\nCours\nC7 Chapitre 3 (2e partie) : axes, formule de transition, plan factoriel, aides, éléments supplémentaires\nbeamer_chapitre_3, diapositives 14 à 25\n1 h 30\n—\n\n\n7\nTD\nSérie 3, exercice 3.1 (à la main) ; l’exercice 3.2 à la maison\nFiche td_chapitre_3.pdf ; corrigé : serie_3.pdf\n1 h 30\nafc_calculs.pdf\n\n\n8\nCours\nC8 Chapitre 4 (1re partie) : tableau disjonctif, tableau de Burt, l’ACM comme AFC, valeurs propres\nbeamer_chapitre_4_clair.pdf, diapositives 2 à 13\n1 h 30\n—\n\n\n8\nTP\nTP AFC : série 3, exercice 3.3 ; cas de l’ONS (cas 1 et 2)\nFiche td_chapitre_3.pdf ; beamer_cas_afc_clair.pdf ; r_add.pdf, chapitre 5\n1 h 30\nLes cas 3 et 4 du Beamer AFC, en travail personnel\n\n\n9\nCours\nC9 Chapitre 4 (2e partie) : coordonnées, relation barycentrique, aides, modalités rares, variables supplémentaires\nbeamer_chapitre_4, diapositives 14 à 25\n1 h 30\n—\n\n\n9\nTD\nSérie 4, exercice 4.1 (à la main) ; l’exercice 4.2 à la maison\nFiche td_chapitre_4.pdf ; corrigé : serie_4.pdf\n1 h 30\nChapitre 4 du manuel, l’exemple du cours\n\n\n10\nCours\nC10 Chapitre 5 (1re partie) : ressemblance, Huygens, Ward, dendrogramme, nombre de classes\nbeamer_chapitre_5_clair.pdf, diapositives 2 à 13\n1 h 30\n—\n\n\n10\nTP\nTP ACM : série 4, exercice 4.3 ; cas de l’ONS\nFiche td_chapitre_4.pdf ; beamer_cas_acm_clair.pdf ; r_add.pdf, chapitre 6\n1 h 30\n—\n\n\n11\nCours\nC11 Chapitre 5 (2e partie) : autres stratégies, silhouette, k-means, consolidation, classer sur les axes\nbeamer_chapitre_5, diapositives 14 à 25\n1 h 30\n—\n\n\n11\nTD\nSérie 5, exercice 5.1 (à la main) ; l’exercice 5.2 à la maison\nFiche td_chapitre_5.pdf ; corrigé : serie_5.pdf\n1 h 30\n—\n\n\n12\nCours\nC12 Chapitre 6 (1re partie) : W et B, le critère, les facteurs, le plan discriminant\nbeamer_chapitre_6_clair.pdf, diapositives 2 à 13\n1 h 30\n—\n\n\n12\nTP\nTP classification : série 5, exercice 5.3 ; cas de l’ONS\nFiche td_chapitre_5.pdf ; beamer_cas_classif_clair.pdf ; r_add.pdf, chapitre 7\n1 h 30\n—\n\n\n13\nCours\nC13 Chapitre 6 (2e partie) : Fisher, score et seuil, Mahalanobis, coûts, validation croisée\nbeamer_chapitre_6, diapositives 14 à 27\n1 h 30\n—\n\n\n13\nTD\nSérie 6, exercice 6.1 (à la main) ; l’exercice 6.2 à la maison\nFiche td_chapitre_6.pdf ; corrigé : serie_6.pdf\n1 h 30\n—\n\n\n14\nCours\nC14 Synthèse : choisir une méthode, enchaîner ACP, classification et AFD\nbeamer_introduction, diapositives 6 et 7 ; manuel, conclusion ; r_add.pdf, chapitre 9 (une étude complète des 48 wilayas)\n1 h 30\nLes six fiches « À retenir » des Beamer\n\n\n14\nTP\nTP AFD : série 6, exercice 6.3 ; cas de l’ONS\nFiche td_chapitre_6.pdf ; beamer_cas_afd_clair.pdf ; r_add.pdf, chapitre 8\n1 h 30\n—\n\n\n15\nCours\nRévision : les exercices à la main des six séries\nSéries 1 à 6 (03_analyse_donnees/series/)\n1 h 30\nLes exercices faits à la maison\n\n\n15\nTD\nRattrapage, questions\n—\n1 h 30\n—\n\n\n\nLes numéros C1 à C14 sont ceux des séances de cours. Chaque chapitre prend deux cours (le chapitre 1 aussi : il pose tout le calcul du semestre), puis deux séances de TD ou de TP. Le TP d’une méthode vient une semaine après la fin de son cours : il suit le cours du chapitre suivant, en salle machine.\nChaque série a trois exercices, aux mêmes numéros que la fiche : deux à la main (60 min chacun) et un TP sur machine (90 min). Un exercice à la main se fait en TD, l’autre à la maison ; tous les corrigés sont dans la série (calcul à la main, R de base, package de référence, Python). Les exercices sont à trois variables ou plus, et chaque matrice s’écrit trois fois : en tableau d’éléments, avec son terme général, puis en nombres.\n\n\n\n\nManuel (manuel_add.pdf, 493 pages) : la référence de chaque cours ; introduction générale, six chapitres, conclusion, annexes A (glossaire), B (mathématiques), C (R pour l’analyse des données) et D (données mixtes et structurées : AFDM et AFM, hors programme de L3).\nMathématiques (02_mathematiques/) : algebre_lineaire.pdf (vecteurs, matrices, produit scalaire, projection) avec le chapitre 1 ; annexe_b.pdf (le livret de l’annexe B) et eigen_diag.pdf (valeurs propres, diagonalisation, SVD ; une grande banque d’exercices corrigés) avec le chapitre 2 ; afc_calculs.pdf (tableaux de contingence et khi-deux) avec le chapitre 3.\nR et Python pour l’analyse des données (r_add.pdf, python_add.pdf) : les six méthodes en R et en Python, à la main puis avec les packages de référence ; mêmes données, mêmes nombres que le manuel. Le chapitre 10 apprend à écrire un rapport reproductible avec Quarto.\nCours de R et de Python à partir de zéro (01_langages/r/, 01_langages/python/) : la remise à niveau, en autonomie. Les chapitres 4 (matrices, NumPy) et 5 (tableaux, pandas) servent dès le chapitre 1.\nCas réels de l’ONS (04_cas_algerie/) : un Beamer de TP par méthode, sur les wilayas et les communes d’Algérie ; les fiches de 04_cas_algerie/fiches/ décrivent chaque fichier de données et ses limites.\n\n\n\n\n\n\n\n\n\n\n\n\nBloc\nSéances\nHeures\n\n\n\n\nCours (introduction, six chapitres, synthèse, révision)\n15\n22 h 30\n\n\nTD à la main\n7\n10 h 30\n\n\nTP sur machine (installation, chapitre 1, cinq méthodes)\n7\n10 h 30\n\n\nRattrapage\n1\n1 h 30"
-  },
-  {
-    "objectID": "programme.html#avant-la-première-séance-en-autonomie",
-    "href": "programme.html#avant-la-première-séance-en-autonomie",
-    "title": "Programme du semestre",
-    "section": "",
-    "text": "À faire\nSupport\nDurée\n\n\n\n\nInstaller R 4.6 et RStudio, créer son premier projet\nguide_rstudio.pdf, étapes 1 à 40\n1 h à 1 h 30\n\n\nFacultatif : installer Python et relier RStudio au Python du cours\nguide_rstudio.pdf, étapes 41 à 46 ; ou guide_vscode.pdf ; ou guide_spyder.pdf\n1 h\n\n\nRevoir les bases de R : calculer, nommer, vecteurs, matrices\nr_polycopie.pdf, chapitres 2 à 4\n2 h"
-  },
-  {
-    "objectID": "programme.html#les-quinze-semaines",
-    "href": "programme.html#les-quinze-semaines",
-    "title": "Programme du semestre",
-    "section": "",
-    "text": "Sem.\nCréneau\nSéance\nSupport\nDurée\nÀ préparer\n\n\n\n\n1\nCours\nC1 Introduction : un tableau, un nuage, cinq méthodes\nbeamer_introduction_clair.pdf\n1 h 30\nRien\n\n\n1\nTP\nInstallation vérifiée ; un projet RStudio, un script, un fichier CSV\nguide_rstudio_beamer_clair.pdf, étapes 29 à 40 ; r_add.pdf, chapitres 1 et 2\n1 h 30\nLe guide RStudio, chez soi\n\n\n2\nCours\nC2 Chapitre 1 (1re partie) : le tableau, les poids, le centre de gravité, les covariances, l’inertie\nbeamer_chapitre_1_clair.pdf, diapositives 2 à 13\n1 h 30\nManuel, introduction générale\n\n\n2\nTD\nSérie 1, exercice 1.1 (à la main)\nFiche td_chapitre_1.pdf ; corrigé : serie_1.pdf\n1 h 30\nalgebre_lineaire.pdf, vecteurs et matrices\n\n\n3\nCours\nC3 Chapitre 1 (2e partie) : réduire, corrélations, distances, Huygens, projeter sur un axe\nbeamer_chapitre_1, diapositives 14 à 23\n1 h 30\nManuel, chapitre 1\n\n\n3\nTP\nSérie 1 : exercice 1.3 sur machine (l’exercice 1.2 à la maison)\nFiche td_chapitre_1.pdf ; r_add.pdf, chapitre 3 (le calcul matriciel des données)\n1 h 30\nL’exercice 1.1\n\n\n4\nCours\nC4 Chapitre 2 (1re partie) : l’ACP, de l’idée de Pearson aux valeurs propres\nbeamer_chapitre_2_clair.pdf, diapositives 2 à 13\n1 h 30\nannexe_b.pdf (valeurs propres)\n\n\n4\nTD\nSérie 2, exercice 2.1 (à la main)\nFiche td_chapitre_2.pdf ; corrigé : serie_2.pdf\n1 h 30\nChapitre 2 du manuel, « Calculer les axes à la main »\n\n\n5\nCours\nC5 Chapitre 2 (2e partie) : composantes, qualité, contributions, cercle des corrélations, éléments supplémentaires\nbeamer_chapitre_2, diapositives 14 à 23\n1 h 30\n—\n\n\n5\nTD\nSérie 2, exercice 2.2 (à la main)\nFiche td_chapitre_2.pdf\n1 h 30\nL’exercice 2.1 ; au besoin, eigen_diag.pdf\n\n\n6\nCours\nC6 Chapitre 3 (1re partie) : profils, indépendance, khi-deux, distance du khi-deux, valeurs propres\nbeamer_chapitre_3_clair.pdf, diapositives 2 à 13\n1 h 30\n—\n\n\n6\nTP\nTP ACP : série 2, exercice 2.3 ; cas de l’ONS (cas 1 et 2)\nFiche td_chapitre_2.pdf ; beamer_cas_acp_clair.pdf ; r_add.pdf, chapitre 4\n1 h 30\nLe cas 3 du Beamer ACP, en travail personnel\n\n\n7\nCours\nC7 Chapitre 3 (2e partie) : axes, formule de transition, plan factoriel, aides, éléments supplémentaires\nbeamer_chapitre_3, diapositives 14 à 25\n1 h 30\n—\n\n\n7\nTD\nSérie 3, exercice 3.1 (à la main) ; l’exercice 3.2 à la maison\nFiche td_chapitre_3.pdf ; corrigé : serie_3.pdf\n1 h 30\nafc_calculs.pdf\n\n\n8\nCours\nC8 Chapitre 4 (1re partie) : tableau disjonctif, tableau de Burt, l’ACM comme AFC, valeurs propres\nbeamer_chapitre_4_clair.pdf, diapositives 2 à 13\n1 h 30\n—\n\n\n8\nTP\nTP AFC : série 3, exercice 3.3 ; cas de l’ONS (cas 1 et 2)\nFiche td_chapitre_3.pdf ; beamer_cas_afc_clair.pdf ; r_add.pdf, chapitre 5\n1 h 30\nLes cas 3 et 4 du Beamer AFC, en travail personnel\n\n\n9\nCours\nC9 Chapitre 4 (2e partie) : coordonnées, relation barycentrique, aides, modalités rares, variables supplémentaires\nbeamer_chapitre_4, diapositives 14 à 25\n1 h 30\n—\n\n\n9\nTD\nSérie 4, exercice 4.1 (à la main) ; l’exercice 4.2 à la maison\nFiche td_chapitre_4.pdf ; corrigé : serie_4.pdf\n1 h 30\nChapitre 4 du manuel, l’exemple du cours\n\n\n10\nCours\nC10 Chapitre 5 (1re partie) : ressemblance, Huygens, Ward, dendrogramme, nombre de classes\nbeamer_chapitre_5_clair.pdf, diapositives 2 à 13\n1 h 30\n—\n\n\n10\nTP\nTP ACM : série 4, exercice 4.3 ; cas de l’ONS\nFiche td_chapitre_4.pdf ; beamer_cas_acm_clair.pdf ; r_add.pdf, chapitre 6\n1 h 30\n—\n\n\n11\nCours\nC11 Chapitre 5 (2e partie) : autres stratégies, silhouette, k-means, consolidation, classer sur les axes\nbeamer_chapitre_5, diapositives 14 à 25\n1 h 30\n—\n\n\n11\nTD\nSérie 5, exercice 5.1 (à la main) ; l’exercice 5.2 à la maison\nFiche td_chapitre_5.pdf ; corrigé : serie_5.pdf\n1 h 30\n—\n\n\n12\nCours\nC12 Chapitre 6 (1re partie) : W et B, le critère, les facteurs, le plan discriminant\nbeamer_chapitre_6_clair.pdf, diapositives 2 à 13\n1 h 30\n—\n\n\n12\nTP\nTP classification : série 5, exercice 5.3 ; cas de l’ONS\nFiche td_chapitre_5.pdf ; beamer_cas_classif_clair.pdf ; r_add.pdf, chapitre 7\n1 h 30\n—\n\n\n13\nCours\nC13 Chapitre 6 (2e partie) : Fisher, score et seuil, Mahalanobis, coûts, validation croisée\nbeamer_chapitre_6, diapositives 14 à 27\n1 h 30\n—\n\n\n13\nTD\nSérie 6, exercice 6.1 (à la main) ; l’exercice 6.2 à la maison\nFiche td_chapitre_6.pdf ; corrigé : serie_6.pdf\n1 h 30\n—\n\n\n14\nCours\nC14 Synthèse : choisir une méthode, enchaîner ACP, classification et AFD\nbeamer_introduction, diapositives 6 et 7 ; manuel, conclusion ; r_add.pdf, chapitre 9 (une étude complète des 48 wilayas)\n1 h 30\nLes six fiches « À retenir » des Beamer\n\n\n14\nTP\nTP AFD : série 6, exercice 6.3 ; cas de l’ONS\nFiche td_chapitre_6.pdf ; beamer_cas_afd_clair.pdf ; r_add.pdf, chapitre 8\n1 h 30\n—\n\n\n15\nCours\nRévision : les exercices à la main des six séries\nSéries 1 à 6 (03_analyse_donnees/series/)\n1 h 30\nLes exercices faits à la maison\n\n\n15\nTD\nRattrapage, questions\n—\n1 h 30\n—\n\n\n\nLes numéros C1 à C14 sont ceux des séances de cours. Chaque chapitre prend deux cours (le chapitre 1 aussi : il pose tout le calcul du semestre), puis deux séances de TD ou de TP. Le TP d’une méthode vient une semaine après la fin de son cours : il suit le cours du chapitre suivant, en salle machine.\nChaque série a trois exercices, aux mêmes numéros que la fiche : deux à la main (60 min chacun) et un TP sur machine (90 min). Un exercice à la main se fait en TD, l’autre à la maison ; tous les corrigés sont dans la série (calcul à la main, R de base, package de référence, Python). Les exercices sont à trois variables ou plus, et chaque matrice s’écrit trois fois : en tableau d’éléments, avec son terme général, puis en nombres."
-  },
-  {
-    "objectID": "programme.html#les-supports-dappui",
-    "href": "programme.html#les-supports-dappui",
-    "title": "Programme du semestre",
-    "section": "",
-    "text": "Manuel (manuel_add.pdf, 493 pages) : la référence de chaque cours ; introduction générale, six chapitres, conclusion, annexes A (glossaire), B (mathématiques), C (R pour l’analyse des données) et D (données mixtes et structurées : AFDM et AFM, hors programme de L3).\nMathématiques (02_mathematiques/) : algebre_lineaire.pdf (vecteurs, matrices, produit scalaire, projection) avec le chapitre 1 ; annexe_b.pdf (le livret de l’annexe B) et eigen_diag.pdf (valeurs propres, diagonalisation, SVD ; une grande banque d’exercices corrigés) avec le chapitre 2 ; afc_calculs.pdf (tableaux de contingence et khi-deux) avec le chapitre 3.\nR et Python pour l’analyse des données (r_add.pdf, python_add.pdf) : les six méthodes en R et en Python, à la main puis avec les packages de référence ; mêmes données, mêmes nombres que le manuel. Le chapitre 10 apprend à écrire un rapport reproductible avec Quarto.\nCours de R et de Python à partir de zéro (01_langages/r/, 01_langages/python/) : la remise à niveau, en autonomie. Les chapitres 4 (matrices, NumPy) et 5 (tableaux, pandas) servent dès le chapitre 1.\nCas réels de l’ONS (04_cas_algerie/) : un Beamer de TP par méthode, sur les wilayas et les communes d’Algérie ; les fiches de 04_cas_algerie/fiches/ décrivent chaque fichier de données et ses limites."
-  },
-  {
-    "objectID": "programme.html#les-volumes",
-    "href": "programme.html#les-volumes",
-    "title": "Programme du semestre",
-    "section": "",
-    "text": "Bloc\nSéances\nHeures\n\n\n\n\nCours (introduction, six chapitres, synthèse, révision)\n15\n22 h 30\n\n\nTD à la main\n7\n10 h 30\n\n\nTP sur machine (installation, chapitre 1, cinq méthodes)\n7\n10 h 30\n\n\nRattrapage\n1\n1 h 30"
+    "objectID": "index.html#ouvrir-un-beamer",
+    "href": "index.html#ouvrir-un-beamer",
+    "title": "ADD · L3 EA",
+    "section": "Ouvrir un Beamer",
+    "text": "Ouvrir un Beamer\nChaque Beamer existe de trois façons. Les notations, les données et les nombres sont les mêmes dans tous les supports.\n\nclairLe PDF pour une salle éclairée, ou pour l'imprimer.\nsombreLe PDF pour un écran dans une salle sombre.\naniméLa présentation animée, dans le navigateur : → étape suivante, ← étape précédente, F plein écran. 12 présentations ; leurs aperçus sont déjà en ligne.",
+    "crumbs": [
+      "Programme",
+      "Accueil"
+    ]
   },
   {
     "objectID": "mathematiques.html",
     "href": "mathematiques.html",
     "title": "Mathématiques",
     "section": "",
-    "text": "Les outils d’algèbre linéaire du module, avec l’exemple suivi du cours : vecteurs et matrices, valeurs propres et diagonalisation, tableaux de contingence. Chaque calcul est fait à la main, élément par élément, puis vérifié en R."
+    "text": "Les outils d’algèbre linéaire du module, avec l’exemple suivi du cours. Chaque calcul est fait à la main, élément par élément, puis vérifié en R ; chaque livret accompagne un chapitre.",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "3 · Mathématiques"
+    ]
   },
   {
     "objectID": "mathematiques.html#les-suppléments-de-calcul",
     "href": "mathematiques.html#les-suppléments-de-calcul",
     "title": "Mathématiques",
     "section": "Les suppléments de calcul",
-    "text": "Les suppléments de calcul\n\n\n\nSupport\nFichiers\n\n\n\n\nAlgèbre linéaire pour l’analyse des donnéesVecteurs, matrices, produit scalaire, projection ; avec le chapitre 1.\nlivret\n\n\nLivret de l’annexe BLes rappels mathématiques du manuel, à part ; avec les chapitres 1 et 2.\nlivret\n\n\nValeurs propres, diagonalisation et SVDLe cours complet et une grande banque d’exercices corrigés ; avec le chapitre 2.\nlivre\n\n\nTableaux de contingence, khi-deux et AFCLe livre de calcul de l’AFC ; avec le chapitre 3.\nlivret"
+    "text": "Les suppléments de calcul\n\nSupportGenreFormats\n\nAlgèbre linéaire pour l'analyse des donnéesVecteurs, matrices, produit scalaire, projection ; avec le chapitre 1.\nlivret\nlivret\n\n\nLivret de l'annexe BLes rappels mathématiques du manuel, à part ; avec les chapitres 1 et 2.\nlivret\nlivret\n\n\nValeurs propres, diagonalisation et SVDLe cours complet et une grande banque d'exercices corrigés ; avec le chapitre 2.\nlivre\nlivre\n\n\nTableaux de contingence, khi-deux et AFCLe livre de calcul de l'AFC ; avec le chapitre 3.\nlivret\nlivret",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "3 · Mathématiques"
+    ]
+  },
+  {
+    "objectID": "programme.html",
+    "href": "programme.html",
+    "title": "Programme du semestre",
+    "section": "",
+    "text": "Le parcours du semestre, semaine par semaine : le support à projeter, sa durée, ce qu’il faut préparer. Le module suit le manuel : une introduction, puis six chapitres. Chaque chapitre a son Beamer de cours, sa série corrigée, sa fiche de TD à compléter et son cas réel de l’ONS.\nHypothèse de calendrier, à adapter à celui de la faculté. Quinze semaines, deux créneaux de 1 h 30 par semaine : un cours et une séance de TD ou de TP. Les TD se font à la main, avec une calculatrice. Les TP se font en salle machine, avec R dans RStudio (Python en appui).\nLes Beamer existent en deux thèmes : on projette _clair.pdf (salle éclairée) ou _sombre.pdf. Les chemins partent du dossier add_l3ea_v06/. Les Beamer de cours et de cas ont aussi leur présentation animée, pilotée au clavier : 05_animations/&lt;projet&gt;/export/&lt;nom&gt;.html (à produire une fois, voir 05_animations/LISEZMOI.md). Les numéros de diapositives sont ceux du pied de page des Beamer.\n\n\n\n\n\n\n\n\n\n\nÀ faire\nSupport\nDurée\n\n\n\n\nInstaller R 4.6 et RStudio, créer son premier projet\nguide_rstudio.pdf, étapes 1 à 40\n1 h à 1 h 30\n\n\nFacultatif : installer Python et relier RStudio au Python du cours\nguide_rstudio.pdf, étapes 41 à 46 ; ou guide_vscode.pdf ; ou guide_spyder.pdf\n1 h\n\n\nRevoir les bases de R : calculer, nommer, vecteurs, matrices\nr_polycopie.pdf, chapitres 2 à 4\n2 h\n\n\n\n\n\n\n\n\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n\ncours\nC1\nC2\nC3\nC4\nC5\nC6\nC7\nC8\nC9\nC10\nC11\nC12\nC13\nC14\nRév.\n\nTD · TP\nTP\nTD\nTP\nTD\nTD\nTP\nTD\nTP\nTD\nTP\nTD\nTP\nTD\nTP\nRat.\n\nintroduction, installationch. 1 · outilsch. 2 · ACPch. 3 · AFCch. 4 · ACMch. 5 · classificationch. 6 · AFDsynthèse, révision\n\n\n\n\n\n\n\n\n\n\n\nSem.\nCréneau\nSéance\nSupport\nDurée\nÀ préparer\n\n\n\n\n1\nCours\nC1 Introduction : un tableau, un nuage, cinq méthodes\nbeamer_introduction_clair.pdf\n1 h 30\nRien\n\n\n1\nTP\nInstallation vérifiée ; un projet RStudio, un script, un fichier CSV\nguide_rstudio_beamer_clair.pdf, étapes 29 à 40 ; r_add.pdf, chapitres 1 et 2\n1 h 30\nLe guide RStudio, chez soi\n\n\n2\nCours\nC2 Chapitre 1 (1re partie) : le tableau, les poids, le centre de gravité, les covariances, l’inertie\nbeamer_chapitre_1_clair.pdf, diapositives 2 à 13\n1 h 30\nManuel, introduction générale\n\n\n2\nTD\nSérie 1, exercice 1.1 (à la main)\nFiche td_chapitre_1.pdf ; corrigé : serie_1.pdf\n1 h 30\nalgebre_lineaire.pdf, vecteurs et matrices\n\n\n3\nCours\nC3 Chapitre 1 (2e partie) : réduire, corrélations, distances, Huygens, projeter sur un axe\nbeamer_chapitre_1, diapositives 14 à 23\n1 h 30\nManuel, chapitre 1\n\n\n3\nTP\nSérie 1 : exercice 1.3 sur machine (l’exercice 1.2 à la maison)\nFiche td_chapitre_1.pdf ; r_add.pdf, chapitre 3 (le calcul matriciel des données)\n1 h 30\nL’exercice 1.1\n\n\n4\nCours\nC4 Chapitre 2 (1re partie) : l’ACP, de l’idée de Pearson aux valeurs propres\nbeamer_chapitre_2_clair.pdf, diapositives 2 à 13\n1 h 30\nannexe_b.pdf (valeurs propres)\n\n\n4\nTD\nSérie 2, exercice 2.1 (à la main)\nFiche td_chapitre_2.pdf ; corrigé : serie_2.pdf\n1 h 30\nChapitre 2 du manuel, « Calculer les axes à la main »\n\n\n5\nCours\nC5 Chapitre 2 (2e partie) : composantes, qualité, contributions, cercle des corrélations, éléments supplémentaires\nbeamer_chapitre_2, diapositives 14 à 23\n1 h 30\n—\n\n\n5\nTD\nSérie 2, exercice 2.2 (à la main)\nFiche td_chapitre_2.pdf\n1 h 30\nL’exercice 2.1 ; au besoin, eigen_diag.pdf\n\n\n6\nCours\nC6 Chapitre 3 (1re partie) : profils, indépendance, khi-deux, distance du khi-deux, valeurs propres\nbeamer_chapitre_3_clair.pdf, diapositives 2 à 13\n1 h 30\n—\n\n\n6\nTP\nTP ACP : série 2, exercice 2.3 ; cas de l’ONS (cas 1 et 2)\nFiche td_chapitre_2.pdf ; beamer_cas_acp_clair.pdf ; r_add.pdf, chapitre 4\n1 h 30\nLe cas 3 du Beamer ACP, en travail personnel\n\n\n7\nCours\nC7 Chapitre 3 (2e partie) : axes, formule de transition, plan factoriel, aides, éléments supplémentaires\nbeamer_chapitre_3, diapositives 14 à 25\n1 h 30\n—\n\n\n7\nTD\nSérie 3, exercice 3.1 (à la main) ; l’exercice 3.2 à la maison\nFiche td_chapitre_3.pdf ; corrigé : serie_3.pdf\n1 h 30\nafc_calculs.pdf\n\n\n8\nCours\nC8 Chapitre 4 (1re partie) : tableau disjonctif, tableau de Burt, l’ACM comme AFC, valeurs propres\nbeamer_chapitre_4_clair.pdf, diapositives 2 à 13\n1 h 30\n—\n\n\n8\nTP\nTP AFC : série 3, exercice 3.3 ; cas de l’ONS (cas 1 et 2)\nFiche td_chapitre_3.pdf ; beamer_cas_afc_clair.pdf ; r_add.pdf, chapitre 5\n1 h 30\nLes cas 3 et 4 du Beamer AFC, en travail personnel\n\n\n9\nCours\nC9 Chapitre 4 (2e partie) : coordonnées, relation barycentrique, aides, modalités rares, variables supplémentaires\nbeamer_chapitre_4, diapositives 14 à 25\n1 h 30\n—\n\n\n9\nTD\nSérie 4, exercice 4.1 (à la main) ; l’exercice 4.2 à la maison\nFiche td_chapitre_4.pdf ; corrigé : serie_4.pdf\n1 h 30\nChapitre 4 du manuel, l’exemple du cours\n\n\n10\nCours\nC10 Chapitre 5 (1re partie) : ressemblance, Huygens, Ward, dendrogramme, nombre de classes\nbeamer_chapitre_5_clair.pdf, diapositives 2 à 13\n1 h 30\n—\n\n\n10\nTP\nTP ACM : série 4, exercice 4.3 ; cas de l’ONS\nFiche td_chapitre_4.pdf ; beamer_cas_acm_clair.pdf ; r_add.pdf, chapitre 6\n1 h 30\n—\n\n\n11\nCours\nC11 Chapitre 5 (2e partie) : autres stratégies, silhouette, k-means, consolidation, classer sur les axes\nbeamer_chapitre_5, diapositives 14 à 25\n1 h 30\n—\n\n\n11\nTD\nSérie 5, exercice 5.1 (à la main) ; l’exercice 5.2 à la maison\nFiche td_chapitre_5.pdf ; corrigé : serie_5.pdf\n1 h 30\n—\n\n\n12\nCours\nC12 Chapitre 6 (1re partie) : W et B, le critère, les facteurs, le plan discriminant\nbeamer_chapitre_6_clair.pdf, diapositives 2 à 13\n1 h 30\n—\n\n\n12\nTP\nTP classification : série 5, exercice 5.3 ; cas de l’ONS\nFiche td_chapitre_5.pdf ; beamer_cas_classif_clair.pdf ; r_add.pdf, chapitre 7\n1 h 30\n—\n\n\n13\nCours\nC13 Chapitre 6 (2e partie) : Fisher, score et seuil, Mahalanobis, coûts, validation croisée\nbeamer_chapitre_6, diapositives 14 à 27\n1 h 30\n—\n\n\n13\nTD\nSérie 6, exercice 6.1 (à la main) ; l’exercice 6.2 à la maison\nFiche td_chapitre_6.pdf ; corrigé : serie_6.pdf\n1 h 30\n—\n\n\n14\nCours\nC14 Synthèse : choisir une méthode, enchaîner ACP, classification et AFD\nbeamer_introduction, diapositives 6 et 7 ; manuel, conclusion ; r_add.pdf, chapitre 9 (une étude complète des 48 wilayas)\n1 h 30\nLes six fiches « À retenir » des Beamer\n\n\n14\nTP\nTP AFD : série 6, exercice 6.3 ; cas de l’ONS\nFiche td_chapitre_6.pdf ; beamer_cas_afd_clair.pdf ; r_add.pdf, chapitre 8\n1 h 30\n—\n\n\n15\nCours\nRévision : les exercices à la main des six séries\nSéries 1 à 6 (03_analyse_donnees/series/)\n1 h 30\nLes exercices faits à la maison\n\n\n15\nTD\nRattrapage, questions\n—\n1 h 30\n—\n\n\n\nLes numéros C1 à C14 sont ceux des séances de cours. Chaque chapitre prend deux cours (le chapitre 1 aussi : il pose tout le calcul du semestre), puis deux séances de TD ou de TP. Le TP d’une méthode vient une semaine après la fin de son cours : il suit le cours du chapitre suivant, en salle machine.\nChaque série a trois exercices, aux mêmes numéros que la fiche : deux à la main (60 min chacun) et un TP sur machine (90 min). Un exercice à la main se fait en TD, l’autre à la maison ; tous les corrigés sont dans la série (calcul à la main, R de base, package de référence, Python). Les exercices sont à trois variables ou plus, et chaque matrice s’écrit trois fois : en tableau d’éléments, avec son terme général, puis en nombres.\n\n\n\n\nManuel (manuel_add.pdf, 493 pages) : la référence de chaque cours ; introduction générale, six chapitres, conclusion, annexes A (glossaire), B (mathématiques), C (R pour l’analyse des données) et D (données mixtes et structurées : AFDM et AFM, hors programme de L3).\nMathématiques (02_mathematiques/) : algebre_lineaire.pdf (vecteurs, matrices, produit scalaire, projection) avec le chapitre 1 ; annexe_b.pdf (le livret de l’annexe B) et eigen_diag.pdf (valeurs propres, diagonalisation, SVD ; une grande banque d’exercices corrigés) avec le chapitre 2 ; afc_calculs.pdf (tableaux de contingence et khi-deux) avec le chapitre 3.\nR et Python pour l’analyse des données (r_add.pdf, python_add.pdf) : les six méthodes en R et en Python, à la main puis avec les packages de référence ; mêmes données, mêmes nombres que le manuel. Le chapitre 10 apprend à écrire un rapport reproductible avec Quarto.\nCours de R et de Python à partir de zéro (01_langages/r/, 01_langages/python/) : la remise à niveau, en autonomie. Les chapitres 4 (matrices, NumPy) et 5 (tableaux, pandas) servent dès le chapitre 1.\nCas réels de l’ONS (04_cas_algerie/) : un Beamer de TP par méthode, sur les wilayas et les communes d’Algérie ; les fiches de 04_cas_algerie/fiches/ décrivent chaque fichier de données et ses limites.\n\n\n\n\n\n\n\n\n\n\n\n\nBloc\nSéances\nHeures\n\n\n\n\nCours (introduction, six chapitres, synthèse, révision)\n15\n22 h 30\n\n\nTD à la main\n7\n10 h 30\n\n\nTP sur machine (installation, chapitre 1, cinq méthodes)\n7\n10 h 30\n\n\nRattrapage\n1\n1 h 30",
+    "crumbs": [
+      "Programme",
+      "Programme du semestre"
+    ]
+  },
+  {
+    "objectID": "programme.html#avant-la-première-séance-en-autonomie",
+    "href": "programme.html#avant-la-première-séance-en-autonomie",
+    "title": "Programme du semestre",
+    "section": "",
+    "text": "À faire\nSupport\nDurée\n\n\n\n\nInstaller R 4.6 et RStudio, créer son premier projet\nguide_rstudio.pdf, étapes 1 à 40\n1 h à 1 h 30\n\n\nFacultatif : installer Python et relier RStudio au Python du cours\nguide_rstudio.pdf, étapes 41 à 46 ; ou guide_vscode.pdf ; ou guide_spyder.pdf\n1 h\n\n\nRevoir les bases de R : calculer, nommer, vecteurs, matrices\nr_polycopie.pdf, chapitres 2 à 4\n2 h",
+    "crumbs": [
+      "Programme",
+      "Programme du semestre"
+    ]
+  },
+  {
+    "objectID": "programme.html#les-quinze-semaines",
+    "href": "programme.html#les-quinze-semaines",
+    "title": "Programme du semestre",
+    "section": "",
+    "text": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n\ncours\nC1\nC2\nC3\nC4\nC5\nC6\nC7\nC8\nC9\nC10\nC11\nC12\nC13\nC14\nRév.\n\nTD · TP\nTP\nTD\nTP\nTD\nTD\nTP\nTD\nTP\nTD\nTP\nTD\nTP\nTD\nTP\nRat.\n\nintroduction, installationch. 1 · outilsch. 2 · ACPch. 3 · AFCch. 4 · ACMch. 5 · classificationch. 6 · AFDsynthèse, révision\n\n\n\n\n\n\n\n\n\n\n\nSem.\nCréneau\nSéance\nSupport\nDurée\nÀ préparer\n\n\n\n\n1\nCours\nC1 Introduction : un tableau, un nuage, cinq méthodes\nbeamer_introduction_clair.pdf\n1 h 30\nRien\n\n\n1\nTP\nInstallation vérifiée ; un projet RStudio, un script, un fichier CSV\nguide_rstudio_beamer_clair.pdf, étapes 29 à 40 ; r_add.pdf, chapitres 1 et 2\n1 h 30\nLe guide RStudio, chez soi\n\n\n2\nCours\nC2 Chapitre 1 (1re partie) : le tableau, les poids, le centre de gravité, les covariances, l’inertie\nbeamer_chapitre_1_clair.pdf, diapositives 2 à 13\n1 h 30\nManuel, introduction générale\n\n\n2\nTD\nSérie 1, exercice 1.1 (à la main)\nFiche td_chapitre_1.pdf ; corrigé : serie_1.pdf\n1 h 30\nalgebre_lineaire.pdf, vecteurs et matrices\n\n\n3\nCours\nC3 Chapitre 1 (2e partie) : réduire, corrélations, distances, Huygens, projeter sur un axe\nbeamer_chapitre_1, diapositives 14 à 23\n1 h 30\nManuel, chapitre 1\n\n\n3\nTP\nSérie 1 : exercice 1.3 sur machine (l’exercice 1.2 à la maison)\nFiche td_chapitre_1.pdf ; r_add.pdf, chapitre 3 (le calcul matriciel des données)\n1 h 30\nL’exercice 1.1\n\n\n4\nCours\nC4 Chapitre 2 (1re partie) : l’ACP, de l’idée de Pearson aux valeurs propres\nbeamer_chapitre_2_clair.pdf, diapositives 2 à 13\n1 h 30\nannexe_b.pdf (valeurs propres)\n\n\n4\nTD\nSérie 2, exercice 2.1 (à la main)\nFiche td_chapitre_2.pdf ; corrigé : serie_2.pdf\n1 h 30\nChapitre 2 du manuel, « Calculer les axes à la main »\n\n\n5\nCours\nC5 Chapitre 2 (2e partie) : composantes, qualité, contributions, cercle des corrélations, éléments supplémentaires\nbeamer_chapitre_2, diapositives 14 à 23\n1 h 30\n—\n\n\n5\nTD\nSérie 2, exercice 2.2 (à la main)\nFiche td_chapitre_2.pdf\n1 h 30\nL’exercice 2.1 ; au besoin, eigen_diag.pdf\n\n\n6\nCours\nC6 Chapitre 3 (1re partie) : profils, indépendance, khi-deux, distance du khi-deux, valeurs propres\nbeamer_chapitre_3_clair.pdf, diapositives 2 à 13\n1 h 30\n—\n\n\n6\nTP\nTP ACP : série 2, exercice 2.3 ; cas de l’ONS (cas 1 et 2)\nFiche td_chapitre_2.pdf ; beamer_cas_acp_clair.pdf ; r_add.pdf, chapitre 4\n1 h 30\nLe cas 3 du Beamer ACP, en travail personnel\n\n\n7\nCours\nC7 Chapitre 3 (2e partie) : axes, formule de transition, plan factoriel, aides, éléments supplémentaires\nbeamer_chapitre_3, diapositives 14 à 25\n1 h 30\n—\n\n\n7\nTD\nSérie 3, exercice 3.1 (à la main) ; l’exercice 3.2 à la maison\nFiche td_chapitre_3.pdf ; corrigé : serie_3.pdf\n1 h 30\nafc_calculs.pdf\n\n\n8\nCours\nC8 Chapitre 4 (1re partie) : tableau disjonctif, tableau de Burt, l’ACM comme AFC, valeurs propres\nbeamer_chapitre_4_clair.pdf, diapositives 2 à 13\n1 h 30\n—\n\n\n8\nTP\nTP AFC : série 3, exercice 3.3 ; cas de l’ONS (cas 1 et 2)\nFiche td_chapitre_3.pdf ; beamer_cas_afc_clair.pdf ; r_add.pdf, chapitre 5\n1 h 30\nLes cas 3 et 4 du Beamer AFC, en travail personnel\n\n\n9\nCours\nC9 Chapitre 4 (2e partie) : coordonnées, relation barycentrique, aides, modalités rares, variables supplémentaires\nbeamer_chapitre_4, diapositives 14 à 25\n1 h 30\n—\n\n\n9\nTD\nSérie 4, exercice 4.1 (à la main) ; l’exercice 4.2 à la maison\nFiche td_chapitre_4.pdf ; corrigé : serie_4.pdf\n1 h 30\nChapitre 4 du manuel, l’exemple du cours\n\n\n10\nCours\nC10 Chapitre 5 (1re partie) : ressemblance, Huygens, Ward, dendrogramme, nombre de classes\nbeamer_chapitre_5_clair.pdf, diapositives 2 à 13\n1 h 30\n—\n\n\n10\nTP\nTP ACM : série 4, exercice 4.3 ; cas de l’ONS\nFiche td_chapitre_4.pdf ; beamer_cas_acm_clair.pdf ; r_add.pdf, chapitre 6\n1 h 30\n—\n\n\n11\nCours\nC11 Chapitre 5 (2e partie) : autres stratégies, silhouette, k-means, consolidation, classer sur les axes\nbeamer_chapitre_5, diapositives 14 à 25\n1 h 30\n—\n\n\n11\nTD\nSérie 5, exercice 5.1 (à la main) ; l’exercice 5.2 à la maison\nFiche td_chapitre_5.pdf ; corrigé : serie_5.pdf\n1 h 30\n—\n\n\n12\nCours\nC12 Chapitre 6 (1re partie) : W et B, le critère, les facteurs, le plan discriminant\nbeamer_chapitre_6_clair.pdf, diapositives 2 à 13\n1 h 30\n—\n\n\n12\nTP\nTP classification : série 5, exercice 5.3 ; cas de l’ONS\nFiche td_chapitre_5.pdf ; beamer_cas_classif_clair.pdf ; r_add.pdf, chapitre 7\n1 h 30\n—\n\n\n13\nCours\nC13 Chapitre 6 (2e partie) : Fisher, score et seuil, Mahalanobis, coûts, validation croisée\nbeamer_chapitre_6, diapositives 14 à 27\n1 h 30\n—\n\n\n13\nTD\nSérie 6, exercice 6.1 (à la main) ; l’exercice 6.2 à la maison\nFiche td_chapitre_6.pdf ; corrigé : serie_6.pdf\n1 h 30\n—\n\n\n14\nCours\nC14 Synthèse : choisir une méthode, enchaîner ACP, classification et AFD\nbeamer_introduction, diapositives 6 et 7 ; manuel, conclusion ; r_add.pdf, chapitre 9 (une étude complète des 48 wilayas)\n1 h 30\nLes six fiches « À retenir » des Beamer\n\n\n14\nTP\nTP AFD : série 6, exercice 6.3 ; cas de l’ONS\nFiche td_chapitre_6.pdf ; beamer_cas_afd_clair.pdf ; r_add.pdf, chapitre 8\n1 h 30\n—\n\n\n15\nCours\nRévision : les exercices à la main des six séries\nSéries 1 à 6 (03_analyse_donnees/series/)\n1 h 30\nLes exercices faits à la maison\n\n\n15\nTD\nRattrapage, questions\n—\n1 h 30\n—\n\n\n\nLes numéros C1 à C14 sont ceux des séances de cours. Chaque chapitre prend deux cours (le chapitre 1 aussi : il pose tout le calcul du semestre), puis deux séances de TD ou de TP. Le TP d’une méthode vient une semaine après la fin de son cours : il suit le cours du chapitre suivant, en salle machine.\nChaque série a trois exercices, aux mêmes numéros que la fiche : deux à la main (60 min chacun) et un TP sur machine (90 min). Un exercice à la main se fait en TD, l’autre à la maison ; tous les corrigés sont dans la série (calcul à la main, R de base, package de référence, Python). Les exercices sont à trois variables ou plus, et chaque matrice s’écrit trois fois : en tableau d’éléments, avec son terme général, puis en nombres.",
+    "crumbs": [
+      "Programme",
+      "Programme du semestre"
+    ]
+  },
+  {
+    "objectID": "programme.html#les-supports-dappui",
+    "href": "programme.html#les-supports-dappui",
+    "title": "Programme du semestre",
+    "section": "",
+    "text": "Manuel (manuel_add.pdf, 493 pages) : la référence de chaque cours ; introduction générale, six chapitres, conclusion, annexes A (glossaire), B (mathématiques), C (R pour l’analyse des données) et D (données mixtes et structurées : AFDM et AFM, hors programme de L3).\nMathématiques (02_mathematiques/) : algebre_lineaire.pdf (vecteurs, matrices, produit scalaire, projection) avec le chapitre 1 ; annexe_b.pdf (le livret de l’annexe B) et eigen_diag.pdf (valeurs propres, diagonalisation, SVD ; une grande banque d’exercices corrigés) avec le chapitre 2 ; afc_calculs.pdf (tableaux de contingence et khi-deux) avec le chapitre 3.\nR et Python pour l’analyse des données (r_add.pdf, python_add.pdf) : les six méthodes en R et en Python, à la main puis avec les packages de référence ; mêmes données, mêmes nombres que le manuel. Le chapitre 10 apprend à écrire un rapport reproductible avec Quarto.\nCours de R et de Python à partir de zéro (01_langages/r/, 01_langages/python/) : la remise à niveau, en autonomie. Les chapitres 4 (matrices, NumPy) et 5 (tableaux, pandas) servent dès le chapitre 1.\nCas réels de l’ONS (04_cas_algerie/) : un Beamer de TP par méthode, sur les wilayas et les communes d’Algérie ; les fiches de 04_cas_algerie/fiches/ décrivent chaque fichier de données et ses limites.",
+    "crumbs": [
+      "Programme",
+      "Programme du semestre"
+    ]
+  },
+  {
+    "objectID": "programme.html#les-volumes",
+    "href": "programme.html#les-volumes",
+    "title": "Programme du semestre",
+    "section": "",
+    "text": "Bloc\nSéances\nHeures\n\n\n\n\nCours (introduction, six chapitres, synthèse, révision)\n15\n22 h 30\n\n\nTD à la main\n7\n10 h 30\n\n\nTP sur machine (installation, chapitre 1, cinq méthodes)\n7\n10 h 30\n\n\nRattrapage\n1\n1 h 30",
+    "crumbs": [
+      "Programme",
+      "Programme du semestre"
+    ]
+  },
+  {
+    "objectID": "enseignant.html",
+    "href": "enseignant.html",
+    "title": "L’enseignant",
+    "section": "",
+    "text": "Hicham KebiecheEnseignant-chercheur en économie quantitative, Université Abderrahmane Mira de Béjaïa\n(FSECSG).",
+    "crumbs": [
+      "Programme",
+      "Ressources",
+      "L'enseignant"
+    ]
+  },
+  {
+    "objectID": "enseignant.html#ce-que-jenseigne",
+    "href": "enseignant.html#ce-que-jenseigne",
+    "title": "L’enseignant",
+    "section": "Ce que j’enseigne",
+    "text": "Ce que j’enseigne\nEn licence et en master : la programmation avec R et Python, l’économétrie, la statistique et la science des données. En troisième année de licence Économie des affaires, ce site réunit le module d’Analyse des données : le manuel, les Beamer, les séries corrigées et les fiches de TD, les cas réels de l’ONS, les suppléments de mathématiques et les polycopiés de R et de Python.",
+    "crumbs": [
+      "Programme",
+      "Ressources",
+      "L'enseignant"
+    ]
+  },
+  {
+    "objectID": "enseignant.html#mes-recherches",
+    "href": "enseignant.html#mes-recherches",
+    "title": "L’enseignant",
+    "section": "Mes recherches",
+    "text": "Mes recherches\nL’économétrie, les méthodes du Big Data et la macroéconomie appliquée, avec un accent sur l’économie algérienne. J’encadre aussi des mémoires de master.",
+    "crumbs": [
+      "Programme",
+      "Ressources",
+      "L'enseignant"
+    ]
+  },
+  {
+    "objectID": "enseignant.html#comment-ces-supports-sont-faits",
+    "href": "enseignant.html#comment-ces-supports-sont-faits",
+    "title": "L’enseignant",
+    "section": "Comment ces supports sont faits",
+    "text": "Comment ces supports sont faits\nChaque séance part d’une question économique, la calcule d’abord à la main, sur un petit exemple à trois variables ou plus, puis la refait en R, et en Python. Toute matrice s’écrit trois fois : en tableau d’éléments, avec son terme général, puis en nombres. Les nombres du manuel, des Beamer, des séries et des présentations animées sont les mêmes partout, et viennent toujours des calculs.",
+    "crumbs": [
+      "Programme",
+      "Ressources",
+      "L'enseignant"
+    ]
+  },
+  {
+    "objectID": "enseignant.html#le-monogramme",
+    "href": "enseignant.html#le-monogramme",
+    "title": "L’enseignant",
+    "section": "Le monogramme",
+    "text": "Le monogramme\nLes lettres H et K sont tracées sur une fiche de papier millimétré, avec la marge rouge du cahier. Les extrémités des traits sont des points de données, aux couleurs des chapitres du module : l’ACP, l’AFC, l’ACM, la classification et l’AFD. Sur le thème sombre, la même fiche est écrite à la craie.",
+    "crumbs": [
+      "Programme",
+      "Ressources",
+      "L'enseignant"
+    ]
+  },
+  {
+    "objectID": "analyse_donnees.html",
+    "href": "analyse_donnees.html",
+    "title": "Le cours",
+    "section": "",
+    "text": "Le manuel Analyse des données : une introduction générale, six chapitres, une conclusion et quatre annexes. Chaque chapitre a son Beamer de cours, sa série corrigée et sa fiche de TD à compléter, aux mêmes numéros d’exercices : deux exercices à la main, un TP sur machine. Les notations sont celles de Saporta ; les exemples ont trois variables ou plus.",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "4 · Le cours"
+    ]
+  },
+  {
+    "objectID": "analyse_donnees.html#le-manuel-et-lintroduction",
+    "href": "analyse_donnees.html#le-manuel-et-lintroduction",
+    "title": "Le cours",
+    "section": "Le manuel et l’introduction",
+    "text": "Le manuel et l’introduction\n\nSupportGenreFormats\n\nManuel « Analyse des données »493 pages : six chapitres, conclusion, annexes A (glossaire), B (mathématiques), C (R) et D (AFDM et AFM).\nmanuel\nPDF\n\n\nIntroduction : un tableau, un nuage, cinq méthodesSéance C1.\nBeamer\nclair sombre",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "4 · Le cours"
+    ]
+  },
+  {
+    "objectID": "analyse_donnees.html#chapitre-1",
+    "href": "analyse_donnees.html#chapitre-1",
+    "title": "Le cours",
+    "section": "Chapitre 1 · Les outils : données, matrices, distances, inertie",
+    "text": "Chapitre 1 · Les outils : données, matrices, distances, inertie\nchapitre 1, OutilsComment écrire un tableau de données, mesurer des distances et une dispersion ? Le tableau, ses poids, son centre de gravité, les covariances, l'inertie, les projections.\n\nSupportGenreFormats\n\nBeamer du chapitre 1Séances C2, C3.\nBeamer\nclair sombre aperçu animé\n\n\nSérie 1 et fiche de TD 1Exercices 1.1 et 1.2 à la main, 1.3 sur machine ; corrigés dans la série.\nsérie · fiche\nsérie corrigée fiche\n\n\nEn R et en PythonChapitre 3 des polycopiés « pour l'analyse des données ».\npolycopié\nR Python\n\n\nAlgèbre linéaire pour l'analyse des donnéesLe supplément de calcul du chapitre.\nlivret\nlivret",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "4 · Le cours"
+    ]
+  },
+  {
+    "objectID": "analyse_donnees.html#chapitre-2",
+    "href": "analyse_donnees.html#chapitre-2",
+    "title": "Le cours",
+    "section": "Chapitre 2 · L’analyse en composantes principales",
+    "text": "Chapitre 2 · L’analyse en composantes principales\nchapitre 2, ACPQuels grands axes résument des variables chiffrées ? Valeurs et vecteurs propres, plan des individus, cercle des corrélations, aides à la lecture.\n\nSupportGenreFormats\n\nBeamer du chapitre 2Séances C4, C5.\nBeamer\nclair sombre aperçu animé\n\n\nSérie 2 et fiche de TD 2Exercices 2.1 et 2.2 à la main, 2.3 sur machine ; corrigés dans la série.\nsérie · fiche\nsérie corrigée fiche\n\n\nL'ACP appliquée aux wilayas d'AlgérieSix indicateurs d'équipement (2017), treize indicateurs du recensement (2008), vingt-huit indicateurs (2012).\ncas de l'ONS\nclair sombre\n\n\nEn R et en PythonChapitre 4 des polycopiés « pour l'analyse des données ».\npolycopié\nR Python\n\n\nLivret de l'annexe BLe supplément de calcul du chapitre.\nlivret\nlivret\n\n\nValeurs propres, diagonalisation et SVDLe supplément de calcul du chapitre.\nlivret\nlivret",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "4 · Le cours"
+    ]
+  },
+  {
+    "objectID": "analyse_donnees.html#chapitre-3",
+    "href": "analyse_donnees.html#chapitre-3",
+    "title": "Le cours",
+    "section": "Chapitre 3 · L’analyse factorielle des correspondances",
+    "text": "Chapitre 3 · L’analyse factorielle des correspondances\nchapitre 3, AFCQuels liens entre les modalités de deux variables ? Profils, khi-deux, distance du khi-deux, formule de transition, plan factoriel.\n\nSupportGenreFormats\n\nBeamer du chapitre 3Séances C6, C7.\nBeamer\nclair sombre aperçu animé\n\n\nSérie 3 et fiche de TD 3Exercices 3.1 et 3.2 à la main, 3.3 sur machine ; corrigés dans la série.\nsérie · fiche\nsérie corrigée fiche\n\n\nL'AFC appliquée aux données de l'ONSLes communes changent de classe (1998-2008) ; situation des habitants ; niveau d'instruction ; hôtellerie 2010 et 2016.\ncas de l'ONS\nclair sombre\n\n\nEn R et en PythonChapitre 5 des polycopiés « pour l'analyse des données ».\npolycopié\nR Python\n\n\nTableaux de contingence, khi-deux et AFCLe supplément de calcul du chapitre.\nlivret\nlivret",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "4 · Le cours"
+    ]
+  },
+  {
+    "objectID": "analyse_donnees.html#chapitre-4",
+    "href": "analyse_donnees.html#chapitre-4",
+    "title": "Le cours",
+    "section": "Chapitre 4 · L’analyse des correspondances multiples",
+    "text": "Chapitre 4 · L’analyse des correspondances multiples\nchapitre 4, ACMQuels profils dans un questionnaire ? Tableau disjonctif, tableau de Burt, relation barycentrique, modalités rares.\n\nSupportGenreFormats\n\nBeamer du chapitre 4Séances C8, C9.\nBeamer\nclair sombre aperçu animé\n\n\nSérie 4 et fiche de TD 4Exercices 4.1 et 4.2 à la main, 4.3 sur machine ; corrigés dans la série.\nsérie · fiche\nsérie corrigée fiche\n\n\nL'ACM appliquée aux données de l'ONSLes 1 541 communes de 1998 à 2008 ; les wilayas en classes.\ncas de l'ONS\nclair sombre\n\n\nEn R et en PythonChapitre 6 des polycopiés « pour l'analyse des données ».\npolycopié\nR Python",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "4 · Le cours"
+    ]
+  },
+  {
+    "objectID": "analyse_donnees.html#chapitre-5",
+    "href": "analyse_donnees.html#chapitre-5",
+    "title": "Le cours",
+    "section": "Chapitre 5 · Les méthodes de classification",
+    "text": "Chapitre 5 · Les méthodes de classification\nchapitre 5, ClassificationComment former des groupes homogènes ? Distances, critère de Ward, dendrogramme, k-means, consolidation, description des classes.\n\nSupportGenreFormats\n\nBeamer du chapitre 5Séances C10, C11.\nBeamer\nclair sombre aperçu animé\n\n\nSérie 5 et fiche de TD 5Exercices 5.1 et 5.2 à la main, 5.3 sur machine ; corrigés dans la série.\nsérie · fiche\nsérie corrigée fiche\n\n\nLa classification appliquée aux données de l'ONSUne typologie des 48 wilayas ; l'hébergement touristique ; les communes, la statistique contre l'administration.\ncas de l'ONS\nclair sombre\n\n\nEn R et en PythonChapitre 7 des polycopiés « pour l'analyse des données ».\npolycopié\nR Python",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "4 · Le cours"
+    ]
+  },
+  {
+    "objectID": "analyse_donnees.html#chapitre-6",
+    "href": "analyse_donnees.html#chapitre-6",
+    "title": "Le cours",
+    "section": "Chapitre 6 · L’analyse factorielle discriminante",
+    "text": "Chapitre 6 · L’analyse factorielle discriminante\nchapitre 6, AFDComment séparer et prédire des groupes connus ? Covariances intra et inter, facteurs discriminants, Fisher, Mahalanobis, validation croisée.\n\nSupportGenreFormats\n\nBeamer du chapitre 6Séances C12, C13.\nBeamer\nclair sombre aperçu animé\n\n\nSérie 6 et fiche de TD 6Exercices 6.1 et 6.2 à la main, 6.3 sur machine ; corrigés dans la série.\nsérie · fiche\nsérie corrigée fiche\n\n\nL'AFD appliquée aux données de l'ONSLes trois zones des wilayas ; les neuf EPT et le sur-apprentissage ; la classe des communes et le piège de la circularité.\ncas de l'ONS\nclair sombre\n\n\nEn R et en PythonChapitre 8 des polycopiés « pour l'analyse des données ».\npolycopié\nR Python",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "4 · Le cours"
+    ]
   },
   {
     "objectID": "fiches/classif_wilayas_2008.html",
@@ -949,27 +1196,47 @@
     "href": "cas.html",
     "title": "Cas de l’ONS",
     "section": "",
-    "text": "Un Beamer de TP par méthode, sur des données réelles de l’Office National des Statistiques : les 48 wilayas et les 1 541 communes d’Algérie. Chaque cas part d’une question économique, contrôle les données, applique la méthode en R, puis lit les résultats. Les fiches décrivent chaque fichier : source, variables, limites. Le kit de l’étudiant réunit les données et les fonctions du cours."
+    "text": "Un Beamer de TP par méthode, sur des données réelles de l’Office National des Statistiques : les 48 wilayas et les 1 541 communes d’Algérie. Chaque cas part d’une question économique, contrôle les données, applique la méthode en R, puis lit les résultats. Les fiches décrivent chaque fichier : source, variables, limites.",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "5 · Cas de l'ONS"
+    ]
   },
   {
     "objectID": "cas.html#les-beamer-de-tp",
     "href": "cas.html#les-beamer-de-tp",
     "title": "Cas de l’ONS",
     "section": "Les Beamer de TP",
-    "text": "Les Beamer de TP\n\n\n\nSupport\nFichiers\n\n\n\n\nL’ACP appliquée aux wilayas d’AlgérieSix indicateurs d’équipement (2017), treize indicateurs du recensement (2008), vingt-huit indicateurs (2012).\nclair · sombre\n\n\nL’AFC appliquée aux données de l’ONSLes communes changent de classe (1998-2008) ; situation des habitants ; niveau d’instruction ; hôtellerie 2010 et 2016.\nclair · sombre\n\n\nL’ACM appliquée aux données de l’ONSLes 1 541 communes de 1998 à 2008 ; les wilayas en classes.\nclair · sombre\n\n\nLa classification appliquée aux données de l’ONSUne typologie des 48 wilayas ; l’hébergement touristique ; les communes, la statistique contre l’administration.\nclair · sombre\n\n\nL’AFD appliquée aux données de l’ONSLes trois zones des wilayas ; les neuf EPT et le sur-apprentissage ; la classe des communes et le piège de la circularité.\nclair · sombre"
+    "text": "Les Beamer de TP\n\nSupportGenreFormats\n\nL'ACP appliquée aux wilayas d'AlgérieSix indicateurs d'équipement (2017), treize indicateurs du recensement (2008), vingt-huit indicateurs (2012).\ncas de l'ONS\nclair sombre\n\n\nL'AFC appliquée aux données de l'ONSLes communes changent de classe (1998-2008) ; situation des habitants ; niveau d'instruction ; hôtellerie 2010 et 2016.\ncas de l'ONS\nclair sombre\n\n\nL'ACM appliquée aux données de l'ONSLes 1 541 communes de 1998 à 2008 ; les wilayas en classes.\ncas de l'ONS\nclair sombre\n\n\nLa classification appliquée aux données de l'ONSUne typologie des 48 wilayas ; l'hébergement touristique ; les communes, la statistique contre l'administration.\ncas de l'ONS\nclair sombre\n\n\nL'AFD appliquée aux données de l'ONSLes trois zones des wilayas ; les neuf EPT et le sur-apprentissage ; la classe des communes et le piège de la circularité.\ncas de l'ONS\nclair sombre",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "5 · Cas de l'ONS"
+    ]
   },
   {
-    "objectID": "cas.html#les-données",
-    "href": "cas.html#les-données",
+    "objectID": "cas.html#kit",
+    "href": "cas.html#kit",
     "title": "Cas de l’ONS",
-    "section": "Les données",
-    "text": "Les données\n\n\n\nSupport\nFichiers\n\n\n\n\nKit de l’étudiantLes fichiers CSV du module, leur dictionnaire et leur provenance, les fonctions du cours en R et en Python, les fiches des cas ; on y crée son projet RStudio.\nkit (.zip)"
+    "section": "Le kit de l’étudiant",
+    "text": "Le kit de l’étudiant\n\nSupportGenreFormats\n\nKit de l'étudiantLes fichiers CSV du module, leur dictionnaire et leur provenance, les fonctions du cours en R et en Python, les fiches des cas, un mode d'emploi ; on y crée son projet RStudio.\ndonnées\nkit (.zip)",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "5 · Cas de l'ONS"
+    ]
   },
   {
-    "objectID": "cas.html#les-fiches-des-cas",
-    "href": "cas.html#les-fiches-des-cas",
+    "objectID": "cas.html#les-fiches-des-données",
+    "href": "cas.html#les-fiches-des-données",
     "title": "Cas de l’ONS",
-    "section": "Les fiches des cas",
-    "text": "Les fiches des cas\n\n\n\nSupport\nFichiers\n\n\n\n\nSix indicateurs d’équipement des wilayas en 2017 : une première ACPChapitre 2 — Analyse en composantes principales — Niveau 1 — Fichier : acp_wilayas_2017_initiation.csv\nfiche\n\n\nLes profils socio-économiques des wilayas algériennes au recensement de 2008Chapitre 2 — Analyse en composantes principales — Niveau 2 — Fichier : acp_wilayas_2008.csv\nfiche\n\n\nL’équipement des wilayas algériennes en 2012 : 28 indicateurs, combien de dimensions ?Chapitre 2 — Analyse en composantes principales — Niveau 3 — Fichier : acp_wilayas_2012.csv\nfiche\n\n\nLa mobilité des communes entre classes d’urbanisation, 1998-2008Chapitre 3 — Analyse factorielle des correspondances — Niveau 1 — Fichier : afc_transition_communes_1998_2008.csv\nfiche\n\n\nSituation individuelle de la population de 15 ans et plus : structures wilayalesChapitre 3 — Analyse factorielle des correspondances — Niveau 2 — Fichier : afc_activite_wilaya_2008.csv\nfiche\n\n\nStructure de la fréquentation hôtelière par catégorie et par wilayaChapitre 3 — Analyse factorielle des correspondances — Niveau 2 — Fichier : afc_hotellerie_wilaya_2016.csv\nfiche\n\n\nNiveau d’instruction de la population de 6 ans et plus par wilayaChapitre 3 — Analyse factorielle des correspondances — Niveau 2 — Fichier : afc_instruction_wilaya_2008.csv\nfiche\n\n\nTrajectoires d’urbanisation des 1 541 communes algériennesChapitre 4 — Analyse des correspondances multiples — Niveau 3 — Fichier : acm_communes_2008.csv\nfiche\n\n\nUne typologie touristique des wilayas à partir de la structure de l’hébergementChapitre 5 — Classification — Niveau 1 — Fichier : classif_tourisme_wilayas_2016.csv\nfiche\n\n\nUne typologie des wilayas algériennesChapitre 5 — Classification ascendante hiérarchique et k-means — Niveau 2 — Fichier : classif_wilayas_2008.csv\nfiche\n\n\nClasser les communes algériennes : la statistique contre l’administrationChapitre 5 — k-means et comparaison à une typologie officielle — Niveau 3 — Fichier : classif_communes_1998_2008.csv\nfiche\n\n\nLes Espaces de Programmation Territoriale correspondent-ils à des profils distincts ?Chapitre 6 — Analyse factorielle discriminante — Niveau 2 — Fichier : afd_wilayas_ept_2008.csv\nfiche\n\n\nRetrouver la classification officielle des communes — et le piège de la circularitéChapitre 6 — Analyse factorielle discriminante — Niveau 3 — Fichier : afd_communes_classification.csv\nfiche"
+    "section": "Les fiches des données",
+    "text": "Les fiches des données\n\nSupportGenreFormats\n\nSix indicateurs d'équipement des wilayas en 2017 : une première ACPChapitre 2 — Analyse en composantes principales —  Niveau 1  —  Fichier : acp_wilayas_2017_initiation.csv\nfiche de données\npage\n\n\nLes profils socio-économiques des wilayas algériennes au recensement de 2008Chapitre 2 — Analyse en composantes principales —  Niveau 2  —  Fichier : acp_wilayas_2008.csv\nfiche de données\npage\n\n\nL'équipement des wilayas algériennes en 2012 : 28 indicateurs, combien de dimensions ?Chapitre 2 — Analyse en composantes principales —  Niveau 3  —  Fichier : acp_wilayas_2012.csv\nfiche de données\npage\n\n\nLa mobilité des communes entre classes d'urbanisation, 1998-2008Chapitre 3 — Analyse factorielle des correspondances —  Niveau 1  —  Fichier : afc_transition_communes_1998_2008.csv\nfiche de données\npage\n\n\nSituation individuelle de la population de 15 ans et plus : structures wilayalesChapitre 3 — Analyse factorielle des correspondances —  Niveau 2  —  Fichier : afc_activite_wilaya_2008.csv\nfiche de données\npage\n\n\nStructure de la fréquentation hôtelière par catégorie et par wilayaChapitre 3 — Analyse factorielle des correspondances —  Niveau 2  —  Fichier : afc_hotellerie_wilaya_2016.csv\nfiche de données\npage\n\n\nNiveau d'instruction de la population de 6 ans et plus par wilayaChapitre 3 — Analyse factorielle des correspondances —  Niveau 2  —  Fichier : afc_instruction_wilaya_2008.csv\nfiche de données\npage\n\n\nTrajectoires d'urbanisation des 1 541 communes algériennesChapitre 4 — Analyse des correspondances multiples —  Niveau 3  —  Fichier : acm_communes_2008.csv\nfiche de données\npage\n\n\nUne typologie touristique des wilayas à partir de la structure de l'hébergementChapitre 5 — Classification —  Niveau 1  —  Fichier : classif_tourisme_wilayas_2016.csv\nfiche de données\npage\n\n\nUne typologie des wilayas algériennesChapitre 5 — Classification ascendante hiérarchique et k-means —  Niveau 2  —  Fichier : classif_wilayas_2008.csv\nfiche de données\npage\n\n\nClasser les communes algériennes : la statistique contre l'administrationChapitre 5 — k-means et comparaison à une typologie officielle —  Niveau 3  —  Fichier : classif_communes_1998_2008.csv\nfiche de données\npage\n\n\nLes Espaces de Programmation Territoriale correspondent-ils à des profils distincts ?Chapitre 6 — Analyse factorielle discriminante —  Niveau 2  —  Fichier : afd_wilayas_ept_2008.csv\nfiche de données\npage\n\n\nRetrouver la classification officielle des communes — et le piège de la circularitéChapitre 6 — Analyse factorielle discriminante —  Niveau 3  —  Fichier : afd_communes_classification.csv\nfiche de données\npage",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "5 · Cas de l'ONS"
+    ]
   }
 ]

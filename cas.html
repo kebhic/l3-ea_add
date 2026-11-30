@@ -6,6 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Un Beamer de TP par méthode, les fiches des données, le kit de l’étudiant.">
 
 <title>Cas de l’ONS – ADD · L3 EA</title>
 <style>
@@ -30,17 +31,20 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./pdf/03_analyse_donnees/manuel/_book/manuel_add.pdf" rel="next">
+<link href="./analyse_donnees.html" rel="prev">
+<link href="./images/monogramme-petit.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-2f5df379a58b258e96c21c0638c20c03.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b53751a350365c71b6c909e95f209ed1.css" rel="prefetch" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-ee3aced82f69e8e5c4a6250741a582e3.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-db2e406b70678e4ba227541809617533.css" rel="prefetch" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-98bc5e15ca00986a511e66da801f1277.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-72089dd9cb6fff495bec2b96d46ad5de.min.css" rel="prefetch" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-5cf976bde664afd4344fc05d082c0dfc.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-45d77e7d4bc2c58ddd33050165d8d298.min.css" rel="prefetch" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -68,20 +72,41 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Recherche"
   }
 }</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<meta name="theme-color" content="#FBF8F1">
+<meta name="author" content="Hicham Kebieche">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="images/icone-192.png">
 
 
 <link rel="stylesheet" href="styles.css">
+<meta property="og:title" content="Cas de l’ONS – ADD · L3 EA">
+<meta property="og:description" content="Un Beamer de TP par méthode, les fiches des données, le kit de l’étudiant.">
+<meta property="og:image" content="https://kebhic.github.io/l3-ea_add/images/partage.png">
+<meta property="og:site_name" content="ADD · L3 EA">
+<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1200">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:title" content="Cas de l’ONS – ADD · L3 EA">
+<meta name="twitter:description" content="Un Beamer de TP par méthode, les fiches des données, le kit de l’étudiant.">
+<meta name="twitter:image" content="https://kebhic.github.io/l3-ea_add/images/partage.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image-height" content="630">
+<meta name="twitter:image-width" content="1200">
 </head>
 
-<body class="nav-fixed">
+<body class="nav-sidebar docked nav-fixed">
 
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top">
+  <header id="quarto-header" class="headroom fixed-top quarto-banner">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./images/monogramme.svg" alt="Monogramme de Hicham Kebieche" class="navbar-logo">
+    </a>
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">ADD · L3 EA</span>
+    <span class="navbar-title">Analyse des données · L3 EA</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Recherche"></div>
@@ -89,38 +114,26 @@ ul.task-list li input[type="checkbox"] {
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
-    <a class="nav-link" href="./index.html"> 
-<span class="menu-text">Accueil</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./programme.html"> 
+    <a class="nav-link active" href="./programme.html" aria-current="page"> <i class="bi bi-calendar3" role="img">
+</i> 
 <span class="menu-text">Programme</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./environnement.html"> 
-<span class="menu-text">Environnement</span></a>
+    <a class="nav-link" href="./analyse_donnees.html"> <i class="bi bi-diagram-3" role="img">
+</i> 
+<span class="menu-text">Le cours</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./langages.html"> 
-<span class="menu-text">Langages</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./mathematiques.html"> 
-<span class="menu-text">Maths</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./analyse_donnees.html"> 
-<span class="menu-text">Cours</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link active" href="./cas.html" aria-current="page"> 
-<span class="menu-text">Cas ONS</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./pdf/03_analyse_donnees/manuel/_book/manuel_add.pdf"> 
+    <a class="nav-link" href="./pdf/03_analyse_donnees/manuel/_book/manuel_add.pdf"> <i class="bi bi-book" role="img">
+</i> 
 <span class="menu-text">Manuel</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./enseignant.html"> <i class="bi bi-person-badge" role="img">
+</i> 
+<span class="menu-text">L’enseignant</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -129,10 +142,131 @@ ul.task-list li input[type="checkbox"] {
 </div>
       </div> <!-- /container-fluid -->
     </nav>
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Basculer la barre latérale" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./environnement.html">Les blocs</a></li><li class="breadcrumb-item"><a href="./cas.html">5 · Cas de l’ONS</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Basculer la barre latérale" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<header id="title-block-header" class="quarto-title-block default page-columns page-full">
+  <div class="quarto-title-banner page-columns page-full">
+    <div class="quarto-title column-body"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./environnement.html">Les blocs</a></li><li class="breadcrumb-item"><a href="./cas.html">5 · Cas de l’ONS</a></li></ol></nav>
+      <h1 class="title">Cas de l’ONS</h1>
+            <p class="subtitle lead">bloc 5 · des données réelles de l’Algérie</p>
+                  <div>
+        <div class="description">
+          Un Beamer de TP par méthode, les fiches des données, le kit de l’étudiant.
+        </div>
+      </div>
+                </div>
+  </div>
+    
+  
+  <div class="quarto-title-meta">
+
+      
+    
+      
+    </div>
+    
+  
+  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Accueil</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./programme.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Programme du semestre</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Les blocs</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Basculer la section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./environnement.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1 · Environnement</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./langages.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2 · Langages</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./mathematiques.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3 · Mathématiques</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./analyse_donnees.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4 · Le cours</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cas.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">5 · Cas de l’ONS</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Ressources</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Basculer la section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pdf/03_analyse_donnees/manuel/_book/manuel_add.pdf" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Manuel (PDF)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cas.html#kit" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Kit de l’étudiant</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./enseignant.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">L’enseignant</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" class="toc-active">
@@ -140,154 +274,137 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#les-beamer-de-tp" id="toc-les-beamer-de-tp" class="nav-link active" data-scroll-target="#les-beamer-de-tp">Les Beamer de TP</a></li>
-  <li><a href="#les-données" id="toc-les-données" class="nav-link" data-scroll-target="#les-données">Les données</a></li>
-  <li><a href="#les-fiches-des-cas" id="toc-les-fiches-des-cas" class="nav-link" data-scroll-target="#les-fiches-des-cas">Les fiches des cas</a></li>
+  <li><a href="#kit" id="toc-kit" class="nav-link" data-scroll-target="#kit">Le kit de l’étudiant</a></li>
+  <li><a href="#les-fiches-des-données" id="toc-les-fiches-des-données" class="nav-link" data-scroll-target="#les-fiches-des-données">Les fiches des données</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
-
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">Cas de l’ONS</h1>
-</div>
+<main class="content quarto-banner-title-block" id="quarto-document-content">
 
 
 
-<div class="quarto-title-meta">
-
-    
-  
-    
-  </div>
-  
-
-
-</header>
 
 
 <!-- Page écrite par outils/site.py : ne pas la modifier. -->
-<p>Un Beamer de TP par méthode, sur des données réelles de l’Office National des Statistiques : les 48 wilayas et les 1 541 communes d’Algérie. Chaque cas part d’une question économique, contrôle les données, applique la méthode en R, puis lit les résultats. Les fiches décrivent chaque fichier : source, variables, limites. Le kit de l’étudiant réunit les données et les fonctions du cours.</p>
+<p>Un Beamer de TP par méthode, sur des données réelles de l’Office National des Statistiques : les 48 wilayas et les 1 541 communes d’Algérie. Chaque cas part d’une question économique, contrôle les données, applique la méthode en R, puis lit les résultats. Les fiches décrivent chaque fichier : source, variables, limites.</p>
 <section id="les-beamer-de-tp" class="level2">
 <h2 class="anchored" data-anchor-id="les-beamer-de-tp">Les Beamer de TP</h2>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th style="text-align: left;">Support</th>
-<th style="text-align: left;">Fichiers</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;"><strong>L’ACP appliquée aux wilayas d’Algérie</strong><br>Six indicateurs d’équipement (2017), treize indicateurs du recensement (2008), vingt-huit indicateurs (2012).</td>
-<td style="text-align: left;"><a href="pdf/04_cas_algerie/beamer_cas_acp_clair.pdf">clair</a> · <a href="pdf/04_cas_algerie/beamer_cas_acp_sombre.pdf">sombre</a></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>L’AFC appliquée aux données de l’ONS</strong><br>Les communes changent de classe (1998-2008) ; situation des habitants ; niveau d’instruction ; hôtellerie 2010 et 2016.</td>
-<td style="text-align: left;"><a href="pdf/04_cas_algerie/beamer_cas_afc_clair.pdf">clair</a> · <a href="pdf/04_cas_algerie/beamer_cas_afc_sombre.pdf">sombre</a></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>L’ACM appliquée aux données de l’ONS</strong><br>Les 1 541 communes de 1998 à 2008 ; les wilayas en classes.</td>
-<td style="text-align: left;"><a href="pdf/04_cas_algerie/beamer_cas_acm_clair.pdf">clair</a> · <a href="pdf/04_cas_algerie/beamer_cas_acm_sombre.pdf">sombre</a></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>La classification appliquée aux données de l’ONS</strong><br>Une typologie des 48 wilayas ; l’hébergement touristique ; les communes, la statistique contre l’administration.</td>
-<td style="text-align: left;"><a href="pdf/04_cas_algerie/beamer_cas_classif_clair.pdf">clair</a> · <a href="pdf/04_cas_algerie/beamer_cas_classif_sombre.pdf">sombre</a></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>L’AFD appliquée aux données de l’ONS</strong><br>Les trois zones des wilayas ; les neuf EPT et le sur-apprentissage ; la classe des communes et le piège de la circularité.</td>
-<td style="text-align: left;"><a href="pdf/04_cas_algerie/beamer_cas_afd_clair.pdf">clair</a> · <a href="pdf/04_cas_algerie/beamer_cas_afd_sombre.pdf">sombre</a></td>
-</tr>
-</tbody>
-</table>
+<div class="catalogue">
+<div class="entete" aria-hidden="true"><span>Support</span><span>Genre</span><span>Formats</span></div>
+<div class="ligne ch2">
+<p><span class="support-titre">L'ACP appliquée aux wilayas d'Algérie</span><span class="support-desc">Six indicateurs d'équipement (2017), treize indicateurs du recensement (2008), vingt-huit indicateurs (2012).</span></p>
+<p><span class="genre">cas de l'ONS</span></p>
+<div class="formats"><a class="puce" href="pdf/04_cas_algerie/beamer_cas_acp_clair.pdf"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a class="puce" href="pdf/04_cas_algerie/beamer_cas_acp_sombre.pdf"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a></div>
+</div>
+<div class="ligne ch3">
+<p><span class="support-titre">L'AFC appliquée aux données de l'ONS</span><span class="support-desc">Les communes changent de classe (1998-2008) ; situation des habitants ; niveau d'instruction ; hôtellerie 2010 et 2016.</span></p>
+<p><span class="genre">cas de l'ONS</span></p>
+<div class="formats"><a class="puce" href="pdf/04_cas_algerie/beamer_cas_afc_clair.pdf"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a class="puce" href="pdf/04_cas_algerie/beamer_cas_afc_sombre.pdf"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a></div>
+</div>
+<div class="ligne ch4">
+<p><span class="support-titre">L'ACM appliquée aux données de l'ONS</span><span class="support-desc">Les 1 541 communes de 1998 à 2008 ; les wilayas en classes.</span></p>
+<p><span class="genre">cas de l'ONS</span></p>
+<div class="formats"><a class="puce" href="pdf/04_cas_algerie/beamer_cas_acm_clair.pdf"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a class="puce" href="pdf/04_cas_algerie/beamer_cas_acm_sombre.pdf"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a></div>
+</div>
+<div class="ligne ch5">
+<p><span class="support-titre">La classification appliquée aux données de l'ONS</span><span class="support-desc">Une typologie des 48 wilayas ; l'hébergement touristique ; les communes, la statistique contre l'administration.</span></p>
+<p><span class="genre">cas de l'ONS</span></p>
+<div class="formats"><a class="puce" href="pdf/04_cas_algerie/beamer_cas_classif_clair.pdf"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a class="puce" href="pdf/04_cas_algerie/beamer_cas_classif_sombre.pdf"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a></div>
+</div>
+<div class="ligne ch6">
+<p><span class="support-titre">L'AFD appliquée aux données de l'ONS</span><span class="support-desc">Les trois zones des wilayas ; les neuf EPT et le sur-apprentissage ; la classe des communes et le piège de la circularité.</span></p>
+<p><span class="genre">cas de l'ONS</span></p>
+<div class="formats"><a class="puce" href="pdf/04_cas_algerie/beamer_cas_afd_clair.pdf"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a class="puce" href="pdf/04_cas_algerie/beamer_cas_afd_sombre.pdf"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a></div>
+</div>
+</div>
 </section>
-<section id="les-données" class="level2">
-<h2 class="anchored" data-anchor-id="les-données">Les données</h2>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th style="text-align: left;">Support</th>
-<th style="text-align: left;">Fichiers</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;"><strong>Kit de l’étudiant</strong><br>Les fichiers CSV du module, leur dictionnaire et leur provenance, les fonctions du cours en R et en Python, les fiches des cas ; on y crée son projet RStudio.</td>
-<td style="text-align: left;"><a href="pdf/kit_add_l3ea.zip">kit (.zip)</a></td>
-</tr>
-</tbody>
-</table>
+<section id="kit" class="level2">
+<h2 class="anchored" data-anchor-id="kit">Le kit de l’étudiant</h2>
+<div class="catalogue">
+<div class="entete" aria-hidden="true"><span>Support</span><span>Genre</span><span>Formats</span></div>
+<div class="ligne">
+<p><span class="support-titre">Kit de l'étudiant</span><span class="support-desc">Les fichiers CSV du module, leur dictionnaire et leur provenance, les fonctions du cours en R et en Python, les fiches des cas, un mode d'emploi ; on y crée son projet RStudio.</span></p>
+<p><span class="genre">données</span></p>
+<div class="formats"><a class="puce" href="pdf/kit_add_l3ea.zip"><i class="bi bi-file-earmark-zip" aria-hidden="true"></i>kit (.zip)</a></div>
+</div>
+</div>
 </section>
-<section id="les-fiches-des-cas" class="level2">
-<h2 class="anchored" data-anchor-id="les-fiches-des-cas">Les fiches des cas</h2>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th style="text-align: left;">Support</th>
-<th style="text-align: left;">Fichiers</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;"><strong>Six indicateurs d’équipement des wilayas en 2017 : une première ACP</strong><br>Chapitre 2 — Analyse en composantes principales — Niveau 1 — Fichier : <code>acp_wilayas_2017_initiation.csv</code></td>
-<td style="text-align: left;"><a href="fiches/acp_wilayas_2017_initiation.html">fiche</a></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Les profils socio-économiques des wilayas algériennes au recensement de 2008</strong><br>Chapitre 2 — Analyse en composantes principales — Niveau 2 — Fichier : <code>acp_wilayas_2008.csv</code></td>
-<td style="text-align: left;"><a href="fiches/acp_wilayas_2008.html">fiche</a></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>L’équipement des wilayas algériennes en 2012 : 28 indicateurs, combien de dimensions ?</strong><br>Chapitre 2 — Analyse en composantes principales — Niveau 3 — Fichier : <code>acp_wilayas_2012.csv</code></td>
-<td style="text-align: left;"><a href="fiches/acp_wilayas_2012.html">fiche</a></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>La mobilité des communes entre classes d’urbanisation, 1998-2008</strong><br>Chapitre 3 — Analyse factorielle des correspondances — Niveau 1 — Fichier : <code>afc_transition_communes_1998_2008.csv</code></td>
-<td style="text-align: left;"><a href="fiches/afc_transition_communes_1998_2008.html">fiche</a></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>Situation individuelle de la population de 15 ans et plus : structures wilayales</strong><br>Chapitre 3 — Analyse factorielle des correspondances — Niveau 2 — Fichier : <code>afc_activite_wilaya_2008.csv</code></td>
-<td style="text-align: left;"><a href="fiches/afc_activite_wilaya_2008.html">fiche</a></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Structure de la fréquentation hôtelière par catégorie et par wilaya</strong><br>Chapitre 3 — Analyse factorielle des correspondances — Niveau 2 — Fichier : <code>afc_hotellerie_wilaya_2016.csv</code></td>
-<td style="text-align: left;"><a href="fiches/afc_hotellerie_wilaya_2016.html">fiche</a></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>Niveau d’instruction de la population de 6 ans et plus par wilaya</strong><br>Chapitre 3 — Analyse factorielle des correspondances — Niveau 2 — Fichier : <code>afc_instruction_wilaya_2008.csv</code></td>
-<td style="text-align: left;"><a href="fiches/afc_instruction_wilaya_2008.html">fiche</a></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Trajectoires d’urbanisation des 1 541 communes algériennes</strong><br>Chapitre 4 — Analyse des correspondances multiples — Niveau 3 — Fichier : <code>acm_communes_2008.csv</code></td>
-<td style="text-align: left;"><a href="fiches/acm_communes_2008.html">fiche</a></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>Une typologie touristique des wilayas à partir de la structure de l’hébergement</strong><br>Chapitre 5 — Classification — Niveau 1 — Fichier : <code>classif_tourisme_wilayas_2016.csv</code></td>
-<td style="text-align: left;"><a href="fiches/classif_tourisme_wilayas_2016.html">fiche</a></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Une typologie des wilayas algériennes</strong><br>Chapitre 5 — Classification ascendante hiérarchique et k-means — Niveau 2 — Fichier : <code>classif_wilayas_2008.csv</code></td>
-<td style="text-align: left;"><a href="fiches/classif_wilayas_2008.html">fiche</a></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>Classer les communes algériennes : la statistique contre l’administration</strong><br>Chapitre 5 — k-means et comparaison à une typologie officielle — Niveau 3 — Fichier : <code>classif_communes_1998_2008.csv</code></td>
-<td style="text-align: left;"><a href="fiches/classif_communes_1998_2008.html">fiche</a></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Les Espaces de Programmation Territoriale correspondent-ils à des profils distincts ?</strong><br>Chapitre 6 — Analyse factorielle discriminante — Niveau 2 — Fichier : <code>afd_wilayas_ept_2008.csv</code></td>
-<td style="text-align: left;"><a href="fiches/afd_wilayas_ept_2008.html">fiche</a></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>Retrouver la classification officielle des communes — et le piège de la circularité</strong><br>Chapitre 6 — Analyse factorielle discriminante — Niveau 3 — Fichier : <code>afd_communes_classification.csv</code></td>
-<td style="text-align: left;"><a href="fiches/afd_communes_classification.html">fiche</a></td>
-</tr>
-</tbody>
-</table>
+<section id="les-fiches-des-données" class="level2">
+<h2 class="anchored" data-anchor-id="les-fiches-des-données">Les fiches des données</h2>
+<div class="catalogue">
+<div class="entete" aria-hidden="true"><span>Support</span><span>Genre</span><span>Formats</span></div>
+<div class="ligne ch2">
+<p><span class="support-titre">Six indicateurs d'équipement des wilayas en 2017 : une première ACP</span><span class="support-desc">Chapitre 2 — Analyse en composantes principales —  Niveau 1  —  Fichier : acp_wilayas_2017_initiation.csv</span></p>
+<p><span class="genre">fiche de données</span></p>
+<div class="formats"><a class="puce" href="fiches/acp_wilayas_2017_initiation.html"><i class="bi bi-file-text" aria-hidden="true"></i>page</a></div>
+</div>
+<div class="ligne ch2">
+<p><span class="support-titre">Les profils socio-économiques des wilayas algériennes au recensement de 2008</span><span class="support-desc">Chapitre 2 — Analyse en composantes principales —  Niveau 2  —  Fichier : acp_wilayas_2008.csv</span></p>
+<p><span class="genre">fiche de données</span></p>
+<div class="formats"><a class="puce" href="fiches/acp_wilayas_2008.html"><i class="bi bi-file-text" aria-hidden="true"></i>page</a></div>
+</div>
+<div class="ligne ch2">
+<p><span class="support-titre">L'équipement des wilayas algériennes en 2012 : 28 indicateurs, combien de dimensions ?</span><span class="support-desc">Chapitre 2 — Analyse en composantes principales —  Niveau 3  —  Fichier : acp_wilayas_2012.csv</span></p>
+<p><span class="genre">fiche de données</span></p>
+<div class="formats"><a class="puce" href="fiches/acp_wilayas_2012.html"><i class="bi bi-file-text" aria-hidden="true"></i>page</a></div>
+</div>
+<div class="ligne ch3">
+<p><span class="support-titre">La mobilité des communes entre classes d'urbanisation, 1998-2008</span><span class="support-desc">Chapitre 3 — Analyse factorielle des correspondances —  Niveau 1  —  Fichier : afc_transition_communes_1998_2008.csv</span></p>
+<p><span class="genre">fiche de données</span></p>
+<div class="formats"><a class="puce" href="fiches/afc_transition_communes_1998_2008.html"><i class="bi bi-file-text" aria-hidden="true"></i>page</a></div>
+</div>
+<div class="ligne ch3">
+<p><span class="support-titre">Situation individuelle de la population de 15 ans et plus : structures wilayales</span><span class="support-desc">Chapitre 3 — Analyse factorielle des correspondances —  Niveau 2  —  Fichier : afc_activite_wilaya_2008.csv</span></p>
+<p><span class="genre">fiche de données</span></p>
+<div class="formats"><a class="puce" href="fiches/afc_activite_wilaya_2008.html"><i class="bi bi-file-text" aria-hidden="true"></i>page</a></div>
+</div>
+<div class="ligne ch3">
+<p><span class="support-titre">Structure de la fréquentation hôtelière par catégorie et par wilaya</span><span class="support-desc">Chapitre 3 — Analyse factorielle des correspondances —  Niveau 2  —  Fichier : afc_hotellerie_wilaya_2016.csv</span></p>
+<p><span class="genre">fiche de données</span></p>
+<div class="formats"><a class="puce" href="fiches/afc_hotellerie_wilaya_2016.html"><i class="bi bi-file-text" aria-hidden="true"></i>page</a></div>
+</div>
+<div class="ligne ch3">
+<p><span class="support-titre">Niveau d'instruction de la population de 6 ans et plus par wilaya</span><span class="support-desc">Chapitre 3 — Analyse factorielle des correspondances —  Niveau 2  —  Fichier : afc_instruction_wilaya_2008.csv</span></p>
+<p><span class="genre">fiche de données</span></p>
+<div class="formats"><a class="puce" href="fiches/afc_instruction_wilaya_2008.html"><i class="bi bi-file-text" aria-hidden="true"></i>page</a></div>
+</div>
+<div class="ligne ch4">
+<p><span class="support-titre">Trajectoires d'urbanisation des 1 541 communes algériennes</span><span class="support-desc">Chapitre 4 — Analyse des correspondances multiples —  Niveau 3  —  Fichier : acm_communes_2008.csv</span></p>
+<p><span class="genre">fiche de données</span></p>
+<div class="formats"><a class="puce" href="fiches/acm_communes_2008.html"><i class="bi bi-file-text" aria-hidden="true"></i>page</a></div>
+</div>
+<div class="ligne ch5">
+<p><span class="support-titre">Une typologie touristique des wilayas à partir de la structure de l'hébergement</span><span class="support-desc">Chapitre 5 — Classification —  Niveau 1  —  Fichier : classif_tourisme_wilayas_2016.csv</span></p>
+<p><span class="genre">fiche de données</span></p>
+<div class="formats"><a class="puce" href="fiches/classif_tourisme_wilayas_2016.html"><i class="bi bi-file-text" aria-hidden="true"></i>page</a></div>
+</div>
+<div class="ligne ch5">
+<p><span class="support-titre">Une typologie des wilayas algériennes</span><span class="support-desc">Chapitre 5 — Classification ascendante hiérarchique et k-means —  Niveau 2  —  Fichier : classif_wilayas_2008.csv</span></p>
+<p><span class="genre">fiche de données</span></p>
+<div class="formats"><a class="puce" href="fiches/classif_wilayas_2008.html"><i class="bi bi-file-text" aria-hidden="true"></i>page</a></div>
+</div>
+<div class="ligne ch5">
+<p><span class="support-titre">Classer les communes algériennes : la statistique contre l'administration</span><span class="support-desc">Chapitre 5 — k-means et comparaison à une typologie officielle —  Niveau 3  —  Fichier : classif_communes_1998_2008.csv</span></p>
+<p><span class="genre">fiche de données</span></p>
+<div class="formats"><a class="puce" href="fiches/classif_communes_1998_2008.html"><i class="bi bi-file-text" aria-hidden="true"></i>page</a></div>
+</div>
+<div class="ligne ch6">
+<p><span class="support-titre">Les Espaces de Programmation Territoriale correspondent-ils à des profils distincts ?</span><span class="support-desc">Chapitre 6 — Analyse factorielle discriminante —  Niveau 2  —  Fichier : afd_wilayas_ept_2008.csv</span></p>
+<p><span class="genre">fiche de données</span></p>
+<div class="formats"><a class="puce" href="fiches/afd_wilayas_ept_2008.html"><i class="bi bi-file-text" aria-hidden="true"></i>page</a></div>
+</div>
+<div class="ligne ch6">
+<p><span class="support-titre">Retrouver la classification officielle des communes — et le piège de la circularité</span><span class="support-desc">Chapitre 6 — Analyse factorielle discriminante —  Niveau 3  —  Fichier : afd_communes_classification.csv</span></p>
+<p><span class="genre">fiche de données</span></p>
+<div class="formats"><a class="puce" href="fiches/afd_communes_classification.html"><i class="bi bi-file-text" aria-hidden="true"></i>page</a></div>
+</div>
+</div>
 
 
 </section>
 
-</main> <!-- /main -->
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Retour au sommet</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
   const toggleBodyColorMode = (bsSheetEl) => {
@@ -522,7 +639,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
   }
     var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
     var mailtoRegex = new RegExp(/^mailto:/);
-      var filterRegex = new RegExp('/' + window.location.host + '/');
+      var filterRegex = new RegExp("https:\/\/kebhic\.github\.io\/l3-ea_add\/");
     var isInternal = (href) => {
         return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
     }
@@ -536,6 +653,11 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
         if (link.dataset.originalHref !== undefined) {
           link.href = link.dataset.originalHref;
         }
+          // target, if specified
+          link.setAttribute("target", "_blank");
+          if (link.getAttribute("rel") === null) {
+            link.setAttribute("rel", "noopener");
+          }
       }
     }
   function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
@@ -849,22 +971,43 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
   }
 });
 </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./analyse_donnees.html" class="pagination-link" aria-label="4 · Le cours">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">4 · Le cours</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./pdf/03_analyse_donnees/manuel/_book/manuel_add.pdf" class="pagination-link" aria-label="Manuel (PDF)">
+        <span class="nav-page-text">Manuel (PDF)</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
 </div> <!-- /content -->
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-      &nbsp;
-    </div>   
+<p>Analyse des données · L3 Économie des affaires<br>Année universitaire 2026-2027</p>
+</div>   
     <div class="nav-footer-center">
-<p>Hicham Kebieche — Université Abderrahmane Mira de Béjaïa, FSECSG — Année universitaire 2026-2027</p>
-</div>
-    <div class="nav-footer-right">
       &nbsp;
     </div>
+    <div class="nav-footer-right">
+<p>Hicham Kebieche · Université Abderrahmane Mira de Béjaïa, FSECSG</p>
+</div>
   </div>
 </footer>
+<script>
+// La barre du haut marque la page où l'on est (Quarto y marque l'entrée qui porte la colonne de gauche).
+document.querySelectorAll(".navbar .nav-link").forEach(function (a) {
+  a.classList.remove("active"); a.removeAttribute("aria-current");
+  var ici = location.pathname.replace(/index\.html$/, "");
+  if (a.pathname.replace(/index\.html$/, "") === ici) { a.classList.add("ici"); a.setAttribute("aria-current", "page"); }
+});
+</script>
 
 
 
 
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>
