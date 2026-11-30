@@ -509,7 +509,7 @@
     "href": "index.html#ouvrir-un-beamer",
     "title": "ADD · L3 EA",
     "section": "Ouvrir un Beamer",
-    "text": "Ouvrir un Beamer\nChaque Beamer existe de trois façons. Les notations, les données et les nombres sont les mêmes dans tous les supports.\n\nclairLe PDF pour une salle éclairée, ou pour l'imprimer.\nsombreLe PDF pour un écran dans une salle sombre.\naniméLa présentation animée, dans le navigateur : → étape suivante, ← étape précédente, F plein écran. 12 présentations, 8 en ligne en entier, les autres en aperçu.",
+    "text": "Ouvrir un Beamer\nChaque Beamer existe de trois façons. Les notations, les données et les nombres sont les mêmes dans tous les supports.\n\nclairLe PDF pour une salle éclairée, ou pour l'imprimer.\nsombreLe PDF pour un écran dans une salle sombre.\naniméLa présentation animée, dans le navigateur : → étape suivante, ← étape précédente, F plein écran. 12 présentations, toutes en ligne, en 1080p.",
     "crumbs": [
       "Programme",
       "Accueil"
@@ -707,7 +707,7 @@
     "href": "analyse_donnees.html#chapitre-3",
     "title": "Le cours",
     "section": "Chapitre 3 · L’analyse factorielle des correspondances",
-    "text": "Chapitre 3 · L’analyse factorielle des correspondances\nchapitre 3, AFCQuels liens entre les modalités de deux variables ? Profils, khi-deux, distance du khi-deux, formule de transition, plan factoriel.\n\nSupportGenreFormats\n\nBeamer du chapitre 3Séances C6, C7.\nBeamer\nclair sombre animé\n\n\nSérie 3 et fiche de TD 3Exercices 3.1 et 3.2 à la main, 3.3 sur machine ; corrigés dans la série.\nsérie · fiche\nsérie corrigée fiche\n\n\nL'AFC appliquée aux données de l'ONSLes communes changent de classe (1998-2008) ; situation des habitants ; niveau d'instruction ; hôtellerie 2010 et 2016.\ncas de l'ONS\nclair sombre\n\n\nEn R et en PythonChapitre 5 des polycopiés « pour l'analyse des données ».\npolycopié\nR Python\n\n\nTableaux de contingence, khi-deux et AFCLe supplément de calcul du chapitre.\nlivret\nlivret",
+    "text": "Chapitre 3 · L’analyse factorielle des correspondances\nchapitre 3, AFCQuels liens entre les modalités de deux variables ? Profils, khi-deux, distance du khi-deux, formule de transition, plan factoriel.\n\nSupportGenreFormats\n\nBeamer du chapitre 3Séances C6, C7.\nBeamer\nclair sombre animé\n\n\nSérie 3 et fiche de TD 3Exercices 3.1 et 3.2 à la main, 3.3 sur machine ; corrigés dans la série.\nsérie · fiche\nsérie corrigée fiche\n\n\nL'AFC appliquée aux données de l'ONSLes communes changent de classe (1998-2008) ; situation des habitants ; niveau d'instruction ; hôtellerie 2010 et 2016.\ncas de l'ONS\nclair sombre animé\n\n\nEn R et en PythonChapitre 5 des polycopiés « pour l'analyse des données ».\npolycopié\nR Python\n\n\nTableaux de contingence, khi-deux et AFCLe supplément de calcul du chapitre.\nlivret\nlivret",
     "crumbs": [
       "Programme",
       "Les blocs",
@@ -719,7 +719,7 @@
     "href": "analyse_donnees.html#chapitre-4",
     "title": "Le cours",
     "section": "Chapitre 4 · L’analyse des correspondances multiples",
-    "text": "Chapitre 4 · L’analyse des correspondances multiples\nchapitre 4, ACMQuels profils dans un questionnaire ? Tableau disjonctif, tableau de Burt, relation barycentrique, modalités rares.\n\nSupportGenreFormats\n\nBeamer du chapitre 4Séances C8, C9.\nBeamer\nclair sombre animé\n\n\nSérie 4 et fiche de TD 4Exercices 4.1 et 4.2 à la main, 4.3 sur machine ; corrigés dans la série.\nsérie · fiche\nsérie corrigée fiche\n\n\nL'ACM appliquée aux données de l'ONSLes 1 541 communes de 1998 à 2008 ; les wilayas en classes.\ncas de l'ONS\nclair sombre\n\n\nEn R et en PythonChapitre 6 des polycopiés « pour l'analyse des données ».\npolycopié\nR Python",
+    "text": "Chapitre 4 · L’analyse des correspondances multiples\nchapitre 4, ACMQuels profils dans un questionnaire ? Tableau disjonctif, tableau de Burt, relation barycentrique, modalités rares.\n\nSupportGenreFormats\n\nBeamer du chapitre 4Séances C8, C9.\nBeamer\nclair sombre animé\n\n\nSérie 4 et fiche de TD 4Exercices 4.1 et 4.2 à la main, 4.3 sur machine ; corrigés dans la série.\nsérie · fiche\nsérie corrigée fiche\n\n\nL'ACM appliquée aux données de l'ONSLes 1 541 communes de 1998 à 2008 ; les wilayas en classes.\ncas de l'ONS\nclair sombre animé\n\n\nEn R et en PythonChapitre 6 des polycopiés « pour l'analyse des données ».\npolycopié\nR Python",
     "crumbs": [
       "Programme",
       "Les blocs",
@@ -731,7 +731,7 @@
     "href": "analyse_donnees.html#chapitre-5",
     "title": "Le cours",
     "section": "Chapitre 5 · Les méthodes de classification",
-    "text": "Chapitre 5 · Les méthodes de classification\nchapitre 5, ClassificationComment former des groupes homogènes ? Distances, critère de Ward, dendrogramme, k-means, consolidation, description des classes.\n\nSupportGenreFormats\n\nBeamer du chapitre 5Séances C10, C11.\nBeamer\nclair sombre animé\n\n\nSérie 5 et fiche de TD 5Exercices 5.1 et 5.2 à la main, 5.3 sur machine ; corrigés dans la série.\nsérie · fiche\nsérie corrigée fiche\n\n\nLa classification appliquée aux données de l'ONSUne typologie des 48 wilayas ; l'hébergement touristique ; les communes, la statistique contre l'administration.\ncas de l'ONS\nclair sombre\n\n\nEn R et en PythonChapitre 7 des polycopiés « pour l'analyse des données ».\npolycopié\nR Python",
+    "text": "Chapitre 5 · Les méthodes de classification\nchapitre 5, ClassificationComment former des groupes homogènes ? Distances, critère de Ward, dendrogramme, k-means, consolidation, description des classes.\n\nSupportGenreFormats\n\nBeamer du chapitre 5Séances C10, C11.\nBeamer\nclair sombre animé\n\n\nSérie 5 et fiche de TD 5Exercices 5.1 et 5.2 à la main, 5.3 sur machine ; corrigés dans la série.\nsérie · fiche\nsérie corrigée fiche\n\n\nLa classification appliquée aux données de l'ONSUne typologie des 48 wilayas ; l'hébergement touristique ; les communes, la statistique contre l'administration.\ncas de l'ONS\nclair sombre animé\n\n\nEn R et en PythonChapitre 7 des polycopiés « pour l'analyse des données ».\npolycopié\nR Python",
     "crumbs": [
       "Programme",
       "Les blocs",
@@ -743,7 +743,7 @@
     "href": "analyse_donnees.html#chapitre-6",
     "title": "Le cours",
     "section": "Chapitre 6 · L’analyse factorielle discriminante",
-    "text": "Chapitre 6 · L’analyse factorielle discriminante\nchapitre 6, AFDComment séparer et prédire des groupes connus ? Covariances intra et inter, facteurs discriminants, Fisher, Mahalanobis, validation croisée.\n\nSupportGenreFormats\n\nBeamer du chapitre 6Séances C12, C13.\nBeamer\nclair sombre animé\n\n\nSérie 6 et fiche de TD 6Exercices 6.1 et 6.2 à la main, 6.3 sur machine ; corrigés dans la série.\nsérie · fiche\nsérie corrigée fiche\n\n\nL'AFD appliquée aux données de l'ONSLes trois zones des wilayas ; les neuf EPT et le sur-apprentissage ; la classe des communes et le piège de la circularité.\ncas de l'ONS\nclair sombre\n\n\nEn R et en PythonChapitre 8 des polycopiés « pour l'analyse des données ».\npolycopié\nR Python",
+    "text": "Chapitre 6 · L’analyse factorielle discriminante\nchapitre 6, AFDComment séparer et prédire des groupes connus ? Covariances intra et inter, facteurs discriminants, Fisher, Mahalanobis, validation croisée.\n\nSupportGenreFormats\n\nBeamer du chapitre 6Séances C12, C13.\nBeamer\nclair sombre animé\n\n\nSérie 6 et fiche de TD 6Exercices 6.1 et 6.2 à la main, 6.3 sur machine ; corrigés dans la série.\nsérie · fiche\nsérie corrigée fiche\n\n\nL'AFD appliquée aux données de l'ONSLes trois zones des wilayas ; les neuf EPT et le sur-apprentissage ; la classe des communes et le piège de la circularité.\ncas de l'ONS\nclair sombre animé\n\n\nEn R et en PythonChapitre 8 des polycopiés « pour l'analyse des données ».\npolycopié\nR Python",
     "crumbs": [
       "Programme",
       "Les blocs",
@@ -1208,7 +1208,7 @@
     "href": "cas.html#les-beamer-de-tp",
     "title": "Cas de l’ONS",
     "section": "Les Beamer de TP",
-    "text": "Les Beamer de TP\n\nSupportGenreFormats\n\nL'ACP appliquée aux wilayas d'AlgérieSix indicateurs d'équipement (2017), treize indicateurs du recensement (2008), vingt-huit indicateurs (2012).\ncas de l'ONS\nclair sombre animé\n\n\nL'AFC appliquée aux données de l'ONSLes communes changent de classe (1998-2008) ; situation des habitants ; niveau d'instruction ; hôtellerie 2010 et 2016.\ncas de l'ONS\nclair sombre\n\n\nL'ACM appliquée aux données de l'ONSLes 1 541 communes de 1998 à 2008 ; les wilayas en classes.\ncas de l'ONS\nclair sombre\n\n\nLa classification appliquée aux données de l'ONSUne typologie des 48 wilayas ; l'hébergement touristique ; les communes, la statistique contre l'administration.\ncas de l'ONS\nclair sombre\n\n\nL'AFD appliquée aux données de l'ONSLes trois zones des wilayas ; les neuf EPT et le sur-apprentissage ; la classe des communes et le piège de la circularité.\ncas de l'ONS\nclair sombre",
+    "text": "Les Beamer de TP\n\nSupportGenreFormats\n\nL'ACP appliquée aux wilayas d'AlgérieSix indicateurs d'équipement (2017), treize indicateurs du recensement (2008), vingt-huit indicateurs (2012).\ncas de l'ONS\nclair sombre animé\n\n\nL'AFC appliquée aux données de l'ONSLes communes changent de classe (1998-2008) ; situation des habitants ; niveau d'instruction ; hôtellerie 2010 et 2016.\ncas de l'ONS\nclair sombre animé\n\n\nL'ACM appliquée aux données de l'ONSLes 1 541 communes de 1998 à 2008 ; les wilayas en classes.\ncas de l'ONS\nclair sombre animé\n\n\nLa classification appliquée aux données de l'ONSUne typologie des 48 wilayas ; l'hébergement touristique ; les communes, la statistique contre l'administration.\ncas de l'ONS\nclair sombre animé\n\n\nL'AFD appliquée aux données de l'ONSLes trois zones des wilayas ; les neuf EPT et le sur-apprentissage ; la classe des communes et le piège de la circularité.\ncas de l'ONS\nclair sombre animé",
     "crumbs": [
       "Programme",
       "Les blocs",
