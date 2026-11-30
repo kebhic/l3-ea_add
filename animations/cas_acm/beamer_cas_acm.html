@@ -515,5 +515,264 @@
         }
       );
     </script>
+<!-- commandes_lecteur -->
+<style>
+  :root { --or: #F6E27A; --craie: #E9E7DF; --fond-barre: rgba(8, 12, 14, 0.78); --rose: #F28B9B; }
+  .reveal .controls { display: none !important; }
+  .reveal .progress { color: var(--or) !important; height: 4px; }
+  #lecteur-barre {
+    position: fixed; left: 50%; bottom: max(10px, env(safe-area-inset-bottom)); transform: translateX(-50%);
+    z-index: 50; display: flex; align-items: center; gap: 4px; padding: 6px 8px; border-radius: 14px;
+    background: var(--fond-barre); border: 1px solid rgba(246, 226, 122, 0.35);
+    -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+    font: 500 14px "Fira Sans", system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--craie);
+    transition: opacity 0.35s, transform 0.35s; max-width: calc(100vw - 16px);
+  }
+  #lecteur-barre.cache { opacity: 0; transform: translate(-50%, 14px); pointer-events: none; }
+  #lecteur-barre button, #lecteur-barre a {
+    min-width: 44px; height: 44px; border: 0; border-radius: 10px; background: transparent; color: var(--craie);
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px; cursor: pointer; padding: 0 8px;
+    font: inherit; text-decoration: none; -webkit-tap-highlight-color: transparent;
+  }
+  #lecteur-barre button:hover, #lecteur-barre a:hover { background: rgba(246, 226, 122, 0.14); color: var(--or); }
+  #lecteur-barre :focus-visible { outline: 2px solid var(--or); outline-offset: 1px; }
+  #lecteur-barre svg { width: 22px; height: 22px; flex: none; }
+  #lecteur-barre .principal { background: rgba(246, 226, 122, 0.16); color: var(--or); }
+  #lecteur-barre .sep { width: 1px; height: 26px; background: rgba(233, 231, 223, 0.2); margin: 0 3px; }
+  #lecteur-compteur { font-family: "Fira Mono", ui-monospace, monospace; font-size: 13px; padding: 0 8px;
+    white-space: nowrap; color: var(--craie); min-width: 6.5em; text-align: center; }
+  #lecteur-compteur b { color: var(--or); font-weight: 500; }
+  #lecteur-vitesse { font-family: "Fira Mono", ui-monospace, monospace; font-size: 13px; }
+  #lecteur-sommaire {
+    position: fixed; inset: 0; z-index: 60; display: none; background: rgba(5, 7, 10, 0.86);
+    -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px);
+  }
+  #lecteur-sommaire.ouvert { display: flex; justify-content: center; align-items: flex-start; }
+  #lecteur-sommaire .panneau {
+    margin: max(16px, env(safe-area-inset-top)) 12px 16px; width: min(640px, 100%); max-height: calc(100% - 32px);
+    display: flex; flex-direction: column; background: #10171a; border: 1px solid rgba(246, 226, 122, 0.3);
+    border-radius: 14px; color: var(--craie); font: 400 15px "Fira Sans", system-ui, sans-serif; overflow: hidden;
+  }
+  #lecteur-sommaire header { display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    padding: 12px 14px 10px 18px; border-bottom: 1px solid rgba(233, 231, 223, 0.12); }
+  #lecteur-sommaire header strong { color: var(--or); font-weight: 600; line-height: 1.25; }
+  #lecteur-sommaire header button { min-width: 44px; height: 44px; border: 0; border-radius: 10px;
+    background: rgba(233, 231, 223, 0.08); color: var(--craie); cursor: pointer; font-size: 22px; }
+  #lecteur-sommaire ol { list-style: none; margin: 0; padding: 6px; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+  #lecteur-sommaire li button {
+    width: 100%; display: flex; gap: 12px; align-items: baseline; text-align: left; padding: 10px 12px;
+    border: 0; border-radius: 9px; background: transparent; color: inherit; font: inherit; cursor: pointer; min-height: 44px;
+  }
+  #lecteur-sommaire li button:hover { background: rgba(246, 226, 122, 0.1); }
+  #lecteur-sommaire li button .n { font-family: "Fira Mono", ui-monospace, monospace; font-size: 13px;
+    color: rgba(233, 231, 223, 0.6); min-width: 2.2em; text-align: right; }
+  #lecteur-sommaire li.ici button { background: rgba(246, 226, 122, 0.16); color: var(--or); }
+  #lecteur-sommaire li.ici button .n { color: var(--or); }
+  #lecteur-aide {
+    position: fixed; inset: 0; z-index: 70; display: none; align-items: center; justify-content: center;
+    background: rgba(5, 7, 10, 0.7); font: 400 16px "Fira Sans", system-ui, sans-serif; color: var(--craie);
+  }
+  #lecteur-aide.ouvert { display: flex; }
+  #lecteur-aide .zones { position: absolute; inset: 0; display: grid; grid-template-columns: 35% 30% 35%; pointer-events: none; }
+  #lecteur-aide .zones div { display: flex; align-items: center; justify-content: center; text-align: center; padding: 10px;
+    border: 2px dashed rgba(246, 226, 122, 0.45); margin: 6px; border-radius: 14px; color: var(--or); font-weight: 600; }
+  #lecteur-aide .ok { position: relative; z-index: 2; margin-top: 46vh; min-height: 44px; padding: 0 22px; border-radius: 22px;
+    border: 0; background: var(--or); color: #0b1012; font: 600 16px "Fira Sans", system-ui, sans-serif; cursor: pointer; }
+  #lecteur-tourner {
+    position: fixed; left: 50%; top: max(14px, env(safe-area-inset-top)); transform: translateX(-50%); z-index: 45;
+    padding: 9px 14px; border-radius: 10px; background: rgba(16, 23, 26, 0.92); color: var(--craie);
+    border: 1px solid var(--or); font: 500 14px "Fira Sans", system-ui, sans-serif; text-align: center;
+    max-width: 92vw; transition: opacity 0.6s; pointer-events: none;
+  }
+  #lecteur-tourner[hidden] { display: none; }
+  #lecteur-barre [hidden], #lecteur-barre[hidden] { display: none !important; }
+  @media (max-height: 480px) {
+    #lecteur-barre { padding: 3px 5px; bottom: max(6px, env(safe-area-inset-bottom)); }
+    #lecteur-barre button, #lecteur-barre a { height: 38px; min-width: 38px; }
+    #lecteur-barre .etiquette { display: none; }
+    #lecteur-barre svg { width: 20px; height: 20px; }
+  }
+  @media (max-width: 560px) {
+    #lecteur-barre { gap: 0; padding: 4px; }
+    #lecteur-barre .etiquette, #lecteur-barre .large { display: none; }
+    #lecteur-compteur { min-width: 4.6em; padding: 0 4px; font-size: 12px; }
+    #lecteur-barre button, #lecteur-barre a { min-width: 40px; padding: 0 6px; }
+  }
+</style>
+
+<div id="lecteur-barre" role="toolbar" aria-label="Commandes de la présentation">
+  <a id="lecteur-site" href="#" title="Retour au site du module" aria-label="Retour au site du module" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg></a>
+  <button id="lecteur-btn-sommaire" type="button" title="Sommaire (M)" aria-label="Sommaire" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="3.5" cy="6" r="1"/><circle cx="3.5" cy="12" r="1"/><circle cx="3.5" cy="18" r="1"/></svg><span class="etiquette">Sommaire</span></button>
+  <span class="sep large" aria-hidden="true"></span>
+  <button id="lecteur-prec" type="button" title="Étape précédente (←)" aria-label="Étape précédente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button id="lecteur-rejouer" type="button" title="Rejouer l'étape (R)" aria-label="Rejouer l'étape"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></button>
+  <button id="lecteur-suiv" class="principal" type="button" title="Étape suivante (→ ou espace)" aria-label="Étape suivante"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  <span id="lecteur-compteur" aria-live="polite"></span>
+  <span class="sep large" aria-hidden="true"></span>
+  <button id="lecteur-vitesse" class="large" type="button" title="Vitesse des animations (V)" aria-label="Vitesse des animations">1×</button>
+  <button id="lecteur-plein" type="button" title="Plein écran (F)" aria-label="Plein écran"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+</div>
+<div id="lecteur-sommaire" role="dialog" aria-modal="true" aria-labelledby="lecteur-sommaire-titre">
+  <div class="panneau">
+    <header><strong id="lecteur-sommaire-titre">L&#x27;ACM appliquée aux données de l&#x27;ONS</strong>
+      <button type="button" id="lecteur-fermer" aria-label="Fermer le sommaire">×</button></header>
+    <ol id="lecteur-liste"></ol>
+  </div>
+</div>
+<div id="lecteur-aide" role="dialog" aria-modal="true" aria-label="Mode d'emploi">
+  <div class="zones" aria-hidden="true"><div>Toucher ici :<br>étape précédente</div><div>Au milieu :<br>les commandes</div><div>Toucher ici :<br>étape suivante</div></div>
+  <button type="button" class="ok">Compris</button>
+</div>
+<div id="lecteur-tourner" hidden>Tournez le téléphone pour agrandir les diapositives.</div>
+
+<script>
+(function () {
+  var SOMMAIRE = [[1, "Page de titre", 0], [2, "Plan de la séance", 1], [3, "La démarche en huit étapes", 7], [4, "Deux fichiers de l'ONS", 8], [5, "Préparer R", 13], [6, "Les données et la question", 20], [7, "Étape 0 : regarder les effectifs", 24], [8, "Étape 1 : le tableau disjonctif", 29], [9, "Étape 2 : la modalité rare fait un axe", 34], [10, "Étape 2 bis : regrouper E.U avec P.U", 42], [11, "Étape 3 : les valeurs propres", 48], [12, "Étape 4 : quelles variables font les axes ?", 55], [13, "Étape 5 : les modalités", 60], [14, "Le plan des modalités : une arche", 63], [15, "Pourquoi une arche ?", 67], [16, "Étape 6 : les trajectoires", 70], [17, "Étape 7 : les régions et les taux", 76], [18, "Combien de communes changent de classe ?", 82], [19, "Bilan du cas 1", 86], [20, "Les données et la question", 90], [21, "Étape 1 : découper en terciles", 94], [22, "Étapes 2-3 : valeurs propres et variables", 102], [23, "Le plan des modalités et des zones", 109], [24, "Les wilayas aux deux bouts", 113], [25, "ACM ou ACP ?", 117], [26, "Bilan du cas 2", 120], [27, "Six leçons des données réelles", 123], [28, "Contrôle avec FactoMineR", 125], [29, "Les documents du module", 130], [30, "Travail personnel", 134]];
+  var $ = function (id) { return document.getElementById(id); };
+  var barre = $('lecteur-barre'), sommaire = $('lecteur-sommaire'), liste = $('lecteur-liste'), aide = $('lecteur-aide');
+  var tactile = window.matchMedia('(hover: none)').matches;
+
+  // L'adresse garde l'étape : on revient au même endroit après un rechargement.
+  Reveal.configure({ hash: true, respondToHashChanges: true, controls: false, history: false });
+
+  // Retour au site du module, quand la page y est publiée (…/animations/<projet>/<page>.html).
+  if (/\/animations\/[^\/]+\/[^\/]+\.html$/.test(location.pathname)) {
+    $('lecteur-site').href = '../../index.html'; $('lecteur-site').hidden = false;
+  }
+
+  // ---- le sommaire : une ligne par diapositive du Beamer
+  SOMMAIRE.forEach(function (d, k) {
+    var li = document.createElement('li'), b = document.createElement('button');
+    b.type = 'button';
+    b.innerHTML = '<span class="n"></span><span class="t"></span>';
+    b.querySelector('.n').textContent = d[0];
+    b.querySelector('.t').textContent = d[1];
+    b.addEventListener('click', function () { fermerSommaire(); Reveal.slide(d[2]); });
+    li.appendChild(b); liste.appendChild(li);
+  });
+  function diapoCourante(i) {
+    var k = 0;
+    for (var j = 0; j < SOMMAIRE.length; j++) { if (SOMMAIRE[j][2] <= i) k = j; }
+    return k;
+  }
+  function ouvrirSommaire() {
+    var k = diapoCourante(Reveal.getIndices().h);
+    Array.prototype.forEach.call(liste.children, function (li, j) { li.classList.toggle('ici', j === k); });
+    sommaire.classList.add('ouvert');
+    var ici = liste.children[k];
+    if (ici) { ici.scrollIntoView({ block: 'center' }); ici.querySelector('button').focus({ preventScroll: true }); }
+  }
+  function fermerSommaire() { sommaire.classList.remove('ouvert'); }
+  $('lecteur-btn-sommaire').addEventListener('click', ouvrirSommaire);
+  $('lecteur-fermer').addEventListener('click', fermerSommaire);
+  sommaire.addEventListener('click', function (e) { if (e.target === sommaire) fermerSommaire(); });
+
+  // ---- le compteur : diapositive du Beamer, puis étape dans la diapositive
+  function compter() {
+    var i = Reveal.getIndices().h, n = Reveal.getTotalSlides();
+    if (!SOMMAIRE.length) { $('lecteur-compteur').textContent = (i + 1) + ' / ' + n; return; }
+    var k = diapoCourante(i), debut = SOMMAIRE[k][2];
+    var fin = k + 1 < SOMMAIRE.length ? SOMMAIRE[k + 1][2] : n;
+    $('lecteur-compteur').innerHTML = '<b>' + SOMMAIRE[k][0] + '</b> · ' + (i - debut + 1) + '/' + (fin - debut);
+    $('lecteur-compteur').title = 'Diapositive ' + SOMMAIRE[k][0] + ', étape ' + (i - debut + 1) + ' sur ' + (fin - debut)
+      + ' (' + (i + 1) + ' / ' + n + ' en tout)';
+  }
+
+  // ---- navigation, rejouer, vitesse
+  function videoCourante() {
+    var bg = Reveal.getSlideBackground(Reveal.getIndices().h);
+    return bg ? bg.querySelector('video') : null;
+  }
+  function rejouer() { var v = videoCourante(); if (v) { v.currentTime = 0; v.play().catch(function () {}); } }
+  var vitesses = [1, 1.5, 0.75], iv = 0;
+  function appliquerVitesse() {
+    document.querySelectorAll('.reveal .backgrounds video').forEach(function (v) { v.playbackRate = vitesses[iv]; });
+  }
+  function changerVitesse() {
+    iv = (iv + 1) % vitesses.length;
+    $('lecteur-vitesse').textContent = String(vitesses[iv]).replace('.', ',') + '×';
+    appliquerVitesse();
+  }
+  $('lecteur-prec').addEventListener('click', function () { Reveal.prev(); });
+  $('lecteur-suiv').addEventListener('click', function () { Reveal.next(); });
+  $('lecteur-rejouer').addEventListener('click', rejouer);
+  $('lecteur-vitesse').addEventListener('click', changerVitesse);
+
+  // ---- plein écran (et paysage sur un téléphone quand le navigateur le permet)
+  var racine = document.documentElement, demande = racine.requestFullscreen || racine.webkitRequestFullscreen;
+  if (!demande) { $('lecteur-plein').hidden = true; }
+  function pleinEcran() {
+    if (document.fullscreenElement || document.webkitFullscreenElement) {
+      (document.exitFullscreen || document.webkitExitFullscreen).call(document); return;
+    }
+    var p = demande && demande.call(racine);
+    if (p && p.then && screen.orientation && screen.orientation.lock) {
+      p.then(function () { screen.orientation.lock('landscape').catch(function () {}); }).catch(function () {});
+    }
+  }
+  $('lecteur-plein').addEventListener('click', pleinEcran);
+
+  // ---- la barre se cache seule, et revient au moindre geste
+  var minuterie;
+  function montrer() {
+    barre.classList.remove('cache'); clearTimeout(minuterie);
+    minuterie = setTimeout(function () { if (!barre.matches(':hover') && !barre.contains(document.activeElement)) barre.classList.add('cache'); }, 3500);
+  }
+  // (sur un écran tactile, c'est le toucher au milieu qui montre ou cache la barre)
+  ['mousemove', 'keydown'].forEach(function (t) { document.addEventListener(t, function () { if (!tactile) montrer(); }, { passive: true }); });
+  barre.addEventListener('click', montrer);
+
+  // ---- toucher : à droite, suivant ; à gauche, précédent ; au milieu, les commandes
+  document.querySelector('.reveal').addEventListener('click', function (e) {
+    if (e.target.closest('button, a, .progress')) return;
+    var x = e.clientX / window.innerWidth;
+    if (x > 0.65) { Reveal.next(); if (!tactile) montrer(); }
+    else if (x < 0.35) { Reveal.prev(); if (!tactile) montrer(); }
+    else if (barre.classList.contains('cache')) montrer(); else { clearTimeout(minuterie); barre.classList.add('cache'); }
+  });
+
+  // ---- clavier : M sommaire, R rejouer, V vitesse, F plein écran, Échap ferme le sommaire
+  Reveal.addKeyBinding({ keyCode: 77, key: 'M', description: 'Sommaire' }, function () {
+    sommaire.classList.contains('ouvert') ? fermerSommaire() : ouvrirSommaire(); });
+  Reveal.addKeyBinding({ keyCode: 82, key: 'R', description: "Rejouer l'étape" }, rejouer);
+  Reveal.addKeyBinding({ keyCode: 86, key: 'V', description: 'Vitesse des animations' }, changerVitesse);
+  Reveal.addKeyBinding({ keyCode: 70, key: 'F', description: 'Plein écran' }, pleinEcran);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { fermerSommaire(); aide.classList.remove('ouvert'); } });
+
+  // ---- l'écran reste allumé pendant la présentation
+  var verrou = null;
+  function garderAllume() {
+    if ('wakeLock' in navigator && document.visibilityState === 'visible' && !verrou) {
+      navigator.wakeLock.request('screen').then(function (v) { verrou = v; v.addEventListener('release', function () { verrou = null; }); })
+        .catch(function () {});
+    }
+  }
+  document.addEventListener('visibilitychange', garderAllume);
+  document.addEventListener('click', garderAllume);
+
+  // ---- mode d'emploi au premier passage sur un écran tactile ; rappel de tourner le téléphone
+  var vu = false;
+  try { vu = localStorage.getItem('lecteur-aide-vue') === '1'; } catch (e) {}
+  if (tactile && !vu) { aide.classList.add('ouvert'); }
+  aide.querySelector('.ok').addEventListener('click', function () {
+    aide.classList.remove('ouvert'); try { localStorage.setItem('lecteur-aide-vue', '1'); } catch (e) {}
+  });
+  var rappel = $('lecteur-tourner');
+  function verifierSens() {
+    var portrait = window.matchMedia('(orientation: portrait)').matches;
+    if (portrait && tactile) {
+      rappel.hidden = false; rappel.style.opacity = 1; clearTimeout(verifierSens.t);
+      verifierSens.t = setTimeout(function () { rappel.style.opacity = 0; setTimeout(function () { rappel.hidden = true; }, 700); }, 5000);
+    } else { rappel.hidden = true; }
+  }
+  window.addEventListener('orientationchange', function () { setTimeout(verifierSens, 300); });
+
+  Reveal.on('slidechanged', function () { compter(); appliquerVitesse(); });
+  Reveal.on('ready', function () { compter(); appliquerVitesse(); });
+  if (Reveal.isReady()) { compter(); }
+  verifierSens(); montrer();
+})();
+</script>
+<!-- /commandes_lecteur -->
 </body>
 </html>
