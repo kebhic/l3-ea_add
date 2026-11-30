@@ -1,0 +1,975 @@
+[
+  {
+    "objectID": "environnement.html",
+    "href": "environnement.html",
+    "title": "Environnement",
+    "section": "",
+    "text": "Le guide RStudio prépare R, le logiciel de tout le semestre : installation, projets et scripts, Python dans RStudio, puis Markdown et Quarto (un rapport PDF, une présentation Beamer). Pour qui veut aussi travailler en Python, deux autres guides mènent au même résultat : Visual Studio Code avec un environnement .venv, ou Spyder avec conda. Chaque guide existe en manuel détaillé et en Beamer."
+  },
+  {
+    "objectID": "environnement.html#les-guides",
+    "href": "environnement.html#les-guides",
+    "title": "Environnement",
+    "section": "Les guides",
+    "text": "Les guides\n\n\n\nSupport\nFichiers\n\n\n\n\nPréparer l’environnement R avec RStudioInstaller R et RStudio, projets et scripts, Python dans RStudio, puis Markdown et Quarto : un rapport PDF et une présentation Beamer.\nmanuel · clair · sombre · projet modèle (.zip)\n\n\nPréparer Visual Studio Code pour PythonInstallation, environnement virtuel, première utilisation.\nmanuel · clair · sombre\n\n\nPréparer l’environnement Python avec SpyderMiniforge, l’environnement conda du cours, Spyder.\nmanuel · clair · sombre"
+  },
+  {
+    "objectID": "langages.html",
+    "href": "langages.html",
+    "title": "Langages",
+    "section": "",
+    "text": "R partout, Python en appui. Les deux polycopiés « pour l’analyse des données » refont les six méthodes du module, à la main puis avec les packages de référence, avec les mêmes données et les mêmes nombres que le manuel. Les cours de R et de Python « à partir de zéro », en huit chapitres miroirs, servent à la remise à niveau, en autonomie."
+  },
+  {
+    "objectID": "langages.html#pour-lanalyse-des-données",
+    "href": "langages.html#pour-lanalyse-des-données",
+    "title": "Langages",
+    "section": "Pour l’analyse des données",
+    "text": "Pour l’analyse des données\n\n\n\nSupport\nFichiers\n\n\n\n\nR pour l’analyse des donnéesOnze chapitres : le projet, les données, le calcul matriciel, les six méthodes, une étude complète des 48 wilayas, un rapport Quarto ; quatorze exercices corrigés.\npolycopié\n\n\nPython pour l’analyse des donnéesLe même polycopié, en Python (numpy, pandas, scipy, scikit-learn).\npolycopié"
+  },
+  {
+    "objectID": "langages.html#r-à-partir-de-zéro",
+    "href": "langages.html#r-à-partir-de-zéro",
+    "title": "Langages",
+    "section": "R à partir de zéro",
+    "text": "R à partir de zéro\n\n\n\nSupport\nFichiers\n\n\n\n\nPolycopié du cours de RLes huit chapitres, les exercices et leurs corrigés.\npolycopié\n\n\nChapitre 1 — Installer R et choisir un IDE\nclair · sombre\n\n\nChapitre 2 — Premiers pas : calculer, nommer, afficher\nclair · sombre\n\n\nChapitre 3 — Vecteurs, listes, boucles et fonctions\nclair · sombre\n\n\nChapitre 4 — Le calcul matriciel : vecteurs et matrices\nclair · sombre\n\n\nChapitre 5 — data.frame : tableaux et séries temporelles\nclair · sombre\n\n\nChapitre 6 — Les graphiques : tracer et enregistrer\nclair · sombre\n\n\nChapitre 7 — lm et arima : la régression et l’AR(1)\nclair · sombre\n\n\nChapitre 8 — Vers l’apprentissage automatique et le deep learning\nclair · sombre"
+  },
+  {
+    "objectID": "langages.html#python-à-partir-de-zéro",
+    "href": "langages.html#python-à-partir-de-zéro",
+    "title": "Langages",
+    "section": "Python à partir de zéro",
+    "text": "Python à partir de zéro\n\n\n\nSupport\nFichiers\n\n\n\n\nPython à partir de zéro : TP de 2 heuresInstallation, premiers pas, bibliothèques.\nclair · sombre\n\n\nPolycopié du cours de PythonLes huit chapitres, les exercices et leurs corrigés.\npolycopié\n\n\nChapitre 1 — Installer Python et choisir un IDE\nclair · sombre\n\n\nChapitre 2 — Premiers pas : calculer, nommer, afficher\nclair · sombre\n\n\nChapitre 3 — Listes, dictionnaires, boucles et fonctions\nclair · sombre\n\n\nChapitre 4 — NumPy : vecteurs et matrices\nclair · sombre\n\n\nChapitre 5 — pandas : tableaux et séries temporelles\nclair · sombre\n\n\nChapitre 6 — matplotlib : tracer et enregistrer\nclair · sombre\n\n\nChapitre 7 — statsmodels : la régression et l’AR(1)\nclair · sombre\n\n\nChapitre 8 — Vers le deep learning : scikit-learn et PyTorch\nclair · sombre"
+  },
+  {
+    "objectID": "fiches/afc_instruction_wilaya_2008.html",
+    "href": "fiches/afc_instruction_wilaya_2008.html",
+    "title": "Niveau d’instruction de la population de 6 ans et plus par wilaya",
+    "section": "",
+    "text": "Chapitre 3 — Analyse factorielle des correspondances | Niveau 2 | Fichier : afc_instruction_wilaya_2008.csv"
+  },
+  {
+    "objectID": "fiches/afc_instruction_wilaya_2008.html#question-économique-ou-sociale",
+    "href": "fiches/afc_instruction_wilaya_2008.html#question-économique-ou-sociale",
+    "title": "Niveau d’instruction de la population de 6 ans et plus par wilaya",
+    "section": "1. Question économique ou sociale",
+    "text": "1. Question économique ou sociale\nLe capital scolaire accumulé diffère profondément entre les wilayas algériennes. Quelles wilayas partagent la même structure de niveaux d’instruction, et cette structure recoupe-t-elle la géographie du pays ?"
+  },
+  {
+    "objectID": "fiches/afc_instruction_wilaya_2008.html#source",
+    "href": "fiches/afc_instruction_wilaya_2008.html#source",
+    "title": "Niveau d’instruction de la population de 6 ans et plus par wilaya",
+    "section": "2. Source",
+    "text": "2. Source\nOffice National des Statistiques (ONS), Annuaire Statistique de l’Algérie, édition n° 35, chapitre III (Démographie) et chapitre IV (Habitat), résultats du Recensement Général de la Population et de l’Habitat (RGPH) 2008. Tableau 24 du chapitre III, publié en structure relative (%). Les effectifs ont été reconstitués : voir les points d’attention."
+  },
+  {
+    "objectID": "fiches/afc_instruction_wilaya_2008.html#description-des-données",
+    "href": "fiches/afc_instruction_wilaya_2008.html#description-des-données",
+    "title": "Niveau d’instruction de la population de 6 ans et plus par wilaya",
+    "section": "3. Description des données",
+    "text": "3. Description des données\n\nUnité statistique : le croisement wilaya × niveau d’instruction\nDimensions du fichier : 48 lignes × 9 colonnes\nPériode de référence : 2008 (recensement)\nCouverture : 48 wilayas × 7 modalités, 30 041 403 personnes de 6 ans et plus ; tableau complet"
+  },
+  {
+    "objectID": "fiches/afc_instruction_wilaya_2008.html#variables",
+    "href": "fiches/afc_instruction_wilaya_2008.html#variables",
+    "title": "Niveau d’instruction de la population de 6 ans et plus par wilaya",
+    "section": "4. Variables",
+    "text": "4. Variables\n\n\n\n\n\n\n\n\n\nvariable\ntype\ndescription\nunité / modalités\n\n\n\n\nwilaya_code\nidentifiant\ncode officiel de la wilaya (01 à 48)\n—\n\n\nwilaya\nidentifiant\nnom de la wilaya\n—\n\n\nsans_instruction\neffectif\npopulation de 6 ans et plus sans instruction\npersonnes\n\n\nalphabetise\neffectif\npopulation sachant lire et écrire sans scolarité formelle\npersonnes\n\n\nprimaire\neffectif\nniveau primaire\npersonnes\n\n\nmoyen\neffectif\nniveau moyen\npersonnes\n\n\nsecondaire\neffectif\nniveau secondaire\npersonnes\n\n\nsuperieur\neffectif\nniveau supérieur\npersonnes\n\n\nnon_declare\neffectif\nniveau d’instruction non déclaré\npersonnes"
+  },
+  {
+    "objectID": "fiches/afc_instruction_wilaya_2008.html#préparation-demandée-à-létudiant",
+    "href": "fiches/afc_instruction_wilaya_2008.html#préparation-demandée-à-létudiant",
+    "title": "Niveau d’instruction de la population de 6 ans et plus par wilaya",
+    "section": "5. Préparation demandée à l’étudiant",
+    "text": "5. Préparation demandée à l’étudiant\n\nLire attentivement la note de reconstitution des effectifs ci-dessous avant toute analyse.\nCalculer les profils-lignes et vérifier qu’ils reproduisent les pourcentages publiés.\nTester l’indépendance et calculer l’inertie totale.\nExaminer la modalité « alphabétisé » : effectif faible, définition particulière (savoir lire et écrire sans scolarité formelle). Quelle place lui donner ?"
+  },
+  {
+    "objectID": "fiches/afc_instruction_wilaya_2008.html#méthode",
+    "href": "fiches/afc_instruction_wilaya_2008.html#méthode",
+    "title": "Niveau d’instruction de la population de 6 ans et plus par wilaya",
+    "section": "6. Méthode",
+    "text": "6. Méthode\nAFC sur le tableau 48 × 7 des effectifs reconstitués. Les modalités sont ordonnées (de « sans instruction » à « supérieur ») : on s’attend à un effet Guttman, c’est-à-dire à un premier axe traduisant le niveau et un second axe en parabole. C’est l’intérêt principal de ce cas."
+  },
+  {
+    "objectID": "fiches/afc_instruction_wilaya_2008.html#questions-à-traiter",
+    "href": "fiches/afc_instruction_wilaya_2008.html#questions-à-traiter",
+    "title": "Niveau d’instruction de la population de 6 ans et plus par wilaya",
+    "section": "7. Questions à traiter",
+    "text": "7. Questions à traiter\n\nLe premier plan factoriel présente-t-il une forme parabolique ? Comment nomme-t-on ce phénomène et que traduit-il lorsque les modalités sont ordonnées ?\nInterpréter le premier axe. Peut-on le lire comme un axe de niveau d’instruction ?\nQue représente alors le deuxième axe ? Apporte-t-il une information autonome ?\nComparer le classement des wilayas sur le premier axe avec le taux d’alphabétisation publié (disponible dans le fichier du cas ACP-1). Les deux ordres coïncident-ils ?\nQuelles wilayas s’écartent le plus de la structure nationale moyenne ?"
+  },
+  {
+    "objectID": "fiches/afc_instruction_wilaya_2008.html#points-dattention",
+    "href": "fiches/afc_instruction_wilaya_2008.html#points-dattention",
+    "title": "Niveau d’instruction de la population de 6 ans et plus par wilaya",
+    "section": "8. Points d’attention",
+    "text": "8. Points d’attention\n\nReconstitution des effectifs. La source publie des pourcentages, non des effectifs. Une AFC sur des pourcentages fausserait les masses, car elle donnerait le même poids à Alger et à Tindouf. Les effectifs ont donc été reconstitués en multipliant chaque pourcentage par la population de 6 ans et plus de la wilaya, elle-même obtenue comme la somme de deux effectifs publiés : la population de 6-14 ans (tableau 28) et la population de 15 ans et plus (tableau 23). Les deux tranches sont contiguës et disjointes. Les lignes ont ensuite été ajustées pour que leur somme égale exactement la population de 6 ans et plus, l’écart d’arrondi n’excédant jamais 2 personnes.\nCette reconstitution est une opération documentée, pas une donnée publiée : elle doit être mentionnée dans tout compte rendu utilisant ce fichier.\nLes modalités étant ordonnées, ne concluez pas trop vite à la présence de deux dimensions distinctes : la parabole est une signature géométrique de l’ordre, pas un second phénomène.\n\n\nContrôles effectués à la construction du fichier : le total national reconstitué (30 041 403) est exactement égal à la somme des deux effectifs publiés ; la population de 0-5 ans qui s’en déduit représente 11.9 % de la population totale, ordre de grandeur cohérent avec la structure par âge de l’Algérie en 2008"
+  },
+  {
+    "objectID": "fiches/acp_wilayas_2012.html",
+    "href": "fiches/acp_wilayas_2012.html",
+    "title": "L’équipement des wilayas algériennes en 2012 : 28 indicateurs, combien de dimensions ?",
+    "section": "",
+    "text": "Chapitre 2 — Analyse en composantes principales | Niveau 3 | Fichier : acp_wilayas_2012.csv"
+  },
+  {
+    "objectID": "fiches/acp_wilayas_2012.html#question-économique-ou-sociale",
+    "href": "fiches/acp_wilayas_2012.html#question-économique-ou-sociale",
+    "title": "L’équipement des wilayas algériennes en 2012 : 28 indicateurs, combien de dimensions ?",
+    "section": "1. Question économique ou sociale",
+    "text": "1. Question économique ou sociale\n2012 est l’année pour laquelle l’annuaire statistique publie le plus grand nombre d’indicateurs comparables par wilaya : santé, éducation, habitat, transport, poste, tourisme, agriculture, crédit. Un grand nombre de variables n’est pas un avantage en soi. Combien de dimensions indépendantes ces 28 indicateurs contiennent-ils réellement, et lesquels apportent-ils une information que les autres n’apportent pas ?"
+  },
+  {
+    "objectID": "fiches/acp_wilayas_2012.html#source",
+    "href": "fiches/acp_wilayas_2012.html#source",
+    "title": "L’équipement des wilayas algériennes en 2012 : 28 indicateurs, combien de dimensions ?",
+    "section": "2. Source",
+    "text": "2. Source\nOffice National des Statistiques (ONS), Annuaire Statistique de l’Algérie, éditions n° 31 et n° 35 ; indicateurs construits à partir des tableaux régionaux des chapitres III, IV, VI, VII, XII, XIV, XV, XVI et XXII."
+  },
+  {
+    "objectID": "fiches/acp_wilayas_2012.html#description-des-données",
+    "href": "fiches/acp_wilayas_2012.html#description-des-données",
+    "title": "L’équipement des wilayas algériennes en 2012 : 28 indicateurs, combien de dimensions ?",
+    "section": "3. Description des données",
+    "text": "3. Description des données\n\nUnité statistique : la wilaya (48 wilayas)\nDimensions du fichier : 48 lignes × 30 colonnes\nPériode de référence : 2012\nCouverture : les 48 wilayas pour les 28 indicateurs retenus, aucune donnée manquante"
+  },
+  {
+    "objectID": "fiches/acp_wilayas_2012.html#variables",
+    "href": "fiches/acp_wilayas_2012.html#variables",
+    "title": "L’équipement des wilayas algériennes en 2012 : 28 indicateurs, combien de dimensions ?",
+    "section": "4. Variables",
+    "text": "4. Variables\n\n\n\n\n\n\n\n\n\nvariable\ntype\ndescription\nunité / modalités\n\n\n\n\nwilaya_code\nidentifiant\ncode officiel de la wilaya (01 à 48)\n—\n\n\nwilaya\nidentifiant\nnom de la wilaya\n—\n\n\naverage_length_of_stay\nquantitative\naverage length of stay\n—\n\n\ncredit_housing_per_capita_pop2008\nquantitative\ncredit housing per capita pop2008\n—\n\n\ncrude_birth_rate_pop2008\nquantitative\ncrude birth rate pop2008\n—\n\n\ncrude_death_rate_pop2008\nquantitative\ncrude death rate pop2008\n—\n\n\ndentists_dsp_per_10000_pop2008\nquantitative\ndentists dsp per 10000 pop2008\n—\n\n\nfemale_share_teachers_primary\nquantitative\nfemale share teachers primary\n—\n\n\nhotel_nights_per_1000_pop2008\nquantitative\nhotel nights per 1000 pop2008\n—\n\n\nhousing_delivered_per_1000_pop2008\nquantitative\nhousing delivered per 1000 pop2008\n—\n\n\nhousing_rural_share_delivered\nquantitative\nhousing rural share delivered\n—\n\n\ninfant_mortality_rate\nquantitative\ninfant mortality rate\n—\n\n\nirrigation_rate\nquantitative\nirrigation rate\n—\n\n\nmarriage_rate_pop2008\nquantitative\nmarriage rate pop2008\n—\n\n\nnatural_increase_rate_pop2008\nquantitative\nnatural increase rate pop2008\n—\n\n\npharmacists_dsp_per_10000_pop2008\nquantitative\npharmacists dsp per 10000 pop2008\n—\n\n\nphysicians_dsp_per_10000_pop2008\nquantitative\nphysicians dsp per 10000 pop2008\n—\n\n\nphysicians_private_per_10000_pop2008\nquantitative\nphysicians private per 10000 pop2008\n—\n\n\npost_offices_per_10000_pop2008\nquantitative\npost offices per 10000 pop2008\n—\n\n\nprimary_schools_per_10000_pop2008\nquantitative\nprimary schools per 10000 pop2008\n—\n\n\npupil_teacher_ratio_primary\nquantitative\npupil teacher ratio primary\n—\n\n\npupils_per_primary_school\nquantitative\npupils per primary school\n—\n\n\nroad_density_km_per_100km2\nquantitative\nroad density km per 100km2\n—\n\n\nroad_km_per_1000_pop2008\nquantitative\nroad km per 1000 pop2008\n—\n\n\nroad_paved_share\nquantitative\nroad paved share\n—\n\n\nsau_ha_per_inhabitant_pop2008\nquantitative\nsau ha per inhabitant pop2008\n—\n\n\nsau_share_of_area\nquantitative\nsau share of area\n—\n\n\nsex_ratio_at_birth\nquantitative\nsex ratio at birth\n—\n\n\nstillbirth_rate\nquantitative\nstillbirth rate\n—\n\n\ntourism_intensity_lq_pop2008\nquantitative\ntourism intensity lq pop2008\n—"
+  },
+  {
+    "objectID": "fiches/acp_wilayas_2012.html#préparation-demandée-à-létudiant",
+    "href": "fiches/acp_wilayas_2012.html#préparation-demandée-à-létudiant",
+    "title": "L’équipement des wilayas algériennes en 2012 : 28 indicateurs, combien de dimensions ?",
+    "section": "5. Préparation demandée à l’étudiant",
+    "text": "5. Préparation demandée à l’étudiant\n\nConstituer le dictionnaire des variables : pour chacune, son unité et son sens attendu (une valeur élevée est-elle favorable ou défavorable ?).\nExaminer la matrice des corrélations et repérer les blocs de variables fortement liées.\nDécider si toutes les variables entrent comme actives. Une variable quasi colinéaire à une autre double le poids de la dimension qu’elles partagent : est-ce souhaitable ?\nVérifier les distributions ; certaines variables sont très asymétriques."
+  },
+  {
+    "objectID": "fiches/acp_wilayas_2012.html#méthode",
+    "href": "fiches/acp_wilayas_2012.html#méthode",
+    "title": "L’équipement des wilayas algériennes en 2012 : 28 indicateurs, combien de dimensions ?",
+    "section": "6. Méthode",
+    "text": "6. Méthode\nACP normée sur les 48 wilayas. Le cas est conçu pour travailler la sélection des variables actives : on comparera l’ACP sur les 28 indicateurs et l’ACP sur un sous-ensemble choisi, les variables écartées étant projetées en variables supplémentaires."
+  },
+  {
+    "objectID": "fiches/acp_wilayas_2012.html#questions-à-traiter",
+    "href": "fiches/acp_wilayas_2012.html#questions-à-traiter",
+    "title": "L’équipement des wilayas algériennes en 2012 : 28 indicateurs, combien de dimensions ?",
+    "section": "7. Questions à traiter",
+    "text": "7. Questions à traiter\n\nQuelle part d’inertie les trois premiers axes captent-ils sur les 28 variables ?\nConstituer un sous-ensemble d’une douzaine de variables en écartant les redondances. Justifier chaque exclusion par un argument thématique, pas seulement statistique.\nRefaire l’ACP sur ce sous-ensemble et projeter les variables écartées en supplémentaires. Les axes ont-ils changé de sens ? La part d’inertie expliquée a-t-elle augmenté, et pourquoi cette augmentation n’est-elle pas en soi une preuve d’amélioration ?\nComparer le classement des wilayas sur le premier axe entre les deux analyses.\nQue conclure sur l’idée qu’« ajouter des variables enrichit l’analyse » ?"
+  },
+  {
+    "objectID": "fiches/acp_wilayas_2012.html#points-dattention",
+    "href": "fiches/acp_wilayas_2012.html#points-dattention",
+    "title": "L’équipement des wilayas algériennes en 2012 : 28 indicateurs, combien de dimensions ?",
+    "section": "8. Points d’attention",
+    "text": "8. Points d’attention\n\nUne partie des indicateurs sont rapportés à la population du recensement 2008 faute de série annuelle de population par wilaya. En coupe 2012, cela reste interprétable, mais le dénominateur est daté de quatre ans.\nLes variables monétaires sont en dinars courants ; aucun déflateur régional n’existe.\nCertaines familles thématiques comptent plusieurs indicateurs et d’autres un seul : l’inertie des axes reflète aussi ce déséquilibre de représentation des thèmes.\n\n\nContrôles effectués à la construction du fichier : indicateurs issus de la base analytique wilaya, où les identités arithmétiques des tableaux sources ont été vérifiées"
+  },
+  {
+    "objectID": "fiches/afd_wilayas_ept_2008.html",
+    "href": "fiches/afd_wilayas_ept_2008.html",
+    "title": "Les Espaces de Programmation Territoriale correspondent-ils à des profils distincts ?",
+    "section": "",
+    "text": "Chapitre 6 — Analyse factorielle discriminante | Niveau 2 | Fichier : afd_wilayas_ept_2008.csv"
+  },
+  {
+    "objectID": "fiches/afd_wilayas_ept_2008.html#question-économique-ou-sociale",
+    "href": "fiches/afd_wilayas_ept_2008.html#question-économique-ou-sociale",
+    "title": "Les Espaces de Programmation Territoriale correspondent-ils à des profils distincts ?",
+    "section": "1. Question économique ou sociale",
+    "text": "1. Question économique ou sociale\nLa loi d’aménagement du territoire de 2001 regroupe les 48 wilayas en neuf Espaces de Programmation Territoriale, eux-mêmes rattachés à trois grands ensembles : le Nord, les Hauts Plateaux et le Sud. Ce découpage a été arrêté par le législateur, non par un statisticien. La question est donc empirique : ces espaces se distinguent-ils réellement par leurs caractéristiques socio-économiques, et quelles variables portent l’essentiel de cette distinction ?\nL’intérêt méthodologique du cas tient à ce que le groupe est défini indépendamment des variables discriminantes : aucune circularité n’est possible, et la réponse n’est pas connue d’avance."
+  },
+  {
+    "objectID": "fiches/afd_wilayas_ept_2008.html#source",
+    "href": "fiches/afd_wilayas_ept_2008.html#source",
+    "title": "Les Espaces de Programmation Territoriale correspondent-ils à des profils distincts ?",
+    "section": "2. Source",
+    "text": "2. Source\nOffice National des Statistiques (ONS), Annuaire Statistique de l’Algérie, édition n° 35, RGPH 2008. Taux d’urbanisation issu d’Armature urbaine 2008, tableau 34.\nLes Espaces de Programmation Territoriale sont institués par la loi n° 2001-20 du 12 décembre 2001 relative à l’aménagement et au développement durable du territoire ; leur composition est reprise de Armature urbaine 2008, p. 12-13."
+  },
+  {
+    "objectID": "fiches/afd_wilayas_ept_2008.html#description-des-données",
+    "href": "fiches/afd_wilayas_ept_2008.html#description-des-données",
+    "title": "Les Espaces de Programmation Territoriale correspondent-ils à des profils distincts ?",
+    "section": "3. Description des données",
+    "text": "3. Description des données\n\nUnité statistique : la wilaya (48 wilayas)\nDimensions du fichier : 48 lignes × 17 colonnes\nPériode de référence : 2008 (recensement)\nCouverture : les 48 wilayas ; la variable macro_zone partitionne exactement le pays en Nord (25 wilayas), Hauts Plateaux (14) et Sud (9) ; la variable ept en neuf groupes de 2 à 10 wilayas"
+  },
+  {
+    "objectID": "fiches/afd_wilayas_ept_2008.html#variables",
+    "href": "fiches/afd_wilayas_ept_2008.html#variables",
+    "title": "Les Espaces de Programmation Territoriale correspondent-ils à des profils distincts ?",
+    "section": "4. Variables",
+    "text": "4. Variables\n\n\n\n\n\n\n\n\n\nvariable\ntype\ndescription\nunité / modalités\n\n\n\n\nwilaya_code\nidentifiant\ncode officiel de la wilaya (01 à 48)\n—\n\n\nwilaya\nidentifiant\nnom de la wilaya\n—\n\n\ndensite_hab_km2\nquantitative\ndensité de population résidente\nhab./km²\n\n\ntaille_menage\nquantitative\nnombre moyen de personnes par ménage\npersonnes\n\n\npers_par_logement\nquantitative\nnombre moyen de personnes par logement occupé\npersonnes\n\n\nrapport_masculinite\nquantitative\nhommes pour 100 femmes\nhommes/100 femmes\n\n\ntaux_urbanisation\nquantitative\npart de la population vivant en zone urbaine\n%\n\n\ntaux_activite\nquantitative\nactifs rapportés à la population de 15 ans et plus\n%\n\n\ntaux_alphabetisation\nquantitative\npopulation de 10 ans et plus sachant lire et écrire\n%\n\n\ntaux_scolarisation_6_15\nquantitative\nenfants de 6-15 ans scolarisés sur population scolarisable\n%\n\n\npart_niveau_superieur\nquantitative\npart de la population de 6 ans et plus de niveau supérieur\n%\n\n\npart_sans_instruction\nquantitative\npart de la population de 6 ans et plus sans instruction\n%\n\n\necoles_prim_p10000hab\nquantitative\nécoles primaires pour 10 000 habitants\nécoles/10 000 hab.\n\n\nbureaux_poste_p10000hab\nquantitative\nétablissements postaux pour 10 000 habitants\nbureaux/10 000 hab.\n\n\npart_logements_vacants\nquantitative\nlogements vacants sur parc total\n%\n\n\nept\nqualitative\nEspace de Programmation Territoriale (loi n° 2001-20)\n9 modalités\n\n\nmacro_zone\nqualitative\nregroupement Nord / Hauts Plateaux / Sud\n3 modalités"
+  },
+  {
+    "objectID": "fiches/afd_wilayas_ept_2008.html#préparation-demandée-à-létudiant",
+    "href": "fiches/afd_wilayas_ept_2008.html#préparation-demandée-à-létudiant",
+    "title": "Les Espaces de Programmation Territoriale correspondent-ils à des profils distincts ?",
+    "section": "5. Préparation demandée à l’étudiant",
+    "text": "5. Préparation demandée à l’étudiant\n\nExaminer les effectifs par groupe. Avec neuf espaces pour 48 wilayas, certains groupes comptent deux individus : une AFD est-elle praticable dans ces conditions ?\nRetenir la variable macro_zone à trois groupes comme variable de groupe principale, et réserver ept à une extension.\nVérifier que les variables discriminantes sont bien quantitatives et sans donnée manquante.\nExaminer les moyennes par groupe : quelles variables semblent séparer les zones ?"
+  },
+  {
+    "objectID": "fiches/afd_wilayas_ept_2008.html#méthode",
+    "href": "fiches/afd_wilayas_ept_2008.html#méthode",
+    "title": "Les Espaces de Programmation Territoriale correspondent-ils à des profils distincts ?",
+    "section": "6. Méthode",
+    "text": "6. Méthode\nAnalyse factorielle discriminante sur les 13 indicateurs socio-économiques, la variable de groupe étant macro_zone. Avec trois groupes, l’AFD produit au plus deux axes discriminants. La performance sera évaluée par validation croisée leave-one-out, le faible effectif interdisant un découpage apprentissage/test."
+  },
+  {
+    "objectID": "fiches/afd_wilayas_ept_2008.html#questions-à-traiter",
+    "href": "fiches/afd_wilayas_ept_2008.html#questions-à-traiter",
+    "title": "Les Espaces de Programmation Territoriale correspondent-ils à des profils distincts ?",
+    "section": "7. Questions à traiter",
+    "text": "7. Questions à traiter\n\nCombien d’axes discriminants au maximum pour trois groupes ? Justifier.\nRéaliser l’AFD et interpréter le premier axe discriminant : quelles variables contribuent le plus à séparer les zones ?\nLe second axe sépare-t-il un groupe des deux autres ? Lequel, et par quoi ?\nConstruire la matrice de confusion en resubstitution, puis par validation croisée leave-one-out. Pourquoi les deux taux diffèrent-ils, et lequel faut-il rapporter ?\nQuelles wilayas sont mal classées ? Leur position géographique éclaire-t-elle l’erreur ?\nComparer le taux de bon classement à celui d’une règle triviale qui affecterait toute wilaya au groupe le plus nombreux. Votre modèle fait-il mieux ?\nReprendre l’analyse avec les neuf espaces. Le taux de bon classement augmente-t-il ou diminue-t-il, et pourquoi ce résultat n’est-il pas paradoxal ?\nConclure : le découpage législatif de 2001 a-t-il une contrepartie statistique ?"
+  },
+  {
+    "objectID": "fiches/afd_wilayas_ept_2008.html#points-dattention",
+    "href": "fiches/afd_wilayas_ept_2008.html#points-dattention",
+    "title": "Les Espaces de Programmation Territoriale correspondent-ils à des profils distincts ?",
+    "section": "8. Points d’attention",
+    "text": "8. Points d’attention\n\nL’AFD suppose des matrices de variance intra-groupe comparables entre groupes. Avec neuf wilayas dans le Sud et vingt-cinq dans le Nord, cette hypothèse mérite un examen.\nUn taux de bon classement élevé ne valide pas le découpage administratif : il indique seulement que les wilayas d’un même espace se ressemblent sur les variables retenues.\nLe découpage régional est en partie fondé sur la géographie physique, laquelle conditionne la densité et l’urbanisation. Une part de la séparation obtenue est donc attendue ; l’intérêt est de savoir quelles autres variables discriminent.\nAvec 13 variables pour 48 individus, le risque de surajustement est réel. C’est la raison de la validation croisée, et un argument pour tester une version à moins de variables.\n\n\nContrôles effectués à la construction du fichier : la variable macro_zone partitionne exactement les 48 wilayas (25 + 14 + 9), vérifié contre la liste publiée dans Armature urbaine 2008**"
+  },
+  {
+    "objectID": "fiches/classif_communes_1998_2008.html",
+    "href": "fiches/classif_communes_1998_2008.html",
+    "title": "Classer les communes algériennes : la statistique contre l’administration",
+    "section": "",
+    "text": "Chapitre 5 — k-means et comparaison à une typologie officielle | Niveau 3 | Fichier : classif_communes_1998_2008.csv"
+  },
+  {
+    "objectID": "fiches/classif_communes_1998_2008.html#question-économique-ou-sociale",
+    "href": "fiches/classif_communes_1998_2008.html#question-économique-ou-sociale",
+    "title": "Classer les communes algériennes : la statistique contre l’administration",
+    "section": "1. Question économique ou sociale",
+    "text": "1. Question économique ou sociale\nL’ONS classe les communes en cinq classes d’urbanisation à partir d’un seuil appliqué au taux d’urbanisation. Une classification statistique construite sur la dynamique démographique des communes — et non sur leur seul niveau d’urbanisation — retrouve-t-elle cette typologie administrative, ou en propose-t-elle une autre ?"
+  },
+  {
+    "objectID": "fiches/classif_communes_1998_2008.html#source",
+    "href": "fiches/classif_communes_1998_2008.html#source",
+    "title": "Classer les communes algériennes : la statistique contre l’administration",
+    "section": "2. Source",
+    "text": "2. Source\nOffice National des Statistiques (ONS), Armature urbaine 2008, Collections Statistiques n° 163/2011, série S : Statistiques Sociales, tableaux 52.1 à 52.48 (annexe communale)."
+  },
+  {
+    "objectID": "fiches/classif_communes_1998_2008.html#description-des-données",
+    "href": "fiches/classif_communes_1998_2008.html#description-des-données",
+    "title": "Classer les communes algériennes : la statistique contre l’administration",
+    "section": "3. Description des données",
+    "text": "3. Description des données\n\nUnité statistique : la commune\nDimensions du fichier : 1541 lignes × 13 colonnes\nPériode de référence : 1998-2008\nCouverture : 1 541 communes (la ligne LARBAA, doublon de BOUFARIK dans la source, est retirée) ; le taux d’accroissement urbain est non applicable pour 960 communes sans population urbaine"
+  },
+  {
+    "objectID": "fiches/classif_communes_1998_2008.html#variables",
+    "href": "fiches/classif_communes_1998_2008.html#variables",
+    "title": "Classer les communes algériennes : la statistique contre l’administration",
+    "section": "4. Variables",
+    "text": "4. Variables\n\n\n\n\n\n\n\n\n\nvariable\ntype\ndescription\nunité / modalités\n\n\n\n\ncode_geo\nidentifiant\ncode géographique officiel de la commune\n—\n\n\nnom_commune\nidentifiant\nnom de la commune\n—\n\n\nwilaya_code\nidentifiant\ncode officiel de la wilaya (01 à 48)\n—\n\n\nwilaya\nidentifiant\nnom de la wilaya\n—\n\n\nmacro_zone\nqualitative\nregroupement Nord / Hauts Plateaux / Sud\n3 modalités\n\n\ntx_urb_1998\nquantitative\ntaux d’urbanisation de la commune en 1998\n%\n\n\ntx_urb_2008\nquantitative\ntaux d’urbanisation de la commune en 2008\n%\n\n\naccr_rural\nquantitative\ntaux d’accroissement annuel moyen de la population rurale 1998-2008\n%/an\n\n\naccr_urbain\nquantitative\ntaux d’accroissement annuel moyen de la population urbaine 1998-2008\n%/an\n\n\naccr_total\nquantitative\ntaux d’accroissement annuel moyen de la population totale 1998-2008\n%/an\n\n\nclasse_1998\nqualitative\nclasse d’urbanisation de la commune en 1998 (E.R, P.R, MI, P.U, E.U)\n5 modalités\n\n\nclasse_2008\nqualitative\nclasse d’urbanisation de la commune en 2008, telle que publiée\n5 modalités\n\n\ncode_geo_duplique_source\nsignalement\nvrai pour les deux lignes portant le même code dans la source\nbooléen"
+  },
+  {
+    "objectID": "fiches/classif_communes_1998_2008.html#préparation-demandée-à-létudiant",
+    "href": "fiches/classif_communes_1998_2008.html#préparation-demandée-à-létudiant",
+    "title": "Classer les communes algériennes : la statistique contre l’administration",
+    "section": "5. Préparation demandée à l’étudiant",
+    "text": "5. Préparation demandée à l’étudiant\n\nChoisir les variables de classification. Inclure ou non le taux d’urbanisation 2008 change radicalement le sens de l’exercice : expliquez pourquoi avant de choisir.\nTraiter les non-applicables du taux d’accroissement urbain. Les imputer serait une faute : pourquoi ?\nStandardiser les variables retenues."
+  },
+  {
+    "objectID": "fiches/classif_communes_1998_2008.html#méthode",
+    "href": "fiches/classif_communes_1998_2008.html#méthode",
+    "title": "Classer les communes algériennes : la statistique contre l’administration",
+    "section": "6. Méthode",
+    "text": "6. Méthode\nk-means sur les variables de dynamique démographique, avec k = 5 pour permettre la comparaison avec la typologie officielle, puis exploration d’autres valeurs de k. La CAH sur 1 541 individus est coûteuse et son dendrogramme illisible : c’est une occasion de discuter le choix de l’algorithme en fonction de la taille du jeu de données."
+  },
+  {
+    "objectID": "fiches/classif_communes_1998_2008.html#questions-à-traiter",
+    "href": "fiches/classif_communes_1998_2008.html#questions-à-traiter",
+    "title": "Classer les communes algériennes : la statistique contre l’administration",
+    "section": "7. Questions à traiter",
+    "text": "7. Questions à traiter\n\nPourquoi la CAH est-elle peu adaptée ici, alors qu’elle convenait au cas CA-1 ?\nRéaliser les k-means pour k allant de 2 à 8 et tracer l’inertie intra-classe. Que suggère le coude ?\nCalculer un indice de silhouette et comparer sa recommandation à celle du coude.\nPour k = 5, croiser votre partition avec classe_2008. Les deux classifications coïncident-elles ? Calculer un indice d’accord.\nDécrire une classe statistique qui ne correspond à aucune classe administrative. Qu’est-ce que la typologie officielle ne voit pas ?\nConclure sur la différence de nature entre une typologie administrative, construite sur un seuil unique, et une typologie statistique multivariée."
+  },
+  {
+    "objectID": "fiches/classif_communes_1998_2008.html#points-dattention",
+    "href": "fiches/classif_communes_1998_2008.html#points-dattention",
+    "title": "Classer les communes algériennes : la statistique contre l’administration",
+    "section": "8. Points d’attention",
+    "text": "8. Points d’attention\n\nSi vous incluez le taux d’urbanisation 2008 dans les variables de classification, vous retrouverez mécaniquement la typologie officielle, puisque c’est la variable qui la définit. Ce n’est pas un résultat.\nLes 960 non-applicables du taux d’accroissement urbain ne sont pas des valeurs manquantes aléatoires : ils identifient exactement les communes sans population urbaine. Les imputer reviendrait à inventer une population urbaine.\nLes k-means imposent des classes de forme sphérique et de taille comparable. Rien ne garantit que la structure des communes algériennes ait cette forme.\n\n\nContrôles effectués à la construction du fichier : extraction validée sur les marges publiées du tableau 46 ; 1 541 communes attendues ; la source imprime 1 542 lignes, dont une en double (LARBAA, copie de BOUFARIK), retirée"
+  },
+  {
+    "objectID": "fiches/afd_communes_classification.html",
+    "href": "fiches/afd_communes_classification.html",
+    "title": "Retrouver la classification officielle des communes — et le piège de la circularité",
+    "section": "",
+    "text": "Chapitre 6 — Analyse factorielle discriminante | Niveau 3 | Fichier : afd_communes_classification.csv"
+  },
+  {
+    "objectID": "fiches/afd_communes_classification.html#question-économique-ou-sociale",
+    "href": "fiches/afd_communes_classification.html#question-économique-ou-sociale",
+    "title": "Retrouver la classification officielle des communes — et le piège de la circularité",
+    "section": "1. Question économique ou sociale",
+    "text": "1. Question économique ou sociale\nL’ONS classe chaque commune en cinq classes d’urbanisation. Peut-on retrouver cette classe à partir de la seule dynamique démographique de la commune entre 1998 et 2008 ?\nCe cas a un second objet, méthodologique celui-là. La classe de 2008 est définie par le taux d’urbanisation de 2008. Utiliser cette variable comme discriminante reviendrait à prédire une grandeur par ce qui la construit. L’exercice demande de construire les deux spécifications et de comparer ce qu’elles produisent."
+  },
+  {
+    "objectID": "fiches/afd_communes_classification.html#source",
+    "href": "fiches/afd_communes_classification.html#source",
+    "title": "Retrouver la classification officielle des communes — et le piège de la circularité",
+    "section": "2. Source",
+    "text": "2. Source\nOffice National des Statistiques (ONS), Armature urbaine 2008, Collections Statistiques n° 163/2011, série S : Statistiques Sociales, tableaux 52.1 à 52.48 (annexe communale)."
+  },
+  {
+    "objectID": "fiches/afd_communes_classification.html#description-des-données",
+    "href": "fiches/afd_communes_classification.html#description-des-données",
+    "title": "Retrouver la classification officielle des communes — et le piège de la circularité",
+    "section": "3. Description des données",
+    "text": "3. Description des données\n\nUnité statistique : la commune\nDimensions du fichier : 1541 lignes × 9 colonnes\nPériode de référence : 1998-2008\nCouverture : 1 541 communes (la ligne LARBAA, doublon de BOUFARIK dans la source, est retirée) ; cinq classes d’effectifs très inégaux, de 36 communes entièrement urbanisées à 778 entièrement rurales"
+  },
+  {
+    "objectID": "fiches/afd_communes_classification.html#variables",
+    "href": "fiches/afd_communes_classification.html#variables",
+    "title": "Retrouver la classification officielle des communes — et le piège de la circularité",
+    "section": "4. Variables",
+    "text": "4. Variables\n\n\n\n\n\n\n\n\n\nvariable\ntype\ndescription\nunité / modalités\n\n\n\n\ncode_geo\nidentifiant\ncode géographique officiel de la commune\n—\n\n\nnom_commune\nidentifiant\nnom de la commune\n—\n\n\nwilaya_code\nidentifiant\ncode officiel de la wilaya (01 à 48)\n—\n\n\nwilaya\nidentifiant\nnom de la wilaya\n—\n\n\nmacro_zone\nqualitative\nregroupement Nord / Hauts Plateaux / Sud\n3 modalités\n\n\ntx_urb_1998\nquantitative\ntaux d’urbanisation de la commune en 1998\n%\n\n\naccr_rural\nquantitative\ntaux d’accroissement annuel moyen de la population rurale 1998-2008\n%/an\n\n\naccr_total\nquantitative\ntaux d’accroissement annuel moyen de la population totale 1998-2008\n%/an\n\n\nclasse_2008\nqualitative\nclasse d’urbanisation de la commune en 2008, telle que publiée\n5 modalités"
+  },
+  {
+    "objectID": "fiches/afd_communes_classification.html#préparation-demandée-à-létudiant",
+    "href": "fiches/afd_communes_classification.html#préparation-demandée-à-létudiant",
+    "title": "Retrouver la classification officielle des communes — et le piège de la circularité",
+    "section": "5. Préparation demandée à l’étudiant",
+    "text": "5. Préparation demandée à l’étudiant\n\nExaminer les effectifs par classe. Le déséquilibre est fort : quelles conséquences sur la règle d’affectation et sur la lecture du taux de bon classement ?\nConstituer la spécification A, dite légitime : variables discriminantes = taux d’accroissement de la population totale, taux d’accroissement de la population rurale, taux d’urbanisation de 1998.\nConstituer la spécification B, dite circulaire : ajouter le taux d’urbanisation de 2008.\nTraiter les valeurs non applicables et documenter le nombre d’observations effectivement utilisées dans chaque spécification."
+  },
+  {
+    "objectID": "fiches/afd_communes_classification.html#méthode",
+    "href": "fiches/afd_communes_classification.html#méthode",
+    "title": "Retrouver la classification officielle des communes — et le piège de la circularité",
+    "section": "6. Méthode",
+    "text": "6. Méthode\nAFD à cinq groupes, donc au plus quatre axes discriminants. Deux spécifications sont estimées et comparées. L’évaluation se fait par validation croisée sur un découpage apprentissage/test, l’effectif le permettant ici."
+  },
+  {
+    "objectID": "fiches/afd_communes_classification.html#questions-à-traiter",
+    "href": "fiches/afd_communes_classification.html#questions-à-traiter",
+    "title": "Retrouver la classification officielle des communes — et le piège de la circularité",
+    "section": "7. Questions à traiter",
+    "text": "7. Questions à traiter\n\nEstimer la spécification A. Interpréter le premier axe discriminant.\nÉtablir la matrice de confusion. Quelles classes sont confondues entre elles, et cette confusion suit-elle l’ordre des classes ?\nEstimer la spécification B. Que devient le taux de bon classement ?\nExpliquer précisément l’origine de cet écart. En quoi la spécification B ne mesure-t-elle rien d’autre qu’une règle de seuil déjà connue ?\nLe taux d’urbanisation de 1998, retenu dans la spécification A, est fortement associé à celui de 2008. Est-il pour autant circulaire ? Où passe la frontière entre une variable prédictive et une variable constitutive ?\nComparer la performance de la spécification A à celle d’une règle affectant toute commune à la classe la plus fréquente.\nRédiger en quelques lignes la règle de conduite que vous retiendrez, à l’avenir, avant de choisir les variables discriminantes d’une AFD."
+  },
+  {
+    "objectID": "fiches/afd_communes_classification.html#points-dattention",
+    "href": "fiches/afd_communes_classification.html#points-dattention",
+    "title": "Retrouver la classification officielle des communes — et le piège de la circularité",
+    "section": "8. Points d’attention",
+    "text": "8. Points d’attention\n\nC’est le point central du cas : une variable qui sert à construire la variable de groupe ne peut pas servir à la prédire. Un taux de bon classement très élevé doit toujours faire soupçonner ce type de fuite d’information.\nLes classes sont ordonnées. Une erreur entre deux classes voisines n’a pas la même gravité qu’une erreur entre les deux extrêmes : un taux de bon classement global ne rend pas compte de cette différence.\nLes effectifs de classes sont très inégaux. Une règle qui classerait tout en « entièrement rurale » obtiendrait déjà environ la moitié de bons classements : c’est le seuil à battre.\nLes non-applicables du taux d’accroissement urbain excluent près des deux tiers des communes si cette variable est retenue. Elle a donc été laissée hors du fichier de ce cas.\n\n\nContrôles effectués à la construction du fichier : la distribution de classe_2008 reproduit les marges du tableau 46 publié (778, 89, 302, 336, 36), à une unité près due à la ligne dupliquée par la source"
+  },
+  {
+    "objectID": "fiches/acp_wilayas_2008.html",
+    "href": "fiches/acp_wilayas_2008.html",
+    "title": "Les profils socio-économiques des wilayas algériennes au recensement de 2008",
+    "section": "",
+    "text": "Chapitre 2 — Analyse en composantes principales | Niveau 2 | Fichier : acp_wilayas_2008.csv"
+  },
+  {
+    "objectID": "fiches/acp_wilayas_2008.html#question-économique-ou-sociale",
+    "href": "fiches/acp_wilayas_2008.html#question-économique-ou-sociale",
+    "title": "Les profils socio-économiques des wilayas algériennes au recensement de 2008",
+    "section": "1. Question économique ou sociale",
+    "text": "1. Question économique ou sociale\nLes 48 wilayas algériennes diffèrent par leur peuplement, leur niveau d’instruction, leur activité économique et leur équipement. Ces différences sont-elles réductibles à un petit nombre de dimensions ? Autrement dit, existe-t-il quelques grands axes qui résument l’essentiel de la variabilité territoriale du pays, et que mesurent-ils exactement ?\nL’enjeu n’est pas seulement descriptif : si deux ou trois axes suffisent, on dispose d’une grille de lecture des disparités régionales utilisable en aménagement du territoire."
+  },
+  {
+    "objectID": "fiches/acp_wilayas_2008.html#source",
+    "href": "fiches/acp_wilayas_2008.html#source",
+    "title": "Les profils socio-économiques des wilayas algériennes au recensement de 2008",
+    "section": "2. Source",
+    "text": "2. Source\nOffice National des Statistiques (ONS), Annuaire Statistique de l’Algérie, édition n° 35, chapitre III (Démographie) et chapitre IV (Habitat), résultats du Recensement Général de la Population et de l’Habitat (RGPH) 2008.\nLe taux d’urbanisation provient de Office National des Statistiques (ONS), Armature urbaine 2008, Collections Statistiques n° 163/2011, série S : Statistiques Sociales., tableau 34."
+  },
+  {
+    "objectID": "fiches/acp_wilayas_2008.html#description-des-données",
+    "href": "fiches/acp_wilayas_2008.html#description-des-données",
+    "title": "Les profils socio-économiques des wilayas algériennes au recensement de 2008",
+    "section": "3. Description des données",
+    "text": "3. Description des données\n\nUnité statistique : la wilaya (découpage administratif de 1984, 48 wilayas)\nDimensions du fichier : 48 lignes × 15 colonnes\nPériode de référence : 2008 (recensement)\nCouverture : les 48 wilayas, aucune donnée manquante"
+  },
+  {
+    "objectID": "fiches/acp_wilayas_2008.html#variables",
+    "href": "fiches/acp_wilayas_2008.html#variables",
+    "title": "Les profils socio-économiques des wilayas algériennes au recensement de 2008",
+    "section": "4. Variables",
+    "text": "4. Variables\n\n\n\n\n\n\n\n\n\nvariable\ntype\ndescription\nunité / modalités\n\n\n\n\nwilaya_code\nidentifiant\ncode officiel de la wilaya (01 à 48)\n—\n\n\nwilaya\nidentifiant\nnom de la wilaya\n—\n\n\ndensite_hab_km2\nquantitative\ndensité de population résidente\nhab./km²\n\n\ntaille_menage\nquantitative\nnombre moyen de personnes par ménage\npersonnes\n\n\npers_par_logement\nquantitative\nnombre moyen de personnes par logement occupé\npersonnes\n\n\nrapport_masculinite\nquantitative\nhommes pour 100 femmes\nhommes/100 femmes\n\n\ntaux_urbanisation\nquantitative\npart de la population vivant en zone urbaine\n%\n\n\ntaux_activite\nquantitative\nactifs rapportés à la population de 15 ans et plus\n%\n\n\ntaux_alphabetisation\nquantitative\npopulation de 10 ans et plus sachant lire et écrire\n%\n\n\ntaux_scolarisation_6_15\nquantitative\nenfants de 6-15 ans scolarisés sur population scolarisable\n%\n\n\npart_niveau_superieur\nquantitative\npart de la population de 6 ans et plus de niveau supérieur\n%\n\n\npart_sans_instruction\nquantitative\npart de la population de 6 ans et plus sans instruction\n%\n\n\necoles_prim_p10000hab\nquantitative\nécoles primaires pour 10 000 habitants\nécoles/10 000 hab.\n\n\nbureaux_poste_p10000hab\nquantitative\nétablissements postaux pour 10 000 habitants\nbureaux/10 000 hab.\n\n\npart_logements_vacants\nquantitative\nlogements vacants sur parc total\n%"
+  },
+  {
+    "objectID": "fiches/acp_wilayas_2008.html#préparation-demandée-à-létudiant",
+    "href": "fiches/acp_wilayas_2008.html#préparation-demandée-à-létudiant",
+    "title": "Les profils socio-économiques des wilayas algériennes au recensement de 2008",
+    "section": "5. Préparation demandée à l’étudiant",
+    "text": "5. Préparation demandée à l’étudiant\n\nCharger le fichier et vérifier ses dimensions ainsi que l’absence de valeurs manquantes.\nExaminer les statistiques descriptives de chaque variable : les ordres de grandeur sont très différents (une densité en habitants par km², une part en pourcentage). Qu’implique cette hétérogénéité pour le choix entre ACP sur matrice de covariance et ACP sur matrice de corrélation ?\nRepérer les individus aux valeurs extrêmes, en particulier sur la densité. Décider — et justifier — s’ils sont conservés comme individus actifs ou placés en individus supplémentaires.\nExaminer la matrice des corrélations : quelles variables sont redondantes ?"
+  },
+  {
+    "objectID": "fiches/acp_wilayas_2008.html#méthode",
+    "href": "fiches/acp_wilayas_2008.html#méthode",
+    "title": "Les profils socio-économiques des wilayas algériennes au recensement de 2008",
+    "section": "6. Méthode",
+    "text": "6. Méthode\nAnalyse en composantes principales normée (sur matrice de corrélation), les 48 wilayas en individus et les 13 indicateurs en variables actives. Le choix du nombre d’axes se fera sur le critère des valeurs propres, l’éboulis et la part d’inertie cumulée."
+  },
+  {
+    "objectID": "fiches/acp_wilayas_2008.html#questions-à-traiter",
+    "href": "fiches/acp_wilayas_2008.html#questions-à-traiter",
+    "title": "Les profils socio-économiques des wilayas algériennes au recensement de 2008",
+    "section": "7. Questions à traiter",
+    "text": "7. Questions à traiter\n\nJustifier le choix d’une ACP normée plutôt que non normée.\nCombien d’axes retenez-vous, et sur quel critère ? Confrontez au moins deux critères et discutez leur éventuel désaccord.\nInterpréter le premier axe à partir des corrélations variables-facteurs. Quel phénomène économique et social oppose-t-il ?\nInterpréter le deuxième axe. Est-il indépendant du premier par construction, et l’est-il substantiellement ?\nSur le plan (1,2), quelles wilayas sont les mieux représentées ? Lesquelles sont mal représentées, et pourquoi la qualité de représentation doit-elle être vérifiée avant toute interprétation de position ?\nIdentifier les wilayas qui contribuent le plus à la construction de chaque axe. Un axe construit par deux ou trois individus seulement est-il interprétable ?\nLe cercle des corrélations fait-il apparaître des groupes de variables ? Proposez une lecture économique de ces groupes.\nFormuler en trois phrases ce que l’ACP vous apprend sur les disparités territoriales algériennes, et une chose qu’elle ne peut pas vous apprendre."
+  },
+  {
+    "objectID": "fiches/acp_wilayas_2008.html#points-dattention",
+    "href": "fiches/acp_wilayas_2008.html#points-dattention",
+    "title": "Les profils socio-économiques des wilayas algériennes au recensement de 2008",
+    "section": "8. Points d’attention",
+    "text": "8. Points d’attention\n\nLes variables ne sont pas indépendantes entre elles : taux d’alphabétisation et part sans instruction mesurent des aspects très proches. Une ACP ne corrige pas cette redondance, elle la révèle — et elle pèse sur l’inertie du premier axe.\nLa densité varie de 0.2 à 3 666 habitants par km². Une transformation logarithmique est défendable, mais elle change la signification de l’axe : si vous la retenez, dites-le.\nLes indicateurs d’équipement rapportés à la population utilisent la population du recensement 2008, la seule publiée par wilaya. En coupe transversale, cela ne pose pas de difficulté ; ce serait autre chose dans une comparaison entre années.\nAucune variable de revenu, de PIB ou de salaire n’existe au niveau de la wilaya en Algérie. Cette ACP décrit un niveau d’équipement et de conditions de vie, pas un niveau de vie monétaire : évitez le mot « richesse » dans vos interprétations.\n\n\nContrôles effectués à la construction du fichier : effectifs et taux recoupés avec les totaux publiés ; le taux d’urbanisation national recalculé en pondérant par la population de chaque wilaya redonne exactement le chiffre national publié (65.94 %)"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Analyse des données",
+    "section": "",
+    "text": "Ce site réunit tout l’enseignement du module : le manuel Analyse des données, ses Beamer de cours, ses séries corrigées et ses fiches de TD ; les cas réels de l’ONS ; les suppléments de mathématiques ; les polycopiés de R et de Python ; les guides d’installation.\n\n\nCommencer\n\nPréparer son ordinateur avec le guide RStudio (R 4.6 et RStudio).\nTélécharger le kit de l’étudiant : les données, les fonctions du cours, les fiches des cas.\nSuivre le programme du semestre : chaque séance, son support, sa durée.\nLire le manuel avant chaque cours.\n\n\n\nLes cinq blocs\n\nEnvironnement : guides RStudio, VS Code et Spyder\nLangages : R et Python pour l’analyse des données ; R et Python à partir de zéro\nMathématiques : algèbre linéaire, valeurs propres, calculs de l’AFC\nAnalyse des données : manuel, Beamer, séries corrigées, fiches de TD\nCas de l’ONS : un Beamer de TP par méthode, les fiches des données, le kit\n\n\n\nChaque Beamer existe en deux thèmes : clair pour une salle éclairée, sombre pour un écran dans une salle sombre. Les Beamer de cours et de cas existent aussi en présentation animée : elle s’ouvre dans le navigateur, sans rien installer, et avance étape par étape (flèche droite : étape suivante ; flèche gauche : étape précédente ; F : plein écran). Les notations, les données et les nombres sont les mêmes dans tous les supports."
+  },
+  {
+    "objectID": "analyse_donnees.html",
+    "href": "analyse_donnees.html",
+    "title": "Analyse des données",
+    "section": "",
+    "text": "Le manuel Analyse des données : une introduction générale, six chapitres, une conclusion et quatre annexes. Chaque chapitre a son Beamer de cours, sa série corrigée et sa fiche de TD à compléter, aux mêmes numéros d’exercices : deux exercices à la main, un TP sur machine. Les notations sont celles de Saporta ; les exemples ont trois variables ou plus."
+  },
+  {
+    "objectID": "analyse_donnees.html#le-manuel",
+    "href": "analyse_donnees.html#le-manuel",
+    "title": "Analyse des données",
+    "section": "Le manuel",
+    "text": "Le manuel\n\n\n\nSupport\nFichiers\n\n\n\n\nManuel « Analyse des données »493 pages : six chapitres, conclusion, annexes A (glossaire), B (mathématiques), C (R) et D (AFDM et AFM) ; en PDF.\nPDF"
+  },
+  {
+    "objectID": "analyse_donnees.html#les-beamer-de-cours",
+    "href": "analyse_donnees.html#les-beamer-de-cours",
+    "title": "Analyse des données",
+    "section": "Les Beamer de cours",
+    "text": "Les Beamer de cours\n\n\n\nSupport\nFichiers\n\n\n\n\nIntroductionSéance C1.\nclair · sombre\n\n\nChapitre 1 — Les outils : données, matrices, distances, inertieSéances C2 et C3.\nclair · sombre · aperçu animé\n\n\nChapitre 2 — L’analyse en composantes principales (ACP)Séances C4 et C5.\nclair · sombre · aperçu animé\n\n\nChapitre 3 — L’analyse factorielle des correspondances (AFC)Séances C6 et C7.\nclair · sombre · aperçu animé\n\n\nChapitre 4 — L’analyse des correspondances multiples (ACM)Séances C8 et C9.\nclair · sombre · aperçu animé\n\n\nChapitre 5 — Les méthodes de classificationSéances C10 et C11.\nclair · sombre · aperçu animé\n\n\nChapitre 6 — L’analyse factorielle discriminante (AFD)Séances C12 et C13.\nclair · sombre · aperçu animé"
+  },
+  {
+    "objectID": "analyse_donnees.html#les-séries-corrigées-et-les-fiches-de-td",
+    "href": "analyse_donnees.html#les-séries-corrigées-et-les-fiches-de-td",
+    "title": "Analyse des données",
+    "section": "Les séries corrigées et les fiches de TD",
+    "text": "Les séries corrigées et les fiches de TD\n\n\n\nSupport\nFichiers\n\n\n\n\nSérie 1 — Les outils : données, matrices, distances, inertieExercices 1.1 et 1.2 à la main, 1.3 sur machine.\nsérie corrigée · fiche\n\n\nSérie 2 — L’analyse en composantes principales (ACP)Exercices 2.1 et 2.2 à la main, 2.3 sur machine.\nsérie corrigée · fiche\n\n\nSérie 3 — L’analyse factorielle des correspondances (AFC)Exercices 3.1 et 3.2 à la main, 3.3 sur machine.\nsérie corrigée · fiche\n\n\nSérie 4 — L’analyse des correspondances multiples (ACM)Exercices 4.1 et 4.2 à la main, 4.3 sur machine.\nsérie corrigée · fiche\n\n\nSérie 5 — Les méthodes de classificationExercices 5.1 et 5.2 à la main, 5.3 sur machine.\nsérie corrigée · fiche\n\n\nSérie 6 — L’analyse factorielle discriminante (AFD)Exercices 6.1 et 6.2 à la main, 6.3 sur machine.\nsérie corrigée · fiche"
+  },
+  {
+    "objectID": "programme.html",
+    "href": "programme.html",
+    "title": "Programme du semestre",
+    "section": "",
+    "text": "Le parcours du semestre, semaine par semaine : le support à projeter, sa durée, ce qu’il faut préparer. Le module suit le manuel : une introduction, puis six chapitres. Chaque chapitre a son Beamer de cours, sa série corrigée, sa fiche de TD à compléter et son cas réel de l’ONS.\nHypothèse de calendrier, à adapter à celui de la faculté. Quinze semaines, deux créneaux de 1 h 30 par semaine : un cours et une séance de TD ou de TP. Les TD se font à la main, avec une calculatrice. Les TP se font en salle machine, avec R dans RStudio (Python en appui).\nLes Beamer existent en deux thèmes : on projette _clair.pdf (salle éclairée) ou _sombre.pdf. Les chemins partent du dossier add_l3ea_v06/. Les Beamer de cours et de cas ont aussi leur présentation animée, pilotée au clavier : 05_animations/&lt;projet&gt;/export/&lt;nom&gt;.html (à produire une fois, voir 05_animations/LISEZMOI.md). Les numéros de diapositives sont ceux du pied de page des Beamer.\n\n\n\n\n\n\n\n\n\n\nÀ faire\nSupport\nDurée\n\n\n\n\nInstaller R 4.6 et RStudio, créer son premier projet\nguide_rstudio.pdf, étapes 1 à 40\n1 h à 1 h 30\n\n\nFacultatif : installer Python et relier RStudio au Python du cours\nguide_rstudio.pdf, étapes 41 à 46 ; ou guide_vscode.pdf ; ou guide_spyder.pdf\n1 h\n\n\nRevoir les bases de R : calculer, nommer, vecteurs, matrices\nr_polycopie.pdf, chapitres 2 à 4\n2 h\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSem.\nCréneau\nSéance\nSupport\nDurée\nÀ préparer\n\n\n\n\n1\nCours\nC1 Introduction : un tableau, un nuage, cinq méthodes\nbeamer_introduction_clair.pdf\n1 h 30\nRien\n\n\n1\nTP\nInstallation vérifiée ; un projet RStudio, un script, un fichier CSV\nguide_rstudio_beamer_clair.pdf, étapes 29 à 40 ; r_add.pdf, chapitres 1 et 2\n1 h 30\nLe guide RStudio, chez soi\n\n\n2\nCours\nC2 Chapitre 1 (1re partie) : le tableau, les poids, le centre de gravité, les covariances, l’inertie\nbeamer_chapitre_1_clair.pdf, diapositives 2 à 13\n1 h 30\nManuel, introduction générale\n\n\n2\nTD\nSérie 1, exercice 1.1 (à la main)\nFiche td_chapitre_1.pdf ; corrigé : serie_1.pdf\n1 h 30\nalgebre_lineaire.pdf, vecteurs et matrices\n\n\n3\nCours\nC3 Chapitre 1 (2e partie) : réduire, corrélations, distances, Huygens, projeter sur un axe\nbeamer_chapitre_1, diapositives 14 à 23\n1 h 30\nManuel, chapitre 1\n\n\n3\nTP\nSérie 1 : exercice 1.3 sur machine (l’exercice 1.2 à la maison)\nFiche td_chapitre_1.pdf ; r_add.pdf, chapitre 3 (le calcul matriciel des données)\n1 h 30\nL’exercice 1.1\n\n\n4\nCours\nC4 Chapitre 2 (1re partie) : l’ACP, de l’idée de Pearson aux valeurs propres\nbeamer_chapitre_2_clair.pdf, diapositives 2 à 13\n1 h 30\nannexe_b.pdf (valeurs propres)\n\n\n4\nTD\nSérie 2, exercice 2.1 (à la main)\nFiche td_chapitre_2.pdf ; corrigé : serie_2.pdf\n1 h 30\nChapitre 2 du manuel, « Calculer les axes à la main »\n\n\n5\nCours\nC5 Chapitre 2 (2e partie) : composantes, qualité, contributions, cercle des corrélations, éléments supplémentaires\nbeamer_chapitre_2, diapositives 14 à 23\n1 h 30\n—\n\n\n5\nTD\nSérie 2, exercice 2.2 (à la main)\nFiche td_chapitre_2.pdf\n1 h 30\nL’exercice 2.1 ; au besoin, eigen_diag.pdf\n\n\n6\nCours\nC6 Chapitre 3 (1re partie) : profils, indépendance, khi-deux, distance du khi-deux, valeurs propres\nbeamer_chapitre_3_clair.pdf, diapositives 2 à 13\n1 h 30\n—\n\n\n6\nTP\nTP ACP : série 2, exercice 2.3 ; cas de l’ONS (cas 1 et 2)\nFiche td_chapitre_2.pdf ; beamer_cas_acp_clair.pdf ; r_add.pdf, chapitre 4\n1 h 30\nLe cas 3 du Beamer ACP, en travail personnel\n\n\n7\nCours\nC7 Chapitre 3 (2e partie) : axes, formule de transition, plan factoriel, aides, éléments supplémentaires\nbeamer_chapitre_3, diapositives 14 à 25\n1 h 30\n—\n\n\n7\nTD\nSérie 3, exercice 3.1 (à la main) ; l’exercice 3.2 à la maison\nFiche td_chapitre_3.pdf ; corrigé : serie_3.pdf\n1 h 30\nafc_calculs.pdf\n\n\n8\nCours\nC8 Chapitre 4 (1re partie) : tableau disjonctif, tableau de Burt, l’ACM comme AFC, valeurs propres\nbeamer_chapitre_4_clair.pdf, diapositives 2 à 13\n1 h 30\n—\n\n\n8\nTP\nTP AFC : série 3, exercice 3.3 ; cas de l’ONS (cas 1 et 2)\nFiche td_chapitre_3.pdf ; beamer_cas_afc_clair.pdf ; r_add.pdf, chapitre 5\n1 h 30\nLes cas 3 et 4 du Beamer AFC, en travail personnel\n\n\n9\nCours\nC9 Chapitre 4 (2e partie) : coordonnées, relation barycentrique, aides, modalités rares, variables supplémentaires\nbeamer_chapitre_4, diapositives 14 à 25\n1 h 30\n—\n\n\n9\nTD\nSérie 4, exercice 4.1 (à la main) ; l’exercice 4.2 à la maison\nFiche td_chapitre_4.pdf ; corrigé : serie_4.pdf\n1 h 30\nChapitre 4 du manuel, l’exemple du cours\n\n\n10\nCours\nC10 Chapitre 5 (1re partie) : ressemblance, Huygens, Ward, dendrogramme, nombre de classes\nbeamer_chapitre_5_clair.pdf, diapositives 2 à 13\n1 h 30\n—\n\n\n10\nTP\nTP ACM : série 4, exercice 4.3 ; cas de l’ONS\nFiche td_chapitre_4.pdf ; beamer_cas_acm_clair.pdf ; r_add.pdf, chapitre 6\n1 h 30\n—\n\n\n11\nCours\nC11 Chapitre 5 (2e partie) : autres stratégies, silhouette, k-means, consolidation, classer sur les axes\nbeamer_chapitre_5, diapositives 14 à 25\n1 h 30\n—\n\n\n11\nTD\nSérie 5, exercice 5.1 (à la main) ; l’exercice 5.2 à la maison\nFiche td_chapitre_5.pdf ; corrigé : serie_5.pdf\n1 h 30\n—\n\n\n12\nCours\nC12 Chapitre 6 (1re partie) : W et B, le critère, les facteurs, le plan discriminant\nbeamer_chapitre_6_clair.pdf, diapositives 2 à 13\n1 h 30\n—\n\n\n12\nTP\nTP classification : série 5, exercice 5.3 ; cas de l’ONS\nFiche td_chapitre_5.pdf ; beamer_cas_classif_clair.pdf ; r_add.pdf, chapitre 7\n1 h 30\n—\n\n\n13\nCours\nC13 Chapitre 6 (2e partie) : Fisher, score et seuil, Mahalanobis, coûts, validation croisée\nbeamer_chapitre_6, diapositives 14 à 27\n1 h 30\n—\n\n\n13\nTD\nSérie 6, exercice 6.1 (à la main) ; l’exercice 6.2 à la maison\nFiche td_chapitre_6.pdf ; corrigé : serie_6.pdf\n1 h 30\n—\n\n\n14\nCours\nC14 Synthèse : choisir une méthode, enchaîner ACP, classification et AFD\nbeamer_introduction, diapositives 6 et 7 ; manuel, conclusion ; r_add.pdf, chapitre 9 (une étude complète des 48 wilayas)\n1 h 30\nLes six fiches « À retenir » des Beamer\n\n\n14\nTP\nTP AFD : série 6, exercice 6.3 ; cas de l’ONS\nFiche td_chapitre_6.pdf ; beamer_cas_afd_clair.pdf ; r_add.pdf, chapitre 8\n1 h 30\n—\n\n\n15\nCours\nRévision : les exercices à la main des six séries\nSéries 1 à 6 (03_analyse_donnees/series/)\n1 h 30\nLes exercices faits à la maison\n\n\n15\nTD\nRattrapage, questions\n—\n1 h 30\n—\n\n\n\nLes numéros C1 à C14 sont ceux des séances de cours. Chaque chapitre prend deux cours (le chapitre 1 aussi : il pose tout le calcul du semestre), puis deux séances de TD ou de TP. Le TP d’une méthode vient une semaine après la fin de son cours : il suit le cours du chapitre suivant, en salle machine.\nChaque série a trois exercices, aux mêmes numéros que la fiche : deux à la main (60 min chacun) et un TP sur machine (90 min). Un exercice à la main se fait en TD, l’autre à la maison ; tous les corrigés sont dans la série (calcul à la main, R de base, package de référence, Python). Les exercices sont à trois variables ou plus, et chaque matrice s’écrit trois fois : en tableau d’éléments, avec son terme général, puis en nombres.\n\n\n\n\nManuel (manuel_add.pdf, 493 pages) : la référence de chaque cours ; introduction générale, six chapitres, conclusion, annexes A (glossaire), B (mathématiques), C (R pour l’analyse des données) et D (données mixtes et structurées : AFDM et AFM, hors programme de L3).\nMathématiques (02_mathematiques/) : algebre_lineaire.pdf (vecteurs, matrices, produit scalaire, projection) avec le chapitre 1 ; annexe_b.pdf (le livret de l’annexe B) et eigen_diag.pdf (valeurs propres, diagonalisation, SVD ; une grande banque d’exercices corrigés) avec le chapitre 2 ; afc_calculs.pdf (tableaux de contingence et khi-deux) avec le chapitre 3.\nR et Python pour l’analyse des données (r_add.pdf, python_add.pdf) : les six méthodes en R et en Python, à la main puis avec les packages de référence ; mêmes données, mêmes nombres que le manuel. Le chapitre 10 apprend à écrire un rapport reproductible avec Quarto.\nCours de R et de Python à partir de zéro (01_langages/r/, 01_langages/python/) : la remise à niveau, en autonomie. Les chapitres 4 (matrices, NumPy) et 5 (tableaux, pandas) servent dès le chapitre 1.\nCas réels de l’ONS (04_cas_algerie/) : un Beamer de TP par méthode, sur les wilayas et les communes d’Algérie ; les fiches de 04_cas_algerie/fiches/ décrivent chaque fichier de données et ses limites.\n\n\n\n\n\n\n\n\n\n\n\n\nBloc\nSéances\nHeures\n\n\n\n\nCours (introduction, six chapitres, synthèse, révision)\n15\n22 h 30\n\n\nTD à la main\n7\n10 h 30\n\n\nTP sur machine (installation, chapitre 1, cinq méthodes)\n7\n10 h 30\n\n\nRattrapage\n1\n1 h 30"
+  },
+  {
+    "objectID": "programme.html#avant-la-première-séance-en-autonomie",
+    "href": "programme.html#avant-la-première-séance-en-autonomie",
+    "title": "Programme du semestre",
+    "section": "",
+    "text": "À faire\nSupport\nDurée\n\n\n\n\nInstaller R 4.6 et RStudio, créer son premier projet\nguide_rstudio.pdf, étapes 1 à 40\n1 h à 1 h 30\n\n\nFacultatif : installer Python et relier RStudio au Python du cours\nguide_rstudio.pdf, étapes 41 à 46 ; ou guide_vscode.pdf ; ou guide_spyder.pdf\n1 h\n\n\nRevoir les bases de R : calculer, nommer, vecteurs, matrices\nr_polycopie.pdf, chapitres 2 à 4\n2 h"
+  },
+  {
+    "objectID": "programme.html#les-quinze-semaines",
+    "href": "programme.html#les-quinze-semaines",
+    "title": "Programme du semestre",
+    "section": "",
+    "text": "Sem.\nCréneau\nSéance\nSupport\nDurée\nÀ préparer\n\n\n\n\n1\nCours\nC1 Introduction : un tableau, un nuage, cinq méthodes\nbeamer_introduction_clair.pdf\n1 h 30\nRien\n\n\n1\nTP\nInstallation vérifiée ; un projet RStudio, un script, un fichier CSV\nguide_rstudio_beamer_clair.pdf, étapes 29 à 40 ; r_add.pdf, chapitres 1 et 2\n1 h 30\nLe guide RStudio, chez soi\n\n\n2\nCours\nC2 Chapitre 1 (1re partie) : le tableau, les poids, le centre de gravité, les covariances, l’inertie\nbeamer_chapitre_1_clair.pdf, diapositives 2 à 13\n1 h 30\nManuel, introduction générale\n\n\n2\nTD\nSérie 1, exercice 1.1 (à la main)\nFiche td_chapitre_1.pdf ; corrigé : serie_1.pdf\n1 h 30\nalgebre_lineaire.pdf, vecteurs et matrices\n\n\n3\nCours\nC3 Chapitre 1 (2e partie) : réduire, corrélations, distances, Huygens, projeter sur un axe\nbeamer_chapitre_1, diapositives 14 à 23\n1 h 30\nManuel, chapitre 1\n\n\n3\nTP\nSérie 1 : exercice 1.3 sur machine (l’exercice 1.2 à la maison)\nFiche td_chapitre_1.pdf ; r_add.pdf, chapitre 3 (le calcul matriciel des données)\n1 h 30\nL’exercice 1.1\n\n\n4\nCours\nC4 Chapitre 2 (1re partie) : l’ACP, de l’idée de Pearson aux valeurs propres\nbeamer_chapitre_2_clair.pdf, diapositives 2 à 13\n1 h 30\nannexe_b.pdf (valeurs propres)\n\n\n4\nTD\nSérie 2, exercice 2.1 (à la main)\nFiche td_chapitre_2.pdf ; corrigé : serie_2.pdf\n1 h 30\nChapitre 2 du manuel, « Calculer les axes à la main »\n\n\n5\nCours\nC5 Chapitre 2 (2e partie) : composantes, qualité, contributions, cercle des corrélations, éléments supplémentaires\nbeamer_chapitre_2, diapositives 14 à 23\n1 h 30\n—\n\n\n5\nTD\nSérie 2, exercice 2.2 (à la main)\nFiche td_chapitre_2.pdf\n1 h 30\nL’exercice 2.1 ; au besoin, eigen_diag.pdf\n\n\n6\nCours\nC6 Chapitre 3 (1re partie) : profils, indépendance, khi-deux, distance du khi-deux, valeurs propres\nbeamer_chapitre_3_clair.pdf, diapositives 2 à 13\n1 h 30\n—\n\n\n6\nTP\nTP ACP : série 2, exercice 2.3 ; cas de l’ONS (cas 1 et 2)\nFiche td_chapitre_2.pdf ; beamer_cas_acp_clair.pdf ; r_add.pdf, chapitre 4\n1 h 30\nLe cas 3 du Beamer ACP, en travail personnel\n\n\n7\nCours\nC7 Chapitre 3 (2e partie) : axes, formule de transition, plan factoriel, aides, éléments supplémentaires\nbeamer_chapitre_3, diapositives 14 à 25\n1 h 30\n—\n\n\n7\nTD\nSérie 3, exercice 3.1 (à la main) ; l’exercice 3.2 à la maison\nFiche td_chapitre_3.pdf ; corrigé : serie_3.pdf\n1 h 30\nafc_calculs.pdf\n\n\n8\nCours\nC8 Chapitre 4 (1re partie) : tableau disjonctif, tableau de Burt, l’ACM comme AFC, valeurs propres\nbeamer_chapitre_4_clair.pdf, diapositives 2 à 13\n1 h 30\n—\n\n\n8\nTP\nTP AFC : série 3, exercice 3.3 ; cas de l’ONS (cas 1 et 2)\nFiche td_chapitre_3.pdf ; beamer_cas_afc_clair.pdf ; r_add.pdf, chapitre 5\n1 h 30\nLes cas 3 et 4 du Beamer AFC, en travail personnel\n\n\n9\nCours\nC9 Chapitre 4 (2e partie) : coordonnées, relation barycentrique, aides, modalités rares, variables supplémentaires\nbeamer_chapitre_4, diapositives 14 à 25\n1 h 30\n—\n\n\n9\nTD\nSérie 4, exercice 4.1 (à la main) ; l’exercice 4.2 à la maison\nFiche td_chapitre_4.pdf ; corrigé : serie_4.pdf\n1 h 30\nChapitre 4 du manuel, l’exemple du cours\n\n\n10\nCours\nC10 Chapitre 5 (1re partie) : ressemblance, Huygens, Ward, dendrogramme, nombre de classes\nbeamer_chapitre_5_clair.pdf, diapositives 2 à 13\n1 h 30\n—\n\n\n10\nTP\nTP ACM : série 4, exercice 4.3 ; cas de l’ONS\nFiche td_chapitre_4.pdf ; beamer_cas_acm_clair.pdf ; r_add.pdf, chapitre 6\n1 h 30\n—\n\n\n11\nCours\nC11 Chapitre 5 (2e partie) : autres stratégies, silhouette, k-means, consolidation, classer sur les axes\nbeamer_chapitre_5, diapositives 14 à 25\n1 h 30\n—\n\n\n11\nTD\nSérie 5, exercice 5.1 (à la main) ; l’exercice 5.2 à la maison\nFiche td_chapitre_5.pdf ; corrigé : serie_5.pdf\n1 h 30\n—\n\n\n12\nCours\nC12 Chapitre 6 (1re partie) : W et B, le critère, les facteurs, le plan discriminant\nbeamer_chapitre_6_clair.pdf, diapositives 2 à 13\n1 h 30\n—\n\n\n12\nTP\nTP classification : série 5, exercice 5.3 ; cas de l’ONS\nFiche td_chapitre_5.pdf ; beamer_cas_classif_clair.pdf ; r_add.pdf, chapitre 7\n1 h 30\n—\n\n\n13\nCours\nC13 Chapitre 6 (2e partie) : Fisher, score et seuil, Mahalanobis, coûts, validation croisée\nbeamer_chapitre_6, diapositives 14 à 27\n1 h 30\n—\n\n\n13\nTD\nSérie 6, exercice 6.1 (à la main) ; l’exercice 6.2 à la maison\nFiche td_chapitre_6.pdf ; corrigé : serie_6.pdf\n1 h 30\n—\n\n\n14\nCours\nC14 Synthèse : choisir une méthode, enchaîner ACP, classification et AFD\nbeamer_introduction, diapositives 6 et 7 ; manuel, conclusion ; r_add.pdf, chapitre 9 (une étude complète des 48 wilayas)\n1 h 30\nLes six fiches « À retenir » des Beamer\n\n\n14\nTP\nTP AFD : série 6, exercice 6.3 ; cas de l’ONS\nFiche td_chapitre_6.pdf ; beamer_cas_afd_clair.pdf ; r_add.pdf, chapitre 8\n1 h 30\n—\n\n\n15\nCours\nRévision : les exercices à la main des six séries\nSéries 1 à 6 (03_analyse_donnees/series/)\n1 h 30\nLes exercices faits à la maison\n\n\n15\nTD\nRattrapage, questions\n—\n1 h 30\n—\n\n\n\nLes numéros C1 à C14 sont ceux des séances de cours. Chaque chapitre prend deux cours (le chapitre 1 aussi : il pose tout le calcul du semestre), puis deux séances de TD ou de TP. Le TP d’une méthode vient une semaine après la fin de son cours : il suit le cours du chapitre suivant, en salle machine.\nChaque série a trois exercices, aux mêmes numéros que la fiche : deux à la main (60 min chacun) et un TP sur machine (90 min). Un exercice à la main se fait en TD, l’autre à la maison ; tous les corrigés sont dans la série (calcul à la main, R de base, package de référence, Python). Les exercices sont à trois variables ou plus, et chaque matrice s’écrit trois fois : en tableau d’éléments, avec son terme général, puis en nombres."
+  },
+  {
+    "objectID": "programme.html#les-supports-dappui",
+    "href": "programme.html#les-supports-dappui",
+    "title": "Programme du semestre",
+    "section": "",
+    "text": "Manuel (manuel_add.pdf, 493 pages) : la référence de chaque cours ; introduction générale, six chapitres, conclusion, annexes A (glossaire), B (mathématiques), C (R pour l’analyse des données) et D (données mixtes et structurées : AFDM et AFM, hors programme de L3).\nMathématiques (02_mathematiques/) : algebre_lineaire.pdf (vecteurs, matrices, produit scalaire, projection) avec le chapitre 1 ; annexe_b.pdf (le livret de l’annexe B) et eigen_diag.pdf (valeurs propres, diagonalisation, SVD ; une grande banque d’exercices corrigés) avec le chapitre 2 ; afc_calculs.pdf (tableaux de contingence et khi-deux) avec le chapitre 3.\nR et Python pour l’analyse des données (r_add.pdf, python_add.pdf) : les six méthodes en R et en Python, à la main puis avec les packages de référence ; mêmes données, mêmes nombres que le manuel. Le chapitre 10 apprend à écrire un rapport reproductible avec Quarto.\nCours de R et de Python à partir de zéro (01_langages/r/, 01_langages/python/) : la remise à niveau, en autonomie. Les chapitres 4 (matrices, NumPy) et 5 (tableaux, pandas) servent dès le chapitre 1.\nCas réels de l’ONS (04_cas_algerie/) : un Beamer de TP par méthode, sur les wilayas et les communes d’Algérie ; les fiches de 04_cas_algerie/fiches/ décrivent chaque fichier de données et ses limites."
+  },
+  {
+    "objectID": "programme.html#les-volumes",
+    "href": "programme.html#les-volumes",
+    "title": "Programme du semestre",
+    "section": "",
+    "text": "Bloc\nSéances\nHeures\n\n\n\n\nCours (introduction, six chapitres, synthèse, révision)\n15\n22 h 30\n\n\nTD à la main\n7\n10 h 30\n\n\nTP sur machine (installation, chapitre 1, cinq méthodes)\n7\n10 h 30\n\n\nRattrapage\n1\n1 h 30"
+  },
+  {
+    "objectID": "mathematiques.html",
+    "href": "mathematiques.html",
+    "title": "Mathématiques",
+    "section": "",
+    "text": "Les outils d’algèbre linéaire du module, avec l’exemple suivi du cours : vecteurs et matrices, valeurs propres et diagonalisation, tableaux de contingence. Chaque calcul est fait à la main, élément par élément, puis vérifié en R."
+  },
+  {
+    "objectID": "mathematiques.html#les-suppléments-de-calcul",
+    "href": "mathematiques.html#les-suppléments-de-calcul",
+    "title": "Mathématiques",
+    "section": "Les suppléments de calcul",
+    "text": "Les suppléments de calcul\n\n\n\nSupport\nFichiers\n\n\n\n\nAlgèbre linéaire pour l’analyse des donnéesVecteurs, matrices, produit scalaire, projection ; avec le chapitre 1.\nlivret\n\n\nLivret de l’annexe BLes rappels mathématiques du manuel, à part ; avec les chapitres 1 et 2.\nlivret\n\n\nValeurs propres, diagonalisation et SVDLe cours complet et une grande banque d’exercices corrigés ; avec le chapitre 2.\nlivre\n\n\nTableaux de contingence, khi-deux et AFCLe livre de calcul de l’AFC ; avec le chapitre 3.\nlivret"
+  },
+  {
+    "objectID": "fiches/classif_wilayas_2008.html",
+    "href": "fiches/classif_wilayas_2008.html",
+    "title": "Une typologie des wilayas algériennes",
+    "section": "",
+    "text": "Chapitre 5 — Classification ascendante hiérarchique et k-means | Niveau 2 | Fichier : classif_wilayas_2008.csv"
+  },
+  {
+    "objectID": "fiches/classif_wilayas_2008.html#question-économique-ou-sociale",
+    "href": "fiches/classif_wilayas_2008.html#question-économique-ou-sociale",
+    "title": "Une typologie des wilayas algériennes",
+    "section": "1. Question économique ou sociale",
+    "text": "1. Question économique ou sociale\nPeut-on regrouper les 48 wilayas algériennes en un petit nombre de types homogènes du point de vue de leurs conditions démographiques, éducatives et d’équipement ? Combien de types faut-il retenir, et ces types ont-ils un sens territorial ?"
+  },
+  {
+    "objectID": "fiches/classif_wilayas_2008.html#source",
+    "href": "fiches/classif_wilayas_2008.html#source",
+    "title": "Une typologie des wilayas algériennes",
+    "section": "2. Source",
+    "text": "2. Source\nOffice National des Statistiques (ONS), Annuaire Statistique de l’Algérie, édition n° 35, RGPH 2008. Taux d’urbanisation issu d’Armature urbaine 2008, tableau 34.\nLes Espaces de Programmation Territoriale sont institués par la loi n° 2001-20 du 12 décembre 2001 relative à l’aménagement et au développement durable du territoire ; leur composition est reprise de Armature urbaine 2008, p. 12-13."
+  },
+  {
+    "objectID": "fiches/classif_wilayas_2008.html#description-des-données",
+    "href": "fiches/classif_wilayas_2008.html#description-des-données",
+    "title": "Une typologie des wilayas algériennes",
+    "section": "3. Description des données",
+    "text": "3. Description des données\n\nUnité statistique : la wilaya (48 wilayas)\nDimensions du fichier : 48 lignes × 17 colonnes\nPériode de référence : 2008 (recensement)\nCouverture : les 48 wilayas et 13 indicateurs, aucune donnée manquante"
+  },
+  {
+    "objectID": "fiches/classif_wilayas_2008.html#variables",
+    "href": "fiches/classif_wilayas_2008.html#variables",
+    "title": "Une typologie des wilayas algériennes",
+    "section": "4. Variables",
+    "text": "4. Variables\n\n\n\n\n\n\n\n\n\nvariable\ntype\ndescription\nunité / modalités\n\n\n\n\nwilaya_code\nidentifiant\ncode officiel de la wilaya (01 à 48)\n—\n\n\nwilaya\nidentifiant\nnom de la wilaya\n—\n\n\ndensite_hab_km2\nquantitative\ndensité de population résidente\nhab./km²\n\n\ntaille_menage\nquantitative\nnombre moyen de personnes par ménage\npersonnes\n\n\npers_par_logement\nquantitative\nnombre moyen de personnes par logement occupé\npersonnes\n\n\nrapport_masculinite\nquantitative\nhommes pour 100 femmes\nhommes/100 femmes\n\n\ntaux_urbanisation\nquantitative\npart de la population vivant en zone urbaine\n%\n\n\ntaux_activite\nquantitative\nactifs rapportés à la population de 15 ans et plus\n%\n\n\ntaux_alphabetisation\nquantitative\npopulation de 10 ans et plus sachant lire et écrire\n%\n\n\ntaux_scolarisation_6_15\nquantitative\nenfants de 6-15 ans scolarisés sur population scolarisable\n%\n\n\npart_niveau_superieur\nquantitative\npart de la population de 6 ans et plus de niveau supérieur\n%\n\n\npart_sans_instruction\nquantitative\npart de la population de 6 ans et plus sans instruction\n%\n\n\necoles_prim_p10000hab\nquantitative\nécoles primaires pour 10 000 habitants\nécoles/10 000 hab.\n\n\nbureaux_poste_p10000hab\nquantitative\nétablissements postaux pour 10 000 habitants\nbureaux/10 000 hab.\n\n\npart_logements_vacants\nquantitative\nlogements vacants sur parc total\n%\n\n\nept\nqualitative\nEspace de Programmation Territoriale (loi n° 2001-20)\n9 modalités\n\n\nmacro_zone\nqualitative\nregroupement Nord / Hauts Plateaux / Sud\n3 modalités"
+  },
+  {
+    "objectID": "fiches/classif_wilayas_2008.html#préparation-demandée-à-létudiant",
+    "href": "fiches/classif_wilayas_2008.html#préparation-demandée-à-létudiant",
+    "title": "Une typologie des wilayas algériennes",
+    "section": "5. Préparation demandée à l’étudiant",
+    "text": "5. Préparation demandée à l’étudiant\n\nCentrer et réduire les 13 indicateurs. Expliquer ce qui se passerait sans cette étape, compte tenu de l’échelle de la densité.\nChoisir une distance et justifier ce choix.\nDécider du traitement des wilayas atypiques sur la densité."
+  },
+  {
+    "objectID": "fiches/classif_wilayas_2008.html#méthode",
+    "href": "fiches/classif_wilayas_2008.html#méthode",
+    "title": "Une typologie des wilayas algériennes",
+    "section": "6. Méthode",
+    "text": "6. Méthode\nClassification ascendante hiérarchique sur données centrées réduites, critère de Ward, puis k-means sur le même tableau, puis classification sur les premières coordonnées factorielles d’une ACP. Avec 48 individus, le dendrogramme peut être étiqueté par nom de wilaya et lu directement — ce qui est impossible sur un grand jeu de données."
+  },
+  {
+    "objectID": "fiches/classif_wilayas_2008.html#questions-à-traiter",
+    "href": "fiches/classif_wilayas_2008.html#questions-à-traiter",
+    "title": "Une typologie des wilayas algériennes",
+    "section": "7. Questions à traiter",
+    "text": "7. Questions à traiter\n\nConstruire le dendrogramme de Ward et le commenter. Où se situent les sauts d’inertie ?\nRetenir un nombre de classes et le justifier par au moins deux arguments.\nCaractériser chaque classe par les moyennes de ses variables. Donner à chaque classe un nom qui soit défendable.\nAppliquer les k-means avec le même nombre de classes. Comparer les deux partitions par une table de confusion et un indice d’accord.\nLes k-means dépendent de l’initialisation. Relancer plusieurs fois : la partition est-elle stable ?\nRéaliser une ACP, conserver les premiers axes, et refaire la CAH sur les coordonnées factorielles. Qu’apporte ce détour ? Que perd-on en éliminant les derniers axes ?\nCroiser votre partition avec la variable macro_zone présente dans le fichier. Votre typologie statistique recoupe-t-elle la géographie ? Attention : ce croisement est une validation externe, pas une étape de la classification."
+  },
+  {
+    "objectID": "fiches/classif_wilayas_2008.html#points-dattention",
+    "href": "fiches/classif_wilayas_2008.html#points-dattention",
+    "title": "Une typologie des wilayas algériennes",
+    "section": "8. Points d’attention",
+    "text": "8. Points d’attention\n\nLa variable macro_zone et la variable ept ne doivent pas entrer dans le calcul des distances : ce sont des variables de validation externe. Les inclure rendrait le croisement final circulaire.\nLe critère de Ward suppose une distance euclidienne : ne l’associez pas à une autre distance sans le justifier.\nUne partition n’est pas un résultat objectif : elle dépend de la distance, du critère d’agrégation, de la standardisation et du nombre de classes. Explicitez ces quatre choix.\nAucune variable de revenu n’existe par wilaya en Algérie : vos classes décrivent des conditions de vie et d’équipement, pas des niveaux de richesse.\n\n\nContrôles effectués à la construction du fichier : mêmes indicateurs que le cas ACP-1, contrôlés sur les totaux publiés ; le fichier ajoute les variables de validation externe ept et macro_zone"
+  },
+  {
+    "objectID": "fiches/acp_wilayas_2017_initiation.html",
+    "href": "fiches/acp_wilayas_2017_initiation.html",
+    "title": "Six indicateurs d’équipement des wilayas en 2017 : une première ACP",
+    "section": "",
+    "text": "Chapitre 2 — Analyse en composantes principales | Niveau 1 | Fichier : acp_wilayas_2017_initiation.csv"
+  },
+  {
+    "objectID": "fiches/acp_wilayas_2017_initiation.html#question-économique-ou-sociale",
+    "href": "fiches/acp_wilayas_2017_initiation.html#question-économique-ou-sociale",
+    "title": "Six indicateurs d’équipement des wilayas en 2017 : une première ACP",
+    "section": "1. Question économique ou sociale",
+    "text": "1. Question économique ou sociale\nSix indicateurs simples décrivent l’équipement routier, scolaire, sanitaire et postal des wilayas en 2017. Peut-on résumer ces six mesures par deux axes, et que disent-ils de l’inégalité d’équipement du territoire algérien ?"
+  },
+  {
+    "objectID": "fiches/acp_wilayas_2017_initiation.html#source",
+    "href": "fiches/acp_wilayas_2017_initiation.html#source",
+    "title": "Six indicateurs d’équipement des wilayas en 2017 : une première ACP",
+    "section": "2. Source",
+    "text": "2. Source\nOffice National des Statistiques (ONS), Annuaire Statistique de l’Algérie, édition n° 35, chapitres VI, VII, XIV et XV."
+  },
+  {
+    "objectID": "fiches/acp_wilayas_2017_initiation.html#description-des-données",
+    "href": "fiches/acp_wilayas_2017_initiation.html#description-des-données",
+    "title": "Six indicateurs d’équipement des wilayas en 2017 : une première ACP",
+    "section": "3. Description des données",
+    "text": "3. Description des données\n\nUnité statistique : la wilaya (48 wilayas)\nDimensions du fichier : 48 lignes × 8 colonnes\nPériode de référence : 2017\nCouverture : les 48 wilayas, aucune donnée manquante"
+  },
+  {
+    "objectID": "fiches/acp_wilayas_2017_initiation.html#variables",
+    "href": "fiches/acp_wilayas_2017_initiation.html#variables",
+    "title": "Six indicateurs d’équipement des wilayas en 2017 : une première ACP",
+    "section": "4. Variables",
+    "text": "4. Variables\n\n\n\n\n\n\n\n\n\nvariable\ntype\ndescription\nunité / modalités\n\n\n\n\nwilaya_code\nidentifiant\ncode officiel de la wilaya (01 à 48)\n—\n\n\nwilaya\nidentifiant\nnom de la wilaya\n—\n\n\nroad_density_km_per_100km2\nquantitative\nroad density km per 100km2\n—\n\n\nroad_paved_share\nquantitative\nroad paved share\n—\n\n\npupil_teacher_ratio_primary\nquantitative\npupil teacher ratio primary\n—\n\n\npupils_per_primary_school\nquantitative\npupils per primary school\n—\n\n\ninfant_mortality_rate\nquantitative\ninfant mortality rate\n—\n\n\npost_offices_per_10000_pop2008\nquantitative\npost offices per 10000 pop2008\n—"
+  },
+  {
+    "objectID": "fiches/acp_wilayas_2017_initiation.html#préparation-demandée-à-létudiant",
+    "href": "fiches/acp_wilayas_2017_initiation.html#préparation-demandée-à-létudiant",
+    "title": "Six indicateurs d’équipement des wilayas en 2017 : une première ACP",
+    "section": "5. Préparation demandée à l’étudiant",
+    "text": "5. Préparation demandée à l’étudiant\n\nCharger le fichier, vérifier les dimensions et les unités.\nCalculer moyennes, écarts-types et coefficients de variation. Quel indicateur est le plus inégalement réparti ?\nCentrer et réduire les variables, et expliquer pourquoi c’est nécessaire ici."
+  },
+  {
+    "objectID": "fiches/acp_wilayas_2017_initiation.html#méthode",
+    "href": "fiches/acp_wilayas_2017_initiation.html#méthode",
+    "title": "Six indicateurs d’équipement des wilayas en 2017 : une première ACP",
+    "section": "6. Méthode",
+    "text": "6. Méthode\nACP normée, six variables, 48 individus. Le format réduit permet de refaire à la main les étapes du calcul : matrice de corrélation, valeurs propres, vecteurs propres, coordonnées des individus."
+  },
+  {
+    "objectID": "fiches/acp_wilayas_2017_initiation.html#questions-à-traiter",
+    "href": "fiches/acp_wilayas_2017_initiation.html#questions-à-traiter",
+    "title": "Six indicateurs d’équipement des wilayas en 2017 : une première ACP",
+    "section": "7. Questions à traiter",
+    "text": "7. Questions à traiter\n\nÉcrire la matrice des corrélations et commenter les liaisons les plus fortes.\nCalculer les valeurs propres. Quelle part d’inertie porte le premier axe ?\nTracer le cercle des corrélations et interpréter les deux premiers axes.\nPlacer les wilayas sur le premier plan factoriel et repérer les plus atypiques.\nUne wilaya bien équipée en routes l’est-elle aussi en écoles ? Répondre à partir de l’analyse, pas d’une intuition."
+  },
+  {
+    "objectID": "fiches/acp_wilayas_2017_initiation.html#points-dattention",
+    "href": "fiches/acp_wilayas_2017_initiation.html#points-dattention",
+    "title": "Six indicateurs d’équipement des wilayas en 2017 : une première ACP",
+    "section": "8. Points d’attention",
+    "text": "8. Points d’attention\n\nLa part de routes revêtues et la densité routière mesurent deux choses distinctes : la qualité du réseau et son étendue rapportée à la surface. Ne les confondez pas.\nLa mortalité infantile est un indicateur de résultat sanitaire, les autres sont des indicateurs de moyens. Un axe qui les oppose n’est pas surprenant.\nUn nombre d’écoles ou de bureaux de poste par habitant ne mesure ni la qualité du service ni son accessibilité réelle.\n\n\nContrôles effectués à la construction du fichier : indicateurs repris de la base analytique wilaya, couverture vérifiée à 48/48"
+  },
+  {
+    "objectID": "fiches/afc_hotellerie_wilaya_2016.html",
+    "href": "fiches/afc_hotellerie_wilaya_2016.html",
+    "title": "Structure de la fréquentation hôtelière par catégorie et par wilaya",
+    "section": "",
+    "text": "Chapitre 3 — Analyse factorielle des correspondances | Niveau 2 | Fichier : afc_hotellerie_wilaya_2016.csv"
+  },
+  {
+    "objectID": "fiches/afc_hotellerie_wilaya_2016.html#question-économique-ou-sociale",
+    "href": "fiches/afc_hotellerie_wilaya_2016.html#question-économique-ou-sociale",
+    "title": "Structure de la fréquentation hôtelière par catégorie et par wilaya",
+    "section": "1. Question économique ou sociale",
+    "text": "1. Question économique ou sociale\nLes arrivées hôtelières se répartissent entre six catégories d’établissements, des hôtels cinq étoiles aux établissements non classés. Chaque wilaya a-t-elle sa propre structure d’accueil ? Peut-on distinguer, sur la seule base de cette répartition, un tourisme d’affaires métropolitain, un tourisme balnéaire et un tourisme saharien ?\nUn second fichier, identique pour l’année 2010, permet de demander si cette structure s’est déformée en six ans."
+  },
+  {
+    "objectID": "fiches/afc_hotellerie_wilaya_2016.html#source",
+    "href": "fiches/afc_hotellerie_wilaya_2016.html#source",
+    "title": "Structure de la fréquentation hôtelière par catégorie et par wilaya",
+    "section": "2. Source",
+    "text": "2. Source\nOffice National des Statistiques (ONS), Annuaire Statistique de l’Algérie, édition n° 35, chapitre XVI (Tourisme) ; édition n° 31 pour l’année 2010."
+  },
+  {
+    "objectID": "fiches/afc_hotellerie_wilaya_2016.html#description-des-données",
+    "href": "fiches/afc_hotellerie_wilaya_2016.html#description-des-données",
+    "title": "Structure de la fréquentation hôtelière par catégorie et par wilaya",
+    "section": "3. Description des données",
+    "text": "3. Description des données\n\nUnité statistique : le croisement wilaya × catégorie d’établissement\nDimensions du fichier : 48 lignes × 8 colonnes\nPériode de référence : 2016 (fichier principal) et 2010 (fichier de comparaison)\nCouverture : 48 wilayas × 6 catégories ; 4 320 180 arrivées en 2016 et 3 527 977 en 2010 ; cases nulles présentes et réelles"
+  },
+  {
+    "objectID": "fiches/afc_hotellerie_wilaya_2016.html#variables",
+    "href": "fiches/afc_hotellerie_wilaya_2016.html#variables",
+    "title": "Structure de la fréquentation hôtelière par catégorie et par wilaya",
+    "section": "4. Variables",
+    "text": "4. Variables\n\n\n\n\n\n\n\n\n\nvariable\ntype\ndescription\nunité / modalités\n\n\n\n\nwilaya_code\nidentifiant\ncode officiel de la wilaya (01 à 48)\n—\n\n\nwilaya\nidentifiant\nnom de la wilaya\n—\n\n\n1star\neffectif\narrivées dans les hôtels 1 étoile\narrivées\n\n\n2star\neffectif\narrivées dans les hôtels 2 étoiles\narrivées\n\n\n3star\neffectif\narrivées dans les hôtels 3 étoiles\narrivées\n\n\n4star\neffectif\narrivées dans les hôtels 4 étoiles\narrivées\n\n\n5star\neffectif\narrivées dans les hôtels 5 étoiles\narrivées\n\n\nunclassified\neffectif\narrivées dans les établissements non classés\narrivées"
+  },
+  {
+    "objectID": "fiches/afc_hotellerie_wilaya_2016.html#préparation-demandée-à-létudiant",
+    "href": "fiches/afc_hotellerie_wilaya_2016.html#préparation-demandée-à-létudiant",
+    "title": "Structure de la fréquentation hôtelière par catégorie et par wilaya",
+    "section": "5. Préparation demandée à l’étudiant",
+    "text": "5. Préparation demandée à l’étudiant\n\nRepérer les zéros du tableau et distinguer un zéro réel (aucun hôtel de cette catégorie dans la wilaya) d’une donnée manquante. Ici les zéros sont réels : que faut-il en faire en AFC ?\nCalculer les marges : quelles catégories dominent l’offre nationale ?\nRepérer les wilayas à très faible effectif total, dont le profil est instable."
+  },
+  {
+    "objectID": "fiches/afc_hotellerie_wilaya_2016.html#méthode",
+    "href": "fiches/afc_hotellerie_wilaya_2016.html#méthode",
+    "title": "Structure de la fréquentation hôtelière par catégorie et par wilaya",
+    "section": "6. Méthode",
+    "text": "6. Méthode\nAFC sur le tableau 48 × 6 de l’année 2016, puis reprise de l’analyse sur 2010. Les wilayas de faible effectif pourront être mises en individus supplémentaires pour tester la robustesse."
+  },
+  {
+    "objectID": "fiches/afc_hotellerie_wilaya_2016.html#questions-à-traiter",
+    "href": "fiches/afc_hotellerie_wilaya_2016.html#questions-à-traiter",
+    "title": "Structure de la fréquentation hôtelière par catégorie et par wilaya",
+    "section": "7. Questions à traiter",
+    "text": "7. Questions à traiter\n\nLe khi-deux d’indépendance est très élevé. Pourquoi ce résultat était-il attendu, et pourquoi n’est-il pas en lui-même informatif ?\nInterpréter les deux premiers axes en termes de catégories d’hébergement.\nQuelles wilayas ont le profil le plus atypique ? Ce caractère atypique tient-il à leur structure ou à leur faible effectif ?\nMettre en supplémentaires les wilayas dont le total d’arrivées est le plus faible et refaire l’analyse. Les axes sont-ils stables ?\nRefaire l’AFC sur 2010. La structure de l’offre s’est-elle déformée ? Comment comparer rigoureusement deux AFC réalisées sur deux tableaux distincts ?"
+  },
+  {
+    "objectID": "fiches/afc_hotellerie_wilaya_2016.html#points-dattention",
+    "href": "fiches/afc_hotellerie_wilaya_2016.html#points-dattention",
+    "title": "Structure de la fréquentation hôtelière par catégorie et par wilaya",
+    "section": "8. Points d’attention",
+    "text": "8. Points d’attention\n\nUn profil calculé sur quelques centaines d’arrivées est très instable : une wilaya peut apparaître extrême simplement parce que son effectif est faible.\nLa catégorie « non classé » est hétérogène par construction : elle regroupe des établissements qui n’ont pas été classés, pour des raisons diverses.\nLes arrivées ne mesurent ni les nuitées, ni les recettes, ni la fréquentation touristique réelle : une partie de la clientèle hôtelière algérienne voyage pour affaires.\nComparer deux AFC ne se fait pas en superposant les graphiques : les axes ne sont pas les mêmes objets d’une analyse à l’autre.\n\n\nContrôles effectués à la construction du fichier : pour les deux années et pour chacune des 48 wilayas, la somme des six catégories reproduit exactement le total publié dans le tableau source"
+  },
+  {
+    "objectID": "fiches/afc_activite_wilaya_2008.html",
+    "href": "fiches/afc_activite_wilaya_2008.html",
+    "title": "Situation individuelle de la population de 15 ans et plus : structures wilayales",
+    "section": "",
+    "text": "Chapitre 3 — Analyse factorielle des correspondances | Niveau 2 | Fichier : afc_activite_wilaya_2008.csv"
+  },
+  {
+    "objectID": "fiches/afc_activite_wilaya_2008.html#question-économique-ou-sociale",
+    "href": "fiches/afc_activite_wilaya_2008.html#question-économique-ou-sociale",
+    "title": "Situation individuelle de la population de 15 ans et plus : structures wilayales",
+    "section": "1. Question économique ou sociale",
+    "text": "1. Question économique ou sociale\nAu recensement de 2008, toute personne de 15 ans et plus est classée dans une situation individuelle : active, femme au foyer, étudiant, retraité, pensionné, autre inactif, ou non déclarée. La répartition entre ces sept situations varie fortement d’une wilaya à l’autre. Quelles wilayas se ressemblent par leur structure d’activité, et quelles situations individuelles sont associées à quels territoires ?\nLa question n’est pas « où y a-t-il le plus d’actifs ? » — c’est une question de niveau. L’AFC pose une question de structure : à taille de population donnée, quelles configurations d’activité et d’inactivité se rencontrent ensemble ?"
+  },
+  {
+    "objectID": "fiches/afc_activite_wilaya_2008.html#source",
+    "href": "fiches/afc_activite_wilaya_2008.html#source",
+    "title": "Situation individuelle de la population de 15 ans et plus : structures wilayales",
+    "section": "2. Source",
+    "text": "2. Source\nOffice National des Statistiques (ONS), Annuaire Statistique de l’Algérie, édition n° 35, chapitre III (Démographie) et chapitre IV (Habitat), résultats du Recensement Général de la Population et de l’Habitat (RGPH) 2008. Tableau 23 du chapitre III."
+  },
+  {
+    "objectID": "fiches/afc_activite_wilaya_2008.html#description-des-données",
+    "href": "fiches/afc_activite_wilaya_2008.html#description-des-données",
+    "title": "Situation individuelle de la population de 15 ans et plus : structures wilayales",
+    "section": "3. Description des données",
+    "text": "3. Description des données\n\nUnité statistique : le croisement wilaya × situation individuelle\nDimensions du fichier : 48 lignes × 9 colonnes\nPériode de référence : 2008 (recensement)\nCouverture : 48 wilayas × 7 modalités, soit 24 492 991 personnes de 15 ans et plus ; tableau complet, aucune case manquante"
+  },
+  {
+    "objectID": "fiches/afc_activite_wilaya_2008.html#variables",
+    "href": "fiches/afc_activite_wilaya_2008.html#variables",
+    "title": "Situation individuelle de la population de 15 ans et plus : structures wilayales",
+    "section": "4. Variables",
+    "text": "4. Variables\n\n\n\n\n\n\n\n\n\nvariable\ntype\ndescription\nunité / modalités\n\n\n\n\nwilaya_code\nidentifiant\ncode officiel de la wilaya (01 à 48)\n—\n\n\nwilaya\nidentifiant\nnom de la wilaya\n—\n\n\nactifs\neffectif\npersonnes actives (occupées ou au chômage)\npersonnes\n\n\nfemmes_au_foyer\neffectif\nfemmes au foyer\npersonnes\n\n\netudiants_ecoliers\neffectif\nétudiants et écoliers de 15 ans et plus\npersonnes\n\n\nretraites\neffectif\nretraités\npersonnes\n\n\npensionnes\neffectif\npensionnés\npersonnes\n\n\nautres_inactifs\neffectif\nautres inactifs\npersonnes\n\n\nnon_declares\neffectif\nsituation individuelle non déclarée\npersonnes"
+  },
+  {
+    "objectID": "fiches/afc_activite_wilaya_2008.html#préparation-demandée-à-létudiant",
+    "href": "fiches/afc_activite_wilaya_2008.html#préparation-demandée-à-létudiant",
+    "title": "Situation individuelle de la population de 15 ans et plus : structures wilayales",
+    "section": "5. Préparation demandée à l’étudiant",
+    "text": "5. Préparation demandée à l’étudiant\n\nVérifier que le tableau est bien un tableau de contingence : effectifs entiers positifs, modalités exhaustives et mutuellement exclusives.\nCalculer les marges en ligne et en colonne, puis les profils-lignes et les profils-colonnes.\nCalculer le tableau des effectifs théoriques d’indépendance et le khi-deux.\nDécider du sort de la modalité « non déclarés » : très faible effectif, sans contenu substantiel. La conserver, la mettre en supplémentaire ou l’écarter — et justifier."
+  },
+  {
+    "objectID": "fiches/afc_activite_wilaya_2008.html#méthode",
+    "href": "fiches/afc_activite_wilaya_2008.html#méthode",
+    "title": "Situation individuelle de la population de 15 ans et plus : structures wilayales",
+    "section": "6. Méthode",
+    "text": "6. Méthode\nAnalyse factorielle des correspondances sur le tableau 48 × 7. L’inertie totale est égale au khi-deux divisé par l’effectif total : le lien entre test d’indépendance et AFC doit être établi explicitement avant toute interprétation graphique."
+  },
+  {
+    "objectID": "fiches/afc_activite_wilaya_2008.html#questions-à-traiter",
+    "href": "fiches/afc_activite_wilaya_2008.html#questions-à-traiter",
+    "title": "Situation individuelle de la population de 15 ans et plus : structures wilayales",
+    "section": "7. Questions à traiter",
+    "text": "7. Questions à traiter\n\nTester l’indépendance entre wilaya et situation individuelle. Que vaut l’inertie totale, et quel est son lien exact avec la statistique du khi-deux ?\nCombien d’axes l’AFC peut-elle produire au maximum ici ? Justifier par la dimension du tableau.\nInterpréter le premier axe du côté des modalités, puis du côté des wilayas. Les deux lectures se répondent-elles ?\nQuelles modalités contribuent le plus à l’inertie du premier axe ? Une modalité de faible masse peut-elle dominer un axe, et pourquoi ?\nSur le plan (1,2), commenter la proximité entre une wilaya et une modalité. Rappeler ce que cette proximité signifie exactement en représentation simultanée — et ce qu’elle ne signifie pas.\nLa modalité « femmes au foyer » structure-t-elle un axe ? Proposer une interprétation socio-économique prudente.\nRefaire l’analyse sans la modalité « non déclarés ». Les conclusions changent-elles ?"
+  },
+  {
+    "objectID": "fiches/afc_activite_wilaya_2008.html#points-dattention",
+    "href": "fiches/afc_activite_wilaya_2008.html#points-dattention",
+    "title": "Situation individuelle de la population de 15 ans et plus : structures wilayales",
+    "section": "8. Points d’attention",
+    "text": "8. Points d’attention\n\nLa colonne « taux d’activité » du tableau source n’est pas une modalité : c’est un rapport. Elle a été exclue du fichier, et elle ne doit jamais être réintroduite dans un tableau de contingence.\nEn représentation simultanée, la proximité entre un point-ligne et un point-colonne s’interprète en termes d’écart à l’indépendance, jamais comme une distance euclidienne ordinaire.\n« Actif » au sens du recensement inclut les chômeurs. Un taux d’activité élevé ne signifie pas un emploi abondant.\nLes effectifs sont très inégaux entre wilayas : Alger pèse beaucoup plus qu’Illizi. L’AFC pondère les profils par ces masses, ce qui est voulu, mais doit être dit.\n\n\nContrôles effectués à la construction du fichier : pour chacune des 48 wilayas, la somme des 7 modalités reproduit la population de 15 ans et plus publiée dans le même tableau (écart relatif maximal 3 × 10⁻⁵, imputable aux arrondis de publication)"
+  },
+  {
+    "objectID": "fiches/afc_transition_communes_1998_2008.html",
+    "href": "fiches/afc_transition_communes_1998_2008.html",
+    "title": "La mobilité des communes entre classes d’urbanisation, 1998-2008",
+    "section": "",
+    "text": "Chapitre 3 — Analyse factorielle des correspondances | Niveau 1 | Fichier : afc_transition_communes_1998_2008.csv"
+  },
+  {
+    "objectID": "fiches/afc_transition_communes_1998_2008.html#question-économique-ou-sociale",
+    "href": "fiches/afc_transition_communes_1998_2008.html#question-économique-ou-sociale",
+    "title": "La mobilité des communes entre classes d’urbanisation, 1998-2008",
+    "section": "1. Question économique ou sociale",
+    "text": "1. Question économique ou sociale\nL’ONS classe chaque commune algérienne selon son degré d’urbanisation, en cinq classes allant d’entièrement rurale à entièrement urbanisée. En croisant la classe de 1998 et celle de 2008, on obtient une matrice de transition : combien de communes ont changé de statut, dans quel sens, et les mouvements sont-ils symétriques ?"
+  },
+  {
+    "objectID": "fiches/afc_transition_communes_1998_2008.html#source",
+    "href": "fiches/afc_transition_communes_1998_2008.html#source",
+    "title": "La mobilité des communes entre classes d’urbanisation, 1998-2008",
+    "section": "2. Source",
+    "text": "2. Source\nOffice National des Statistiques (ONS), Armature urbaine 2008, Collections Statistiques n° 163/2011, série S : Statistiques Sociales. Tableau 46, effectifs de communes."
+  },
+  {
+    "objectID": "fiches/afc_transition_communes_1998_2008.html#description-des-données",
+    "href": "fiches/afc_transition_communes_1998_2008.html#description-des-données",
+    "title": "La mobilité des communes entre classes d’urbanisation, 1998-2008",
+    "section": "3. Description des données",
+    "text": "3. Description des données\n\nUnité statistique : la commune, classée selon son degré d’urbanisation aux deux dates\nDimensions du fichier : 5 lignes × 6 colonnes\nPériode de référence : 1998 et 2008 (deux recensements)\nCouverture : 1 541 communes réparties dans une matrice 5 × 5"
+  },
+  {
+    "objectID": "fiches/afc_transition_communes_1998_2008.html#variables",
+    "href": "fiches/afc_transition_communes_1998_2008.html#variables",
+    "title": "La mobilité des communes entre classes d’urbanisation, 1998-2008",
+    "section": "4. Variables",
+    "text": "4. Variables\n\n\n\n\n\n\n\n\n\nvariable\ntype\ndescription\nunité / modalités\n\n\n\n\nclasse_1998\nqualitative\nclasse d’urbanisation de la commune en 1998 (E.R, P.R, MI, P.U, E.U)\n5 modalités\n\n\nE.R\neffectif\ncommunes classées entièrement rurales en 2008\nnombre de communes\n\n\nP.R\neffectif\ncommunes à prédominance rurale en 2008 (taux d’urbanisation &lt; 45 %)\nnombre de communes\n\n\nMI\neffectif\ncommunes mixtes en 2008 (taux d’urbanisation de 45 à 75 %)\nnombre de communes\n\n\nP.U\neffectif\ncommunes à prédominance urbaine en 2008 (taux d’urbanisation &gt; 75 %)\nnombre de communes\n\n\nE.U\neffectif\ncommunes entièrement urbanisées en 2008\nnombre de communes"
+  },
+  {
+    "objectID": "fiches/afc_transition_communes_1998_2008.html#préparation-demandée-à-létudiant",
+    "href": "fiches/afc_transition_communes_1998_2008.html#préparation-demandée-à-létudiant",
+    "title": "La mobilité des communes entre classes d’urbanisation, 1998-2008",
+    "section": "5. Préparation demandée à l’étudiant",
+    "text": "5. Préparation demandée à l’étudiant\n\nLire la matrice : identifier la diagonale (communes stables), le triangle supérieur et le triangle inférieur. Que représente chacun ?\nCalculer les marges 1998 et 2008 et comparer les deux distributions.\nCalculer les profils-lignes : parmi les communes entièrement rurales en 1998, quelle proportion l’est restée ?\nRepérer les cases nulles. Sont-elles des zéros d’échantillon ou des impossibilités ?"
+  },
+  {
+    "objectID": "fiches/afc_transition_communes_1998_2008.html#méthode",
+    "href": "fiches/afc_transition_communes_1998_2008.html#méthode",
+    "title": "La mobilité des communes entre classes d’urbanisation, 1998-2008",
+    "section": "6. Méthode",
+    "text": "6. Méthode\nAFC sur une matrice carrée 5 × 5 dont les deux dimensions ont les mêmes modalités, dans le même ordre. C’est un cas particulier instructif : la très forte diagonale domine l’écart à l’indépendance, et les modalités sont ordonnées."
+  },
+  {
+    "objectID": "fiches/afc_transition_communes_1998_2008.html#questions-à-traiter",
+    "href": "fiches/afc_transition_communes_1998_2008.html#questions-à-traiter",
+    "title": "La mobilité des communes entre classes d’urbanisation, 1998-2008",
+    "section": "7. Questions à traiter",
+    "text": "7. Questions à traiter\n\nCalculer le khi-deux et l’inertie totale. Quelle part de l’écart à l’indépendance provient de la seule diagonale ?\nCombien d’axes au maximum pour un tableau 5 × 5 ?\nRéaliser l’AFC et interpréter le premier axe. Retrouve-t-on l’ordre des classes ?\nLe second axe présente-t-il une forme parabolique ? Relier au caractère ordonné des modalités.\nLes points-lignes et les points-colonnes de même intitulé sont-ils proches ? Que traduirait leur éloignement ?\nLa matrice est très asymétrique : les transitions vers plus d’urbain sont nombreuses, l’inverse presque inexistant. L’AFC rend-elle compte de cette asymétrie ? Sinon, quel autre outil faudrait-il mobiliser ?"
+  },
+  {
+    "objectID": "fiches/afc_transition_communes_1998_2008.html#points-dattention",
+    "href": "fiches/afc_transition_communes_1998_2008.html#points-dattention",
+    "title": "La mobilité des communes entre classes d’urbanisation, 1998-2008",
+    "section": "8. Points d’attention",
+    "text": "8. Points d’attention\n\nLes cases nulles du triangle inférieur ne sont pas des données manquantes : la classification ONS rend le retour au statut entièrement rural pratiquement impossible sur dix ans.\nLa classe d’une commune dépend d’un seuil appliqué à son taux d’urbanisation. Une commune peut changer de classe pour une variation minime autour du seuil : le changement de statut n’est pas synonyme de transformation profonde.\nAvec seulement 25 cases, chaque case pèse lourd. Vérifiez la contribution de chacune avant d’interpréter un axe.\n\n\nContrôles effectués à la construction du fichier : la matrice est recalculée à partir des lignes communales de l’annexe de la même publication, sans la ligne que la source imprime deux fois (LARBAA, copie de BOUFARIK) : les 25 cases coïncident alors exactement avec le tableau 46 publié (n = 1 541)"
+  },
+  {
+    "objectID": "fiches/classif_tourisme_wilayas_2016.html",
+    "href": "fiches/classif_tourisme_wilayas_2016.html",
+    "title": "Une typologie touristique des wilayas à partir de la structure de l’hébergement",
+    "section": "",
+    "text": "Chapitre 5 — Classification | Niveau 1 | Fichier : classif_tourisme_wilayas_2016.csv"
+  },
+  {
+    "objectID": "fiches/classif_tourisme_wilayas_2016.html#question-économique-ou-sociale",
+    "href": "fiches/classif_tourisme_wilayas_2016.html#question-économique-ou-sociale",
+    "title": "Une typologie touristique des wilayas à partir de la structure de l’hébergement",
+    "section": "1. Question économique ou sociale",
+    "text": "1. Question économique ou sociale\nEn ne connaissant d’une wilaya que la répartition en pourcentage de ses arrivées hôtelières entre six catégories d’établissements, peut-on reconstituer des types de destinations touristiques ?"
+  },
+  {
+    "objectID": "fiches/classif_tourisme_wilayas_2016.html#source",
+    "href": "fiches/classif_tourisme_wilayas_2016.html#source",
+    "title": "Une typologie touristique des wilayas à partir de la structure de l’hébergement",
+    "section": "2. Source",
+    "text": "2. Source\nOffice National des Statistiques (ONS), Annuaire Statistique de l’Algérie, édition n° 35, chapitre XVI (Tourisme), année 2016."
+  },
+  {
+    "objectID": "fiches/classif_tourisme_wilayas_2016.html#description-des-données",
+    "href": "fiches/classif_tourisme_wilayas_2016.html#description-des-données",
+    "title": "Une typologie touristique des wilayas à partir de la structure de l’hébergement",
+    "section": "3. Description des données",
+    "text": "3. Description des données\n\nUnité statistique : la wilaya (48 wilayas)\nDimensions du fichier : 48 lignes × 8 colonnes\nPériode de référence : 2016\nCouverture : les 48 wilayas ; les six parts somment à 100 % par construction"
+  },
+  {
+    "objectID": "fiches/classif_tourisme_wilayas_2016.html#variables",
+    "href": "fiches/classif_tourisme_wilayas_2016.html#variables",
+    "title": "Une typologie touristique des wilayas à partir de la structure de l’hébergement",
+    "section": "4. Variables",
+    "text": "4. Variables\n\n\n\n\n\n\n\n\n\nvariable\ntype\ndescription\nunité / modalités\n\n\n\n\nwilaya_code\nidentifiant\ncode officiel de la wilaya (01 à 48)\n—\n\n\nwilaya\nidentifiant\nnom de la wilaya\n—\n\n\npart_1star_pct\nquantitative\npart 1star pct\n—\n\n\npart_2star_pct\nquantitative\npart 2star pct\n—\n\n\npart_3star_pct\nquantitative\npart 3star pct\n—\n\n\npart_4star_pct\nquantitative\npart 4star pct\n—\n\n\npart_5star_pct\nquantitative\npart 5star pct\n—\n\n\npart_unclassified_pct\nquantitative\npart unclassified pct\n—"
+  },
+  {
+    "objectID": "fiches/classif_tourisme_wilayas_2016.html#préparation-demandée-à-létudiant",
+    "href": "fiches/classif_tourisme_wilayas_2016.html#préparation-demandée-à-létudiant",
+    "title": "Une typologie touristique des wilayas à partir de la structure de l’hébergement",
+    "section": "5. Préparation demandée à l’étudiant",
+    "text": "5. Préparation demandée à l’étudiant\n\nVérifier que les six parts somment bien à 100 % pour chaque wilaya.\nObserver que les variables sont des parts d’un même total : elles sont donc liées par une contrainte. Quelle conséquence pour le calcul des distances ?\nDécider s’il faut standardiser des variables déjà exprimées dans la même unité."
+  },
+  {
+    "objectID": "fiches/classif_tourisme_wilayas_2016.html#méthode",
+    "href": "fiches/classif_tourisme_wilayas_2016.html#méthode",
+    "title": "Une typologie touristique des wilayas à partir de la structure de l’hébergement",
+    "section": "6. Méthode",
+    "text": "6. Méthode\nCAH de Ward sur les six parts, puis k-means. Jeu de données volontairement petit : six variables, 48 individus, unité commune — pour se concentrer sur la lecture du dendrogramme et la caractérisation des classes."
+  },
+  {
+    "objectID": "fiches/classif_tourisme_wilayas_2016.html#questions-à-traiter",
+    "href": "fiches/classif_tourisme_wilayas_2016.html#questions-à-traiter",
+    "title": "Une typologie touristique des wilayas à partir de la structure de l’hébergement",
+    "section": "7. Questions à traiter",
+    "text": "7. Questions à traiter\n\nFaut-il centrer et réduire ici ? Argumenter dans les deux sens et trancher.\nConstruire le dendrogramme et proposer un nombre de classes.\nCaractériser chaque classe par ses parts moyennes et lui donner un nom touristique.\nLocaliser les classes sur une carte mentale du pays : reconnaît-on le littoral, les grandes villes, le Sud ?\nLes six parts étant liées par une contrainte de somme, une classe définie par une part élevée dans une catégorie l’est nécessairement par des parts faibles ailleurs. En quoi cela limite-t-il l’interprétation ?"
+  },
+  {
+    "objectID": "fiches/classif_tourisme_wilayas_2016.html#points-dattention",
+    "href": "fiches/classif_tourisme_wilayas_2016.html#points-dattention",
+    "title": "Une typologie touristique des wilayas à partir de la structure de l’hébergement",
+    "section": "8. Points d’attention",
+    "text": "8. Points d’attention\n\nCes données sont des structures, pas des niveaux : une wilaya avec 100 % d’arrivées en établissements non classés peut n’en avoir reçu que quelques centaines.\nLes wilayas de très faible fréquentation ont des parts instables. Il est légitime de les écarter ou de les traiter à part, à condition de le dire.\nNe concluez pas de cette typologie à une hiérarchie de développement touristique : la structure de l’hébergement n’est pas une mesure de performance.\n\n\nContrôles effectués à la construction du fichier : parts calculées à partir des effectifs d’arrivées dont la somme reproduit exactement, pour les 48 wilayas, le total publié dans le tableau source"
+  },
+  {
+    "objectID": "fiches/acm_communes_2008.html",
+    "href": "fiches/acm_communes_2008.html",
+    "title": "Trajectoires d’urbanisation des 1 541 communes algériennes",
+    "section": "",
+    "text": "Chapitre 4 — Analyse des correspondances multiples | Niveau 3 | Fichier : acm_communes_2008.csv"
+  },
+  {
+    "objectID": "fiches/acm_communes_2008.html#question-économique-ou-sociale",
+    "href": "fiches/acm_communes_2008.html#question-économique-ou-sociale",
+    "title": "Trajectoires d’urbanisation des 1 541 communes algériennes",
+    "section": "1. Question économique ou sociale",
+    "text": "1. Question économique ou sociale\nChaque commune algérienne est caractérisée par sa classe d’urbanisation en 1998, sa classe en 2008, et son appartenance régionale. Ces attributs qualitatifs dessinent-ils des profils communaux typiques ? Existe-t-il des trajectoires d’urbanisation propres à certaines régions, ou la dynamique urbaine est-elle homogène sur le territoire ?"
+  },
+  {
+    "objectID": "fiches/acm_communes_2008.html#source",
+    "href": "fiches/acm_communes_2008.html#source",
+    "title": "Trajectoires d’urbanisation des 1 541 communes algériennes",
+    "section": "2. Source",
+    "text": "2. Source\nOffice National des Statistiques (ONS), Armature urbaine 2008, Collections Statistiques n° 163/2011, série S : Statistiques Sociales, tableaux 52.1 à 52.48 (annexe communale).\nLes Espaces de Programmation Territoriale sont institués par la loi n° 2001-20 du 12 décembre 2001 relative à l’aménagement et au développement durable du territoire ; leur composition est reprise de Armature urbaine 2008, p. 12-13."
+  },
+  {
+    "objectID": "fiches/acm_communes_2008.html#description-des-données",
+    "href": "fiches/acm_communes_2008.html#description-des-données",
+    "title": "Trajectoires d’urbanisation des 1 541 communes algériennes",
+    "section": "3. Description des données",
+    "text": "3. Description des données\n\nUnité statistique : la commune, identifiée par son code géographique officiel\nDimensions du fichier : 1541 lignes × 14 colonnes\nPériode de référence : 1998 et 2008\nCouverture : 1 541 communes. La source imprime deux fois la même ligne de données sous deux noms de communes de la wilaya de Blida (code 920, BOUFARIK et LARBAA) ; la ligne LARBAA, copie de BOUFARIK, est retirée (commun/data/PROVENANCE.md). La variable code_geo_duplique_source garde la trace du doublon"
+  },
+  {
+    "objectID": "fiches/acm_communes_2008.html#variables",
+    "href": "fiches/acm_communes_2008.html#variables",
+    "title": "Trajectoires d’urbanisation des 1 541 communes algériennes",
+    "section": "4. Variables",
+    "text": "4. Variables\n\n\n\n\n\n\n\n\n\nvariable\ntype\ndescription\nunité / modalités\n\n\n\n\ncode_geo\nidentifiant\ncode géographique officiel de la commune\n—\n\n\nnom_commune\nidentifiant\nnom de la commune\n—\n\n\nwilaya_code\nidentifiant\ncode officiel de la wilaya (01 à 48)\n—\n\n\nwilaya\nidentifiant\nnom de la wilaya\n—\n\n\nept\nqualitative\nEspace de Programmation Territoriale (loi n° 2001-20)\n9 modalités\n\n\nmacro_zone\nqualitative\nregroupement Nord / Hauts Plateaux / Sud\n3 modalités\n\n\ntx_urb_1998\nquantitative\ntaux d’urbanisation de la commune en 1998\n%\n\n\ntx_urb_2008\nquantitative\ntaux d’urbanisation de la commune en 2008\n%\n\n\naccr_rural\nquantitative\ntaux d’accroissement annuel moyen de la population rurale 1998-2008\n%/an\n\n\naccr_urbain\nquantitative\ntaux d’accroissement annuel moyen de la population urbaine 1998-2008\n%/an\n\n\naccr_total\nquantitative\ntaux d’accroissement annuel moyen de la population totale 1998-2008\n%/an\n\n\nclasse_1998\nqualitative\nclasse d’urbanisation de la commune en 1998 (E.R, P.R, MI, P.U, E.U)\n5 modalités\n\n\nclasse_2008\nqualitative\nclasse d’urbanisation de la commune en 2008, telle que publiée\n5 modalités\n\n\ncode_geo_duplique_source\nsignalement\nvrai pour les deux lignes portant le même code dans la source\nbooléen"
+  },
+  {
+    "objectID": "fiches/acm_communes_2008.html#préparation-demandée-à-létudiant",
+    "href": "fiches/acm_communes_2008.html#préparation-demandée-à-létudiant",
+    "title": "Trajectoires d’urbanisation des 1 541 communes algériennes",
+    "section": "5. Préparation demandée à l’étudiant",
+    "text": "5. Préparation demandée à l’étudiant\n\nCharger le fichier et examiner la distribution de chaque variable qualitative. Une modalité représentant moins de 2 % des individus pose problème en ACM : laquelle est concernée, et que faire ?\nCroiser classe_1998 et classe_2008 : retrouvez-vous la matrice de transition du cas AFC-4 ?\nDécider du sort des deux lignes signalées par code_geo_duplique_source.\nChoisir les variables actives. Les variables quantitatives présentes dans le fichier ne peuvent pas être actives en ACM : soit vous les découpez en classes — en justifiant les seuils —, soit vous les laissez en variables illustratives."
+  },
+  {
+    "objectID": "fiches/acm_communes_2008.html#méthode",
+    "href": "fiches/acm_communes_2008.html#méthode",
+    "title": "Trajectoires d’urbanisation des 1 541 communes algériennes",
+    "section": "6. Méthode",
+    "text": "6. Méthode\nACM sur les variables qualitatives actives classe_1998, classe_2008, macro_zone et éventuellement ept, les variables quantitatives étant projetées en illustratives. Le grand nombre d’individus (plus de 1 500) autorise une lecture fine du nuage des individus, ce qui est rare dans les applications régionales."
+  },
+  {
+    "objectID": "fiches/acm_communes_2008.html#questions-à-traiter",
+    "href": "fiches/acm_communes_2008.html#questions-à-traiter",
+    "title": "Trajectoires d’urbanisation des 1 541 communes algériennes",
+    "section": "7. Questions à traiter",
+    "text": "7. Questions à traiter\n\nConstruire le tableau disjonctif complet et vérifier ses dimensions. Combien d’axes l’ACM peut-elle produire au maximum ?\nLes valeurs propres brutes d’une ACM sont pessimistes. Rappeler pourquoi, et appliquer une correction (Benzécri ou Greenacre). Que devient la part d’inertie des premiers axes ?\nInterpréter le premier axe à partir des modalités les plus contributives.\nLe deuxième axe distingue-t-il les trajectoires de changement des situations stables ?\nProjeter ept en variable illustrative : les espaces de programmation se distinguent-ils sur le plan factoriel ?\nProjeter les taux d’accroissement en variables quantitatives illustratives. Confirment-ils l’interprétation des axes ?\nUne modalité rare attire fortement les individus qui la portent. Repérez-en une et montrez son effet sur la géométrie du nuage."
+  },
+  {
+    "objectID": "fiches/acm_communes_2008.html#points-dattention",
+    "href": "fiches/acm_communes_2008.html#points-dattention",
+    "title": "Trajectoires d’urbanisation des 1 541 communes algériennes",
+    "section": "8. Points d’attention",
+    "text": "8. Points d’attention\n\nLes classes d’urbanisation sont définies par des seuils appliqués au taux d’urbanisation : classe_1998 et classe_2008 ne sont donc pas indépendantes des variables quantitatives du même fichier. C’est précisément pourquoi ces dernières doivent rester illustratives.\nLa variable classe_1998 a été dérivée du taux d’urbanisation de 1998 en appliquant les seuils publiés par l’ONS (entièrement rurale à 0 %, prédominance rurale en dessous de 45 %, mixte de 45 à 75 %, prédominance urbaine au-dessus de 75 %, entièrement urbanisée à 100 %). La distribution obtenue reproduit exactement les marges publiées au tableau 46. classe_2008 est en revanche directement lue dans la source.\nLe taux d’accroissement de la population urbaine est absent pour 960 communes : ce sont les communes sans population urbaine, pour lesquelles ce taux n’a pas de sens. Il s’agit d’un non-applicable, pas d’une donnée manquante.\nL’ACM sur variables ordonnées produit, comme l’AFC, un effet Guttman. Attendez-vous à une parabole et ne l’interprétez pas comme une seconde dimension substantielle.\n\n\nContrôles effectués à la construction du fichier : la distribution de classe_2008 (778 E.R, 89 P.R, 302 MI, 336 P.U, 36 E.U) et celle de classe_1998 (954, 51, 246, 256, 34) reproduisent les marges du tableau 46 publié, à une unité près due à la ligne dupliquée par la source"
+  },
+  {
+    "objectID": "cas.html",
+    "href": "cas.html",
+    "title": "Cas de l’ONS",
+    "section": "",
+    "text": "Un Beamer de TP par méthode, sur des données réelles de l’Office National des Statistiques : les 48 wilayas et les 1 541 communes d’Algérie. Chaque cas part d’une question économique, contrôle les données, applique la méthode en R, puis lit les résultats. Les fiches décrivent chaque fichier : source, variables, limites. Le kit de l’étudiant réunit les données et les fonctions du cours."
+  },
+  {
+    "objectID": "cas.html#les-beamer-de-tp",
+    "href": "cas.html#les-beamer-de-tp",
+    "title": "Cas de l’ONS",
+    "section": "Les Beamer de TP",
+    "text": "Les Beamer de TP\n\n\n\nSupport\nFichiers\n\n\n\n\nL’ACP appliquée aux wilayas d’AlgérieSix indicateurs d’équipement (2017), treize indicateurs du recensement (2008), vingt-huit indicateurs (2012).\nclair · sombre\n\n\nL’AFC appliquée aux données de l’ONSLes communes changent de classe (1998-2008) ; situation des habitants ; niveau d’instruction ; hôtellerie 2010 et 2016.\nclair · sombre\n\n\nL’ACM appliquée aux données de l’ONSLes 1 541 communes de 1998 à 2008 ; les wilayas en classes.\nclair · sombre\n\n\nLa classification appliquée aux données de l’ONSUne typologie des 48 wilayas ; l’hébergement touristique ; les communes, la statistique contre l’administration.\nclair · sombre\n\n\nL’AFD appliquée aux données de l’ONSLes trois zones des wilayas ; les neuf EPT et le sur-apprentissage ; la classe des communes et le piège de la circularité.\nclair · sombre"
+  },
+  {
+    "objectID": "cas.html#les-données",
+    "href": "cas.html#les-données",
+    "title": "Cas de l’ONS",
+    "section": "Les données",
+    "text": "Les données\n\n\n\nSupport\nFichiers\n\n\n\n\nKit de l’étudiantLes fichiers CSV du module, leur dictionnaire et leur provenance, les fonctions du cours en R et en Python, les fiches des cas ; on y crée son projet RStudio.\nkit (.zip)"
+  },
+  {
+    "objectID": "cas.html#les-fiches-des-cas",
+    "href": "cas.html#les-fiches-des-cas",
+    "title": "Cas de l’ONS",
+    "section": "Les fiches des cas",
+    "text": "Les fiches des cas\n\n\n\nSupport\nFichiers\n\n\n\n\nSix indicateurs d’équipement des wilayas en 2017 : une première ACPChapitre 2 — Analyse en composantes principales — Niveau 1 — Fichier : acp_wilayas_2017_initiation.csv\nfiche\n\n\nLes profils socio-économiques des wilayas algériennes au recensement de 2008Chapitre 2 — Analyse en composantes principales — Niveau 2 — Fichier : acp_wilayas_2008.csv\nfiche\n\n\nL’équipement des wilayas algériennes en 2012 : 28 indicateurs, combien de dimensions ?Chapitre 2 — Analyse en composantes principales — Niveau 3 — Fichier : acp_wilayas_2012.csv\nfiche\n\n\nLa mobilité des communes entre classes d’urbanisation, 1998-2008Chapitre 3 — Analyse factorielle des correspondances — Niveau 1 — Fichier : afc_transition_communes_1998_2008.csv\nfiche\n\n\nSituation individuelle de la population de 15 ans et plus : structures wilayalesChapitre 3 — Analyse factorielle des correspondances — Niveau 2 — Fichier : afc_activite_wilaya_2008.csv\nfiche\n\n\nStructure de la fréquentation hôtelière par catégorie et par wilayaChapitre 3 — Analyse factorielle des correspondances — Niveau 2 — Fichier : afc_hotellerie_wilaya_2016.csv\nfiche\n\n\nNiveau d’instruction de la population de 6 ans et plus par wilayaChapitre 3 — Analyse factorielle des correspondances — Niveau 2 — Fichier : afc_instruction_wilaya_2008.csv\nfiche\n\n\nTrajectoires d’urbanisation des 1 541 communes algériennesChapitre 4 — Analyse des correspondances multiples — Niveau 3 — Fichier : acm_communes_2008.csv\nfiche\n\n\nUne typologie touristique des wilayas à partir de la structure de l’hébergementChapitre 5 — Classification — Niveau 1 — Fichier : classif_tourisme_wilayas_2016.csv\nfiche\n\n\nUne typologie des wilayas algériennesChapitre 5 — Classification ascendante hiérarchique et k-means — Niveau 2 — Fichier : classif_wilayas_2008.csv\nfiche\n\n\nClasser les communes algériennes : la statistique contre l’administrationChapitre 5 — k-means et comparaison à une typologie officielle — Niveau 3 — Fichier : classif_communes_1998_2008.csv\nfiche\n\n\nLes Espaces de Programmation Territoriale correspondent-ils à des profils distincts ?Chapitre 6 — Analyse factorielle discriminante — Niveau 2 — Fichier : afd_wilayas_ept_2008.csv\nfiche\n\n\nRetrouver la classification officielle des communes — et le piège de la circularitéChapitre 6 — Analyse factorielle discriminante — Niveau 3 — Fichier : afd_communes_classification.csv\nfiche"
+  }
+]
