@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
-<title>L&#x27;AFD appliquée aux données de l&#x27;ONS</title>
+<title>L’AFD appliquée aux données de l’ONS</title>
 <link href="beamer_cas_afd_assets/reveal.css" rel="stylesheet"/>
 <link href="beamer_cas_afd_assets/black.css" rel="stylesheet"/>
 <!-- Theme used for syntax highlighting of code -->
@@ -597,7 +597,7 @@
 </div>
 <div id="lecteur-sommaire" role="dialog" aria-modal="true" aria-labelledby="lecteur-sommaire-titre">
   <div class="panneau">
-    <header><strong id="lecteur-sommaire-titre">L&#x27;AFD appliquée aux données de l&#x27;ONS</strong>
+    <header><strong id="lecteur-sommaire-titre">L’AFD appliquée aux données de l’ONS</strong>
       <button type="button" id="lecteur-fermer" aria-label="Fermer le sommaire">×</button></header>
     <ol id="lecteur-liste"></ol>
   </div>
@@ -610,7 +610,7 @@
 
 <script>
 (function () {
-  var SOMMAIRE = [[1, "Page de titre", 0], [2, "Plan de la séance", 1], [3, "La démarche en sept étapes", 8], [4, "Deux fichiers de l'ONS", 9], [5, "Préparer R", 14], [6, "Les données et la question", 21], [7, "Étape 0 : la règle triviale", 25], [8, "Étape 1 : variable par variable", 29], [9, "Étape 2 : les deux axes", 36], [10, "Étape 3 : lire les axes", 41], [11, "Deux profils", 44], [12, "Étape 4 : distances entre zones", 46], [13, "Étape 5 : apparent ou croisé ?", 49], [14, "Le sur-apprentissage", 55], [15, "Étape 6 : les wilayas mal classées", 58], [16, "Ce que disent les erreurs", 60], [17, "Neuf espaces de programmation", 64], [18, "Plus de groupes, plus d'erreurs", 67], [19, "Étape 7 : moins de variables ?", 71], [20, "Bilan du cas 1", 75], [21, "Les données et la question", 79], [22, "Deux spécifications", 83], [23, "Assez de communes pour un test", 86], [24, "Spécification A : la dynamique", 95], [25, "Ce que fait la spécification A", 100], [26, "Spécification B : trop beau", 103], [27, "Bilan du cas 2", 107], [28, "Six leçons des données réelles", 110], [29, "Contrôle avec les fonctions du cours", 112], [30, "Les documents du module", 117], [31, "Travail personnel", 121]];
+  var SOMMAIRE = [[1, "Page de titre", 0], [2, "Plan de la séance", 1], [3, "La démarche en sept étapes", 8], [4, "Deux fichiers de l’ONS", 9], [5, "Préparer R", 14], [6, "Les données et la question", 21], [7, "Étape 0 : la règle triviale", 25], [8, "Étape 1 : variable par variable", 29], [9, "Étape 2 : les deux axes", 36], [10, "Étape 3 : lire les axes", 41], [11, "Deux profils", 44], [12, "Étape 4 : distances entre zones", 46], [13, "Étape 5 : apparent ou croisé ?", 49], [14, "Le sur-apprentissage", 55], [15, "Étape 6 : les wilayas mal classées", 58], [16, "Ce que disent les erreurs", 60], [17, "Neuf espaces de programmation", 64], [18, "Plus de groupes, plus d’erreurs", 67], [19, "Étape 7 : moins de variables ?", 71], [20, "Bilan du cas 1", 75], [21, "Les données et la question", 79], [22, "Deux spécifications", 83], [23, "Assez de communes pour un test", 86], [24, "Spécification A : la dynamique", 95], [25, "Ce que fait la spécification A", 100], [26, "Spécification B : trop beau", 103], [27, "Bilan du cas 2", 107], [28, "Six leçons des données réelles", 110], [29, "Contrôle avec les fonctions du cours", 112], [30, "Les documents du module", 117], [31, "Travail personnel", 121]];
   var $ = function (id) { return document.getElementById(id); };
   var barre = $('lecteur-barre'), sommaire = $('lecteur-sommaire'), liste = $('lecteur-liste'), aide = $('lecteur-aide');
   var tactile = window.matchMedia('(hover: none)').matches;
@@ -620,7 +620,7 @@
 
   // Retour au site du module, quand la page y est publiée (…/animations/<projet>/<page>.html).
   if (/\/animations\/[^\/]+\/[^\/]+\.html$/.test(location.pathname)) {
-    $('lecteur-site').href = '../../index.html'; $('lecteur-site').hidden = false;
+    $('lecteur-site').href = '../../cas.html#les-beamer-de-tp'; $('lecteur-site').hidden = false;
   }
 
   // ---- le sommaire : une ligne par diapositive du Beamer

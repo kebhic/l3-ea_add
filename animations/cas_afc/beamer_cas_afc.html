@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
-<title>L&#x27;AFC appliquée aux données de l&#x27;ONS</title>
+<title>L’AFC appliquée aux données de l’ONS</title>
 <link href="beamer_cas_afc_assets/reveal.css" rel="stylesheet"/>
 <link href="beamer_cas_afc_assets/black.css" rel="stylesheet"/>
 <!-- Theme used for syntax highlighting of code -->
@@ -815,7 +815,7 @@
 </div>
 <div id="lecteur-sommaire" role="dialog" aria-modal="true" aria-labelledby="lecteur-sommaire-titre">
   <div class="panneau">
-    <header><strong id="lecteur-sommaire-titre">L&#x27;AFC appliquée aux données de l&#x27;ONS</strong>
+    <header><strong id="lecteur-sommaire-titre">L’AFC appliquée aux données de l’ONS</strong>
       <button type="button" id="lecteur-fermer" aria-label="Fermer le sommaire">×</button></header>
     <ol id="lecteur-liste"></ol>
   </div>
@@ -828,7 +828,7 @@
 
 <script>
 (function () {
-  var SOMMAIRE = [[1, "Page de titre", 0], [2, "Plan de la séance", 1], [3, "La démarche en neuf étapes", 9], [4, "Quatre fichiers de l'ONS", 10], [5, "Préparer R", 17], [6, "Les données et la question", 24], [7, "Étape 0 : lire la diagonale", 33], [8, "Étape 1 : khi-deux et Φ²", 39], [9, "Étape 2 : les profils lignes", 44], [10, "Étape 3 : les valeurs propres", 48], [11, "Des valeurs propres proches de 1", 53], [12, "Étape 4 : qui fait les axes ?", 58], [13, "Étape 5 : le plan simultané", 61], [14, "Lecture : le fer à cheval", 64], [15, "Bilan du cas 1", 69], [16, "Les données et la question", 73], [17, "Étape 0 : une colonne mal mesurée", 83], [18, "Étape 1 : lire Φ², pas la p-valeur", 90], [19, "Étapes 3-4 : valeurs propres et axes", 95], [20, "Le plan des wilayas et des situations", 100], [21, "Les non-déclarés et Alger", 105], [22, "Les données et la question", 110], [23, "Étape 0 : deux colonnes suspectes", 120], [24, "Étapes 1-3 : khi-deux et valeurs propres", 127], [25, "Étape 4 : un ordre parfait sur l'axe 1", 134], [26, "Le fer à cheval des niveaux", 137], [27, "Pourquoi une parabole ?", 142], [28, "Étape 5 : les wilayas aux deux bouts", 147], [29, "Le plan des wilayas", 152], [30, "Une lecture prudente", 157], [31, "Les données et la question", 162], [32, "Étape 0 : importer les deux années", 168], [33, "Étape 0 : contrôler un tableau creux", 173], [34, "Ce que mesurent ces nombres", 178], [35, "Étapes 1-3 : khi-deux et valeurs propres", 182], [36, "Étape 4 : les colonnes", 188], [37, "Alger domine l'axe 1", 192], [38, "Des profils identiques : un seul point", 199], [39, "Le plan de 2016", 204], [40, "De 2010 à 2016 : les trajectoires", 208], [41, "Bilan du cas 4", 213], [42, "Six leçons des tableaux réels", 218], [43, "Contrôle avec FactoMineR", 220], [44, "Les documents du module", 226], [45, "Travail personnel", 230]];
+  var SOMMAIRE = [[1, "Page de titre", 0], [2, "Plan de la séance", 1], [3, "La démarche en neuf étapes", 9], [4, "Quatre fichiers de l’ONS", 10], [5, "Préparer R", 17], [6, "Les données et la question", 24], [7, "Étape 0 : lire la diagonale", 33], [8, "Étape 1 : khi-deux et Φ²", 39], [9, "Étape 2 : les profils lignes", 44], [10, "Étape 3 : les valeurs propres", 48], [11, "Des valeurs propres proches de 1", 53], [12, "Étape 4 : qui fait les axes ?", 58], [13, "Étape 5 : le plan simultané", 61], [14, "Lecture : le fer à cheval", 64], [15, "Bilan du cas 1", 69], [16, "Les données et la question", 73], [17, "Étape 0 : une colonne mal mesurée", 83], [18, "Étape 1 : lire Φ², pas la p-valeur", 90], [19, "Étapes 3-4 : valeurs propres et axes", 95], [20, "Le plan des wilayas et des situations", 100], [21, "Les non-déclarés et Alger", 105], [22, "Les données et la question", 110], [23, "Étape 0 : deux colonnes suspectes", 120], [24, "Étapes 1-3 : khi-deux et valeurs propres", 127], [25, "Étape 4 : un ordre parfait sur l’axe 1", 134], [26, "Le fer à cheval des niveaux", 137], [27, "Pourquoi une parabole ?", 142], [28, "Étape 5 : les wilayas aux deux bouts", 147], [29, "Le plan des wilayas", 152], [30, "Une lecture prudente", 157], [31, "Les données et la question", 162], [32, "Étape 0 : importer les deux années", 168], [33, "Étape 0 : contrôler un tableau creux", 173], [34, "Ce que mesurent ces nombres", 178], [35, "Étapes 1-3 : khi-deux et valeurs propres", 182], [36, "Étape 4 : les colonnes", 188], [37, "Alger domine l’axe 1", 192], [38, "Des profils identiques : un seul point", 199], [39, "Le plan de 2016", 204], [40, "De 2010 à 2016 : les trajectoires", 208], [41, "Bilan du cas 4", 213], [42, "Six leçons des tableaux réels", 218], [43, "Contrôle avec FactoMineR", 220], [44, "Les documents du module", 226], [45, "Travail personnel", 230]];
   var $ = function (id) { return document.getElementById(id); };
   var barre = $('lecteur-barre'), sommaire = $('lecteur-sommaire'), liste = $('lecteur-liste'), aide = $('lecteur-aide');
   var tactile = window.matchMedia('(hover: none)').matches;
@@ -838,7 +838,7 @@
 
   // Retour au site du module, quand la page y est publiée (…/animations/<projet>/<page>.html).
   if (/\/animations\/[^\/]+\/[^\/]+\.html$/.test(location.pathname)) {
-    $('lecteur-site').href = '../../index.html'; $('lecteur-site').hidden = false;
+    $('lecteur-site').href = '../../cas.html#les-beamer-de-tp'; $('lecteur-site').hidden = false;
   }
 
   // ---- le sommaire : une ligne par diapositive du Beamer

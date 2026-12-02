@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
-<title>L&#x27;analyse en composantes principales</title>
+<title>L’analyse en composantes principales</title>
 <link href="beamer_chapitre_2_assets/reveal.css" rel="stylesheet"/>
 <link href="beamer_chapitre_2_assets/black.css" rel="stylesheet"/>
 <!-- Theme used for syntax highlighting of code -->
@@ -541,7 +541,7 @@
 </div>
 <div id="lecteur-sommaire" role="dialog" aria-modal="true" aria-labelledby="lecteur-sommaire-titre">
   <div class="panneau">
-    <header><strong id="lecteur-sommaire-titre">L&#x27;analyse en composantes principales</strong>
+    <header><strong id="lecteur-sommaire-titre">L’analyse en composantes principales</strong>
       <button type="button" id="lecteur-fermer" aria-label="Fermer le sommaire">×</button></header>
     <ol id="lecteur-liste"></ol>
   </div>
@@ -554,7 +554,7 @@
 
 <script>
 (function () {
-  var SOMMAIRE = [[1, "Page de titre", 0], [2, "La question du chapitre", 1], [3, "L'exemple du cours", 3], [4, "L'idée de Pearson (1901)", 13], [5, "Projeter sur un axe", 17], [6, "La solution : les vecteurs propres", 22], [7, "ACP normée ou non normée ?", 26], [8, "La matrice à diagonaliser", 30], [9, "Méthode A : les valeurs propres", 32], [10, "Méthode B : le premier vecteur propre", 38], [11, "La convention de signe", 40], [12, "Le deuxième axe", 45], [13, "Les parts d'inertie", 49], [14, "Les composantes principales (les coordonnées)", 54], [15, "Le plan des individus", 58], [16, "La qualité de représentation", 60], [17, "Les contributions (qui construit l'axe ?)", 65], [18, "Les variables : le cercle des corrélations", 70], [19, "Combien d'axes garder ?", 75], [20, "Les éléments supplémentaires", 79], [21, "Deux erreurs à éviter", 83], [22, "Le même calcul en R et en Python", 85], [23, "À retenir", 95]];
+  var SOMMAIRE = [[1, "Page de titre", 0], [2, "La question du chapitre", 1], [3, "L’exemple du cours", 3], [4, "L’idée de Pearson (1901)", 13], [5, "Projeter sur un axe", 17], [6, "La solution : les vecteurs propres", 22], [7, "ACP normée ou non normée ?", 26], [8, "La matrice à diagonaliser", 30], [9, "Méthode A : les valeurs propres", 32], [10, "Méthode B : le premier vecteur propre", 38], [11, "La convention de signe", 40], [12, "Le deuxième axe", 45], [13, "Les parts d’inertie", 49], [14, "Les composantes principales (les coordonnées)", 54], [15, "Le plan des individus", 58], [16, "La qualité de représentation", 60], [17, "Les contributions (qui construit l’axe ?)", 65], [18, "Les variables : le cercle des corrélations", 70], [19, "Combien d’axes garder ?", 75], [20, "Les éléments supplémentaires", 79], [21, "Deux erreurs à éviter", 83], [22, "Le même calcul en R et en Python", 85], [23, "À retenir", 95]];
   var $ = function (id) { return document.getElementById(id); };
   var barre = $('lecteur-barre'), sommaire = $('lecteur-sommaire'), liste = $('lecteur-liste'), aide = $('lecteur-aide');
   var tactile = window.matchMedia('(hover: none)').matches;
@@ -564,7 +564,7 @@
 
   // Retour au site du module, quand la page y est publiée (…/animations/<projet>/<page>.html).
   if (/\/animations\/[^\/]+\/[^\/]+\.html$/.test(location.pathname)) {
-    $('lecteur-site').href = '../../index.html'; $('lecteur-site').hidden = false;
+    $('lecteur-site').href = '../../analyse_donnees.html#chapitre-2'; $('lecteur-site').hidden = false;
   }
 
   // ---- le sommaire : une ligne par diapositive du Beamer

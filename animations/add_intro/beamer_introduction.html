@@ -462,7 +462,7 @@
 
 <script>
 (function () {
-  var SOMMAIRE = [[1, "Page de titre", 0], [2, "La question du cours", 1], [3, "Tout part d'un tableau", 3], [4, "Le problème : trop de nombres", 12], [5, "L'idée : regarder l'ombre du nuage", 16], [6, "Cinq méthodes, une seule mécanique", 20], [7, "Comment choisir ?", 26], [8, "Un peu d'histoire", 28], [9, "Pourquoi c'est utile en économie des affaires", 32], [10, "Le plan du semestre", 34], [11, "Les outils de travail", 42], [12, "Trois règles de calcul pour tout le semestre", 47], [13, "À retenir", 49]];
+  var SOMMAIRE = [[1, "Page de titre", 0], [2, "La question du cours", 1], [3, "Tout part d’un tableau", 3], [4, "Le problème : trop de nombres", 12], [5, "L’idée : regarder l’ombre du nuage", 16], [6, "Cinq méthodes, une seule mécanique", 20], [7, "Comment choisir ?", 26], [8, "Un peu d’histoire", 28], [9, "Pourquoi c’est utile en économie des affaires", 32], [10, "Le plan du semestre", 34], [11, "Les outils de travail", 42], [12, "Trois règles de calcul pour tout le semestre", 47], [13, "À retenir", 49]];
   var $ = function (id) { return document.getElementById(id); };
   var barre = $('lecteur-barre'), sommaire = $('lecteur-sommaire'), liste = $('lecteur-liste'), aide = $('lecteur-aide');
   var tactile = window.matchMedia('(hover: none)').matches;
@@ -472,7 +472,7 @@
 
   // Retour au site du module, quand la page y est publiée (…/animations/<projet>/<page>.html).
   if (/\/animations\/[^\/]+\/[^\/]+\.html$/.test(location.pathname)) {
-    $('lecteur-site').href = '../../index.html'; $('lecteur-site').hidden = false;
+    $('lecteur-site').href = '../../analyse_donnees.html#le-manuel-et-lintroduction'; $('lecteur-site').hidden = false;
   }
 
   // ---- le sommaire : une ligne par diapositive du Beamer

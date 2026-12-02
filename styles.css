@@ -289,3 +289,14 @@ body.quarto-dark .navbar-logo { content: url("images/monogramme-sombre.svg"); }
 .fiche-enseignant { margin-bottom: 1.6rem; }
 .fiche-enseignant .nom { color: var(--encre); }
 .programme .cs-ligne { grid-template-columns: 4.2rem repeat(15, minmax(2.05rem, 1fr)); gap: 0.26rem; min-width: 40rem; }
+
+/* Révision générale (2 décembre 2026) */
+#quarto-content > main, main.content { min-width: 0; }      /* la carte du semestre défile dans son cadre */
+.navbar-brand-logo, .navbar-logo { flex-shrink: 0; }
+@media (max-width: 760px) {
+  main table { display: block; max-width: 100%; overflow-x: auto; }   /* tableaux larges des fiches */
+}
+@media (max-width: 430px) {
+  .navbar-brand .navbar-title { font-size: 1.02rem; letter-spacing: 0; }
+  .navbar-logo { max-height: 30px; }
+}

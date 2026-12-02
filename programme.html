@@ -282,7 +282,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="programme">
 <p>Le parcours du semestre, semaine par semaine : le support à projeter, sa durée, ce qu’il faut préparer. Le module suit le manuel : une introduction, puis six chapitres. Chaque chapitre a son Beamer de cours, sa série corrigée, sa fiche de TD à compléter et son cas réel de l’ONS.</p>
 <p><strong>Hypothèse de calendrier, à adapter à celui de la faculté.</strong> Quinze semaines, deux créneaux de 1 h 30 par semaine : un <strong>cours</strong> et une <strong>séance de TD ou de TP</strong>. Les TD se font à la main, avec une calculatrice. Les TP se font en salle machine, avec R dans RStudio (Python en appui).</p>
-<p>Les Beamer existent en deux thèmes : on projette <code>_clair.pdf</code> (salle éclairée) ou <code>_sombre.pdf</code>. Les chemins partent du dossier <code>add_l3ea_v06/</code>. Les Beamer de cours et de cas ont aussi leur présentation animée, pilotée au clavier : <code>05_animations/&lt;projet&gt;/export/&lt;nom&gt;.html</code> (à produire une fois, voir <code>05_animations/LISEZMOI.md</code>). Les numéros de diapositives sont ceux du pied de page des Beamer.</p>
+<p>Les Beamer existent en deux thèmes : on projette <code>_clair.pdf</code> (salle éclairée) ou <code>_sombre.pdf</code>. Les Beamer de cours et de cas ont aussi leur présentation animée, en ligne, à lancer depuis la page <a href="./analyse_donnees.html">Le cours</a> (bouton « animé ») ; elle se pilote au clavier, à la souris ou au doigt. Les numéros de diapositives sont ceux du pied de page des Beamer.</p>
 <section id="avant-la-première-séance-en-autonomie" class="level2">
 <h2 class="anchored" data-anchor-id="avant-la-première-séance-en-autonomie">Avant la première séance (en autonomie)</h2>
 <table class="caption-top table">
@@ -620,7 +620,7 @@ ul.task-list li input[type="checkbox"] {
 <td style="text-align: center;">15</td>
 <td style="text-align: center;">Cours</td>
 <td style="text-align: left;">Révision : les exercices à la main des six séries</td>
-<td style="text-align: left;">Séries 1 à 6 (<code>03_analyse_donnees/series/</code>)</td>
+<td style="text-align: left;">Séries 1 à 6 (page <a href="./analyse_donnees.html">Le cours</a>)</td>
 <td style="text-align: center;">1 h 30</td>
 <td style="text-align: left;">Les exercices faits à la maison</td>
 </tr>
@@ -641,10 +641,10 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="les-supports-dappui">Les supports d’appui</h2>
 <ul>
 <li><strong>Manuel</strong> (<a href="pdf/03_analyse_donnees/manuel/_book/manuel_add.pdf"><code>manuel_add.pdf</code></a>, 493 pages) : la référence de chaque cours ; introduction générale, six chapitres, conclusion, annexes A (glossaire), B (mathématiques), C (R pour l’analyse des données) et D (données mixtes et structurées : AFDM et AFM, hors programme de L3).</li>
-<li><strong>Mathématiques</strong> (<code>02_mathematiques/</code>) : <a href="pdf/02_mathematiques/algebre_lineaire/algebre_lineaire.pdf"><code>algebre_lineaire.pdf</code></a> (vecteurs, matrices, produit scalaire, projection) avec le chapitre 1 ; <a href="pdf/02_mathematiques/annexe_b/annexe_b.pdf"><code>annexe_b.pdf</code></a> (le livret de l’annexe B) et <a href="pdf/02_mathematiques/eigen_diag/eigen_diag.pdf"><code>eigen_diag.pdf</code></a> (valeurs propres, diagonalisation, SVD ; une grande banque d’exercices corrigés) avec le chapitre 2 ; <a href="pdf/02_mathematiques/afc_calculs/afc_calculs.pdf"><code>afc_calculs.pdf</code></a> (tableaux de contingence et khi-deux) avec le chapitre 3.</li>
+<li><strong>Mathématiques</strong> (page <a href="./mathematiques.html">Mathématiques</a>) : <a href="pdf/02_mathematiques/algebre_lineaire/algebre_lineaire.pdf"><code>algebre_lineaire.pdf</code></a> (vecteurs, matrices, produit scalaire, projection) avec le chapitre 1 ; <a href="pdf/02_mathematiques/annexe_b/annexe_b.pdf"><code>annexe_b.pdf</code></a> (le livret de l’annexe B) et <a href="pdf/02_mathematiques/eigen_diag/eigen_diag.pdf"><code>eigen_diag.pdf</code></a> (valeurs propres, diagonalisation, SVD ; une grande banque d’exercices corrigés) avec le chapitre 2 ; <a href="pdf/02_mathematiques/afc_calculs/afc_calculs.pdf"><code>afc_calculs.pdf</code></a> (tableaux de contingence et khi-deux) avec le chapitre 3.</li>
 <li><strong>R et Python pour l’analyse des données</strong> (<a href="pdf/01_langages/r/add/r_add.pdf"><code>r_add.pdf</code></a>, <a href="pdf/01_langages/python/add/python_add.pdf"><code>python_add.pdf</code></a>) : les six méthodes en R et en Python, à la main puis avec les packages de référence ; mêmes données, mêmes nombres que le manuel. Le chapitre 10 apprend à écrire un rapport reproductible avec Quarto.</li>
-<li><strong>Cours de R et de Python à partir de zéro</strong> (<code>01_langages/r/</code>, <code>01_langages/python/</code>) : la remise à niveau, en autonomie. Les chapitres 4 (matrices, NumPy) et 5 (tableaux, pandas) servent dès le chapitre 1.</li>
-<li><strong>Cas réels de l’ONS</strong> (<code>04_cas_algerie/</code>) : un Beamer de TP par méthode, sur les wilayas et les communes d’Algérie ; les fiches de <code>04_cas_algerie/fiches/</code> décrivent chaque fichier de données et ses limites.</li>
+<li><strong>Cours de R et de Python à partir de zéro</strong> (page <a href="./langages.html">Langages</a>) : la remise à niveau, en autonomie. Les chapitres 4 (matrices, NumPy) et 5 (tableaux, pandas) servent dès le chapitre 1.</li>
+<li><strong>Cas réels de l’ONS</strong> (page <a href="./cas.html">Cas de l’ONS</a>) : un Beamer de TP par méthode, sur les wilayas et les communes d’Algérie ; les <a href="./cas.html#les-fiches-des-données">fiches des données</a> décrivent chaque fichier de données et ses limites.</li>
 </ul>
 </section>
 <section id="les-volumes" class="level2">

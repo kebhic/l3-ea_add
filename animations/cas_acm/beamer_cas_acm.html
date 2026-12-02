@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
-<title>L&#x27;ACM appliquée aux données de l&#x27;ONS</title>
+<title>L’ACM appliquée aux données de l’ONS</title>
 <link href="beamer_cas_acm_assets/reveal.css" rel="stylesheet"/>
 <link href="beamer_cas_acm_assets/black.css" rel="stylesheet"/>
 <!-- Theme used for syntax highlighting of code -->
@@ -623,7 +623,7 @@
 </div>
 <div id="lecteur-sommaire" role="dialog" aria-modal="true" aria-labelledby="lecteur-sommaire-titre">
   <div class="panneau">
-    <header><strong id="lecteur-sommaire-titre">L&#x27;ACM appliquée aux données de l&#x27;ONS</strong>
+    <header><strong id="lecteur-sommaire-titre">L’ACM appliquée aux données de l’ONS</strong>
       <button type="button" id="lecteur-fermer" aria-label="Fermer le sommaire">×</button></header>
     <ol id="lecteur-liste"></ol>
   </div>
@@ -636,7 +636,7 @@
 
 <script>
 (function () {
-  var SOMMAIRE = [[1, "Page de titre", 0], [2, "Plan de la séance", 1], [3, "La démarche en huit étapes", 7], [4, "Deux fichiers de l'ONS", 8], [5, "Préparer R", 13], [6, "Les données et la question", 20], [7, "Étape 0 : regarder les effectifs", 24], [8, "Étape 1 : le tableau disjonctif", 29], [9, "Étape 2 : la modalité rare fait un axe", 34], [10, "Étape 2 bis : regrouper E.U avec P.U", 42], [11, "Étape 3 : les valeurs propres", 48], [12, "Étape 4 : quelles variables font les axes ?", 55], [13, "Étape 5 : les modalités", 60], [14, "Le plan des modalités : une arche", 63], [15, "Pourquoi une arche ?", 67], [16, "Étape 6 : les trajectoires", 70], [17, "Étape 7 : les régions et les taux", 76], [18, "Combien de communes changent de classe ?", 82], [19, "Bilan du cas 1", 86], [20, "Les données et la question", 90], [21, "Étape 1 : découper en terciles", 94], [22, "Étapes 2-3 : valeurs propres et variables", 102], [23, "Le plan des modalités et des zones", 109], [24, "Les wilayas aux deux bouts", 113], [25, "ACM ou ACP ?", 117], [26, "Bilan du cas 2", 120], [27, "Six leçons des données réelles", 123], [28, "Contrôle avec FactoMineR", 125], [29, "Les documents du module", 130], [30, "Travail personnel", 134]];
+  var SOMMAIRE = [[1, "Page de titre", 0], [2, "Plan de la séance", 1], [3, "La démarche en huit étapes", 7], [4, "Deux fichiers de l’ONS", 8], [5, "Préparer R", 13], [6, "Les données et la question", 20], [7, "Étape 0 : regarder les effectifs", 24], [8, "Étape 1 : le tableau disjonctif", 29], [9, "Étape 2 : la modalité rare fait un axe", 34], [10, "Étape 2 bis : regrouper E.U avec P.U", 42], [11, "Étape 3 : les valeurs propres", 48], [12, "Étape 4 : quelles variables font les axes ?", 55], [13, "Étape 5 : les modalités", 60], [14, "Le plan des modalités : une arche", 63], [15, "Pourquoi une arche ?", 67], [16, "Étape 6 : les trajectoires", 70], [17, "Étape 7 : les régions et les taux", 76], [18, "Combien de communes changent de classe ?", 82], [19, "Bilan du cas 1", 86], [20, "Les données et la question", 90], [21, "Étape 1 : découper en terciles", 94], [22, "Étapes 2-3 : valeurs propres et variables", 102], [23, "Le plan des modalités et des zones", 109], [24, "Les wilayas aux deux bouts", 113], [25, "ACM ou ACP ?", 117], [26, "Bilan du cas 2", 120], [27, "Six leçons des données réelles", 123], [28, "Contrôle avec FactoMineR", 125], [29, "Les documents du module", 130], [30, "Travail personnel", 134]];
   var $ = function (id) { return document.getElementById(id); };
   var barre = $('lecteur-barre'), sommaire = $('lecteur-sommaire'), liste = $('lecteur-liste'), aide = $('lecteur-aide');
   var tactile = window.matchMedia('(hover: none)').matches;
@@ -646,7 +646,7 @@
 
   // Retour au site du module, quand la page y est publiée (…/animations/<projet>/<page>.html).
   if (/\/animations\/[^\/]+\/[^\/]+\.html$/.test(location.pathname)) {
-    $('lecteur-site').href = '../../index.html'; $('lecteur-site').hidden = false;
+    $('lecteur-site').href = '../../cas.html#les-beamer-de-tp'; $('lecteur-site').hidden = false;
   }
 
   // ---- le sommaire : une ligne par diapositive du Beamer
