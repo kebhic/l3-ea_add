@@ -353,6 +353,7 @@
 </section>
 
 
+
 </div>
 </div>
 <script src="beamer_chapitre_5_assets/reveal.js"></script>
@@ -579,6 +580,7 @@
     </script>
 
 
+
 <!-- commandes_lecteur -->
 <style>
   :root { --or: #FFD43B; --craie: #F2F5FA; --fond-barre: rgba(14, 23, 38, 0.78); --rose: #F28B9B; }
@@ -700,7 +702,7 @@
 
 <script>
 (function () {
-  var SOMMAIRE = [[1, "Page de titre", 0], [2, "Plan de la séance", 1], [3, "Objectifs de la séance", 2], [4, "Pourquoi classer ?", 8], [5, "Former des groupes", 9], [6, "L’exemple du cours : six PME", 13], [7, "Ressemblance et inertie", 19], [8, "La distance entre deux individus", 20], [9, "L’inertie totale du nuage", 25], [10, "Classes, poids et centres", 28], [11, "Le théorème de Huygens généralisé", 30], [12, "Sous R : distances et inertie", 33], [13, "La CAH de Ward", 35], [14, "L’idée de la CAH", 36], [15, "Le critère de Ward", 42], [16, "La mise à jour de Lance–Williams", 47], [17, "Ward pas à pas", 50], [18, "Sous R : cah_lw() et hclust()", 52], [19, "Le dendrogramme et le", 55], [20, "Le dendrogramme", 56], [21, "Combien de classes ?", 63], [22, "Les trois classes", 66], [23, "La forme matricielle : V = W", 68], [24, "Les matrices W et B", 69], [25, "Exemple du cours : V = W + B", 72], [26, "Sous R : inerties_classes()", 75], [27, "Autres stratégies,", 77], [28, "Trois autres façons de fusionner", 78], [29, "La silhouette", 83], [30, "Les k-means", 88], [31, "L’algorithme des centres mobiles", 89], [32, "Exemple : un bon départ (E5, E6)", 95], [33, "Exemple : un mauvais départ (E2, E4)", 98], [34, "Sous R : kmeans_lloyd() et kmeans()", 101], [35, "Classer sur les axes", 103], [36, "La chaîne complète", 104], [37, "Deux erreurs à éviter", 109], [38, "Série n°04, exercice 5.2 :", 111], [39, "Énoncé (série n°04, exercice 5.2)", 112], [40, "Question 1 : les distances", 119], [41, "Questions 2 à 4 : trois stratégies", 122], [42, "Question 5 : inerties des deux partitions", 124], [43, "Question 6 : silhouettes et k-means", 127], [44, "Sous R : les trois stratégies", 130], [45, "Série n°04, exercice 5.3 : 60", 132], [46, "Énoncé et coordonnées", 133], [47, "Questions 2 et 3 : Ward", 136], [48, "Question 4 : la consolidation", 141], [49, "Question 5 : décrire les classes", 144], [50, "Question 5 : quatre types de clients", 146], [51, "Question 6 : contrôle avec HCPC()", 148], [52, "Synthèse", 151], [53, "À retenir", 152], [54, "Les documents du cours", 160], [55, "Pour s’entraîner", 162], [56, "Merci !", 167]];
+  var SOMMAIRE = [[1, "Page de titre", 0], [2, "Plan de la séance", 1], [3, "Objectifs de la séance", 2], [4, "Pourquoi classer ?", 8], [5, "Former des groupes", 9], [6, "L’exemple du cours : six PME", 13], [7, "Ressemblance et inertie", 19], [8, "La distance entre deux individus", 20], [9, "L’inertie totale du nuage", 25], [10, "Classes, poids et centres", 28], [11, "Le théorème de Huygens généralisé", 30], [12, "Sous R : distances et inertie", 33], [13, "La CAH de Ward", 35], [14, "L’idée de la CAH", 36], [15, "Le critère de Ward", 42], [16, "La mise à jour de Lance–Williams", 47], [17, "Ward pas à pas", 50], [18, "Sous R : cah_lw() et hclust()", 52], [19, "Le dendrogramme et le", 55], [20, "Le dendrogramme", 56], [21, "Combien de classes ?", 63], [22, "Les trois classes", 66], [23, "La forme matricielle : V = W", 68], [24, "Les matrices W et B", 69], [25, "Exemple du cours : V = W + B", 72], [26, "Sous R : inerties_classes()", 75], [27, "Autres stratégies,", 77], [28, "Trois autres façons de fusionner", 78], [29, "La silhouette", 83], [30, "Les k-means", 88], [31, "L’algorithme des centres mobiles", 89], [32, "Exemple : un bon départ (P5, P6)", 95], [33, "Exemple : un mauvais départ (P2, P4)", 98], [34, "Sous R : kmeans_lloyd() et kmeans()", 101], [35, "Classer sur les axes", 103], [36, "La chaîne complète", 104], [37, "Deux erreurs à éviter", 109], [38, "Série n°04, exercice 5.2 :", 111], [39, "Énoncé (série n°04, exercice 5.2)", 112], [40, "Question 1 : les distances", 119], [41, "Questions 2 à 4 : trois stratégies", 122], [42, "Question 5 : inerties des deux partitions", 124], [43, "Question 6 : silhouettes et k-means", 127], [44, "Sous R : les trois stratégies", 130], [45, "Série n°04, exercice 5.3 : 60", 132], [46, "Énoncé et coordonnées", 133], [47, "Questions 2 et 3 : Ward", 136], [48, "Question 4 : la consolidation", 141], [49, "Question 5 : décrire les classes", 144], [50, "Question 5 : quatre types de clients", 146], [51, "Question 6 : contrôle avec HCPC()", 148], [52, "Synthèse", 151], [53, "À retenir", 152], [54, "Les documents du cours", 160], [55, "Pour s’entraîner", 162], [56, "Merci !", 167]];
   var $ = function (id) { return document.getElementById(id); };
   var barre = $('lecteur-barre'), sommaire = $('lecteur-sommaire'), liste = $('lecteur-liste'), aide = $('lecteur-aide');
   var tactile = window.matchMedia('(hover: none)').matches;
