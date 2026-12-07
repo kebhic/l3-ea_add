@@ -149,13 +149,17 @@
 </section>
 <section data-background-color="#0e1726" data-background-size="contain" data-lecteur-video="beamer_chapitre_6_assets/e066.mp4">
 </section>
-<section data-background-color="#0e1726" data-background-size="contain" data-lecteur-video="beamer_chapitre_6_assets/e067.mp4">
+<section data-background-color="#0e1726" data-background-size="contain" data-lecteur-video="beamer_chapitre_6_assets/e067_m01.mp4">
 </section>
-<section data-background-color="#0e1726" data-background-size="contain" data-lecteur-video="beamer_chapitre_6_assets/e068.mp4">
+<section data-background-color="#0e1726" data-background-size="contain" data-lecteur-video="beamer_chapitre_6_assets/e067_m2.mp4">
 </section>
-<section data-background-color="#0e1726" data-background-size="contain" data-lecteur-video="beamer_chapitre_6_assets/e069.mp4">
+<section data-background-color="#0e1726" data-background-size="contain" data-lecteur-video="beamer_chapitre_6_assets/e067_m3.mp4">
 </section>
-<section data-background-color="#0e1726" data-background-size="contain" data-lecteur-video="beamer_chapitre_6_assets/e070.mp4">
+<section data-background-color="#0e1726" data-background-size="contain" data-lecteur-video="beamer_chapitre_6_assets/e067_m4.mp4">
+</section>
+<section data-background-color="#0e1726" data-background-size="contain" data-lecteur-video="beamer_chapitre_6_assets/e067_m5.mp4">
+</section>
+<section data-background-color="#0e1726" data-background-size="contain" data-lecteur-video="beamer_chapitre_6_assets/e067_m6.mp4">
 </section>
 <section data-background-color="#0e1726" data-background-size="contain" data-lecteur-video="beamer_chapitre_6_assets/e071.mp4">
 </section>
@@ -327,6 +331,7 @@
 </section>
 <section data-background-color="#0e1726" data-background-size="contain" data-lecteur-video="beamer_chapitre_6_assets/e155.mp4">
 </section>
+
 
 </div>
 </div>
@@ -553,6 +558,7 @@
       );
     </script>
 
+
 <!-- commandes_lecteur -->
 <style>
   :root { --or: #FFD43B; --craie: #F2F5FA; --fond-barre: rgba(14, 23, 38, 0.78); --rose: #F28B9B; }
@@ -674,7 +680,7 @@
 
 <script>
 (function () {
-  var SOMMAIRE = [[1, "Page de titre", 0], [2, "Plan de la séance", 1], [3, "Objectifs de la séance", 2], [4, "Pourquoi l’AFD ?", 8], [5, "Ce qui change par rapport au chapitre 5", 9], [6, "L’exemple du cours : douze PME", 11], [7, "Les trois profils moyens", 16], [8, "Les matrices : V = W + B", 19], [9, "Deux covariances", 20], [10, "Exemple du cours : la matrice W", 25], [11, "Exemple du cours : B et V", 28], [12, "Sous R : afd_base()", 31], [13, "Les facteurs discriminants", 33], [14, "Le critère", 34], [15, "La solution : V⁻¹B", 39], [16, "Exemple du cours : W⁻¹B", 43], [17, "Exemple du cours : les valeurs propres", 45], [18, "Exemple du cours : les facteurs", 48], [19, "Sous R : λ, ρ et les facteurs", 51], [20, "Scores et plan discriminant", 53], [21, "Les scores discriminants", 54], [22, "Le plan discriminant", 57], [23, "Sous R : les scores", 61], [24, "Deux groupes : la fonction", 63], [25, "La fonction de Fisher", 64], [26, "Le score et le seuil", 67], [27, "Affecter un individu", 71], [28, "La distance de Mahalanobis", 72], [29, "Les douze PME reclassées", 77], [30, "Probabilités a priori et coûts", 80], [31, "Sous R : Mahalanobis et affectation", 85], [32, "Juger la règle", 87], [33, "Trois taux d’erreur", 88], [34, "L’AFD est une ACP, et une limite", 91], [35, "Série n°05, exercice 6.2 :", 94], [36, "Énoncé (série n°05, exercice 6.2)", 95], [37, "Question 1 : centres et covariances", 103], [38, "Question 2 : le facteur de Fisher", 106], [39, "Questions 3 et 4 : score et seuil", 109], [40, "Question 5 : probabilités et coûts", 112], [41, "Question 6 : la validation croisée", 115], [42, "Sous R et MASS::lda()", 118], [43, "Série n°05, exercice 6.3 :", 123], [44, "Question 1 : décrire les deux groupes", 124], [45, "Question 2 : la fonction de Fisher", 127], [46, "Questions 3 à 5 : juger la règle", 130], [47, "Question 6 : ajouter la garantie", 133], [48, "Contrôle avec MASS::lda()", 137], [49, "Synthèse", 139], [50, "À retenir", 140], [51, "Les documents du cours", 148], [52, "Pour s’entraîner", 150], [53, "Merci !", 155]];
+  var SOMMAIRE = [[1, "Page de titre", 0], [2, "Plan de la séance", 1], [3, "Objectifs de la séance", 2], [4, "Pourquoi l’AFD ?", 8], [5, "Ce qui change par rapport au chapitre 5", 9], [6, "L’exemple du cours : douze PME", 11], [7, "Les trois profils moyens", 16], [8, "Les matrices : V = W + B", 19], [9, "Deux covariances", 20], [10, "Exemple du cours : la matrice W", 25], [11, "Exemple du cours : B et V", 28], [12, "Sous R : afd_base()", 31], [13, "Les facteurs discriminants", 33], [14, "Le critère", 34], [15, "La solution : V⁻¹B", 39], [16, "Exemple du cours : W⁻¹B", 43], [17, "Exemple du cours : les valeurs propres", 45], [18, "Exemple du cours : les facteurs", 48], [19, "Sous R : λ, ρ et les facteurs", 51], [20, "Scores et plan discriminant", 53], [21, "Les scores discriminants", 54], [22, "Le plan discriminant", 57], [23, "Sous R : les scores", 61], [24, "Deux groupes : la fonction", 63], [25, "La fonction de Fisher", 64], [26, "Le score et le seuil", 67], [27, "Affecter un individu", 73], [28, "La distance de Mahalanobis", 74], [29, "Les douze PME reclassées", 79], [30, "Probabilités a priori et coûts", 82], [31, "Sous R : Mahalanobis et affectation", 87], [32, "Juger la règle", 89], [33, "Trois taux d’erreur", 90], [34, "L’AFD est une ACP, et une limite", 93], [35, "Série n°05, exercice 6.2 :", 96], [36, "Énoncé (série n°05, exercice 6.2)", 97], [37, "Question 1 : centres et covariances", 105], [38, "Question 2 : le facteur de Fisher", 108], [39, "Questions 3 et 4 : score et seuil", 111], [40, "Question 5 : probabilités et coûts", 114], [41, "Question 6 : la validation croisée", 117], [42, "Sous R et MASS::lda()", 120], [43, "Série n°05, exercice 6.3 :", 125], [44, "Question 1 : décrire les deux groupes", 126], [45, "Question 2 : la fonction de Fisher", 129], [46, "Questions 3 à 5 : juger la règle", 132], [47, "Question 6 : ajouter la garantie", 135], [48, "Contrôle avec MASS::lda()", 139], [49, "Synthèse", 141], [50, "À retenir", 142], [51, "Les documents du cours", 150], [52, "Pour s’entraîner", 152], [53, "Merci !", 157]];
   var $ = function (id) { return document.getElementById(id); };
   var barre = $('lecteur-barre'), sommaire = $('lecteur-sommaire'), liste = $('lecteur-liste'), aide = $('lecteur-aide');
   var tactile = window.matchMedia('(hover: none)').matches;
